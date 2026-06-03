@@ -1,0 +1,301 @@
+{
+  "feeds": [
+    {
+      "name": "Supreme Court Observer",
+      "url": "https://www.scobserver.in/feed/",
+      "tier": 1,
+      "why": "Constitution bench matters, rights cases, landmark judgments, institutional jurisprudence. Highest signal-to-noise of any feed for this archive."
+    },
+    {
+      "name": "The Wire",
+      "url": "https://thewire.in/feed",
+      "tier": 1,
+      "why": "Primary source for press freedom, civil liberties, minority rights, ED/CBI actions, electoral integrity, and institutional accountability reporting. Essential."
+    },
+    {
+      "name": "Article 14",
+      "url": "https://article-14.com/feed",
+      "tier": 1,
+      "why": "Deep investigative reporting on rule of law, criminal justice, minority persecution, and democratic erosion. Highest editorial specificity to ITDNHO mission."
+    },
+    {
+      "name": "Scroll — India",
+      "url": "https://scroll.in/feed",
+      "tier": 1,
+      "why": "Strong civil liberties, minority rights, protest, and accountability reporting. Covers events The Hindu and Indian Express underweight."
+    },
+    {
+      "name": "Newslaundry",
+      "url": "https://www.newslaundry.com/feed",
+      "tier": 1,
+      "why": "Press freedom, media ownership, political accountability, and parliamentary proceedings. Covers media capture — itself an ITDNHO category."
+    },
+    {
+      "name": "Frontline",
+      "url": "https://frontline.thehindu.com/rss/",
+      "tier": 2,
+      "why": "Long-form investigative journalism on labour rights, tribal displacement, communal violence, and constitutional questions."
+    },
+    {
+      "name": "The Hindu — National",
+      "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+      "tier": 2,
+      "why": "National affairs, parliamentary coverage, and governance. Broad base for triage."
+    },
+    {
+      "name": "Indian Express — India",
+      "url": "https://indianexpress.com/section/india/feed/",
+      "tier": 2,
+      "why": "Strong on judiciary, ED/CBI, electoral issues and political developments."
+    },
+    {
+      "name": "Down to Earth",
+      "url": "https://www.downtoearth.org.in/rss",
+      "tier": 2,
+      "why": "Essential for tribal displacement, environmental rights, forced relocation, dam projects. Caught Chita Andolan. Not in mainstream RSS."
+    },
+    {
+      "name": "EPW — Economic and Political Weekly",
+      "url": "https://www.epw.in/rss.xml",
+      "tier": 2,
+      "why": "Peer-reviewed analysis of labour rights, constitutional developments, minority rights, and economic policy failures with democratic implications."
+    },
+    {
+      "name": "LiveLaw",
+      "url": "https://www.livelaw.in/feed/",
+      "tier": 1,
+      "why": "Real-time Supreme Court and High Court coverage. Bail orders, UAPA cases, contempt, election petitions. High relevance for judicial records."
+    },
+    {
+      "name": "Bar and Bench",
+      "url": "https://www.barandbench.com/feed",
+      "tier": 2,
+      "why": "Court proceedings, judicial appointments, constitutional cases. Complement to LiveLaw."
+    },
+    {
+      "name": "Hindustan Times — India",
+      "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml",
+      "tier": 3,
+      "why": "National affairs and state-level governance. Lower signal density but catches events others miss."
+    },
+    {
+      "name": "LiveMint — News",
+      "url": "https://www.livemint.com/rss/news",
+      "tier": 3,
+      "why": "Economic policy, RBI, regulation, and public institutions with governance implications."
+    },
+    {
+      "name": "Maktoob Media",
+      "url": "https://maktoobmedia.com/feed/",
+      "tier": 2,
+      "why": "Minority community reporting, Muslim civil liberties, hate crime documentation, mob violence. Covers events that national outlets underreport."
+    },
+    {
+      "name": "The Leaflet",
+      "url": "https://theleaflet.in/feed/",
+      "tier": 1,
+      "why": "Constitutional law, civil liberties, judicial accountability, press freedom. High-signal for ITDNHO categories. Run by senior lawyers and legal academics."
+    },
+    {
+      "name": "Gaon Connection",
+      "url": "https://www.gaonconnection.com/rss.xml",
+      "tier": 2,
+      "why": "Rural India reporting: tribal displacement, farmers, labour rights, Dalit issues. Catches ground-level events before national media."
+    },
+    {
+      "name": "RSF India Coverage",
+      "url": "https://rsf.org/en/rss",
+      "tier": 2,
+      "why": "Reporters Without Borders documented press freedom violations in India. Authoritative for journalist arrests, censorship, and media suppression records."
+    }
+  ],
+
+  "intelligence_feeds": {
+    "note": "These feeds are processed differently from standard feeds. Items are ingested into submissions at status='Intelligence' — NOT 'Triage'. The Claude drafting pipeline treats them as leads requiring independent verification before a record can be drafted. Claude must find a corroborating source from the standard feeds or a primary source before moving an item to Triage. No record is ever published with an intelligence feed as its sole source.",
+    "sources": [
+      {
+        "name": "INC Sandesh — Congress Sandesh Magazine",
+        "url": "https://inc.in/congress-sandesh",
+        "rss": "https://inc.in/feed",
+        "facebook": "https://www.facebook.com/incsandesh",
+        "x": "https://x.com/INCSandesh",
+        "type": "political_party_publication",
+        "party": "Indian National Congress",
+        "why_useful": "Tracks BJP government actions from the primary opposition's perspective. Strong on ED/CBI misuse against politicians, EVM/electoral integrity allegations, parliamentary proceedings, and minority rights. Often flags events days before mainstream media covers them.",
+        "why_not_citable": "Official INC publication — constitutes advocacy and party communication, not independent journalism. Citing it directly would compromise the archive's political neutrality and expose it to accusations of being a Congress propaganda tool.",
+        "workflow": "INC Sandesh alleges X → search for independent verification in The Wire / LiveLaw / court records / legislation → if verified, create record sourced to independent source only → INC Sandesh never appears in published record's source list",
+        "high_value_content_types": [
+          "Press conference transcripts with specific factual claims",
+          "Data presentations (Vote Chori, ED raid statistics)",
+          "Parliamentary question records",
+          "Statements naming specific incidents with dates and locations"
+        ]
+      },
+      {
+        "name": "BJP Press Releases",
+        "url": "https://www.bjp.org/press-release",
+        "type": "political_party_publication",
+        "party": "Bharatiya Janata Party",
+        "why_useful": "Official BJP statements on government actions, policy announcements, and responses to opposition allegations. Useful for tracking government narrative on archived events.",
+        "why_not_citable": "Same reason as INC Sandesh — party communication, not independent journalism. The archive must monitor both major parties equally to maintain neutrality.",
+        "workflow": "Same as INC Sandesh — leads only, independent verification required"
+      },
+      {
+        "name": "National Herald",
+        "url": "https://www.nationalheraldindia.com/feed",
+        "type": "party_aligned_publication",
+        "party": "Indian National Congress",
+        "why_useful": "Longer investigative pieces on institutional erosion, ED/CBI misuse, electoral integrity. Higher journalistic standard than INC Sandesh but still Congress-affiliated.",
+        "why_not_citable": "Congress-affiliated publication. Same workflow as INC Sandesh.",
+        "workflow": "Leads only — verify independently before archiving"
+      },
+      {
+        "name": "Organiser / BJP-aligned media",
+        "url": "https://www.organiser.org/feed",
+        "type": "party_aligned_publication",
+        "party": "BJP / RSS",
+        "why_useful": "Tracks Hindutva movement events, RSS activities, and BJP government framing. Useful for understanding the ideological context of archived events.",
+        "why_not_citable": "RSS-affiliated publication. Same workflow.",
+        "workflow": "Leads only — verify independently before archiving"
+      }
+    ]
+  },
+
+  "x_monitoring": {
+    "enabled": true,
+    "note": "X/Twitter monitoring requires a Bearer Token from the X API v2 (Basic or Pro tier). Set X_BEARER_TOKEN in .env.local. Free tier is insufficient for keyword search.",
+    "keywords": [
+      "UAPA India",
+      "sedition India",
+      "ED raid opposition",
+      "bulldozer demolition India",
+      "press freedom India",
+      "journalist arrested India",
+      "mob lynching India",
+      "communal violence India",
+      "Chita Andolan",
+      "tribal displacement India",
+      "internet shutdown India",
+      "Section 144 India",
+      "hate speech India",
+      "election rigging India",
+      "vote chori",
+      "EVM tampering",
+      "minorities India arrested",
+      "love jihad FIR",
+      "farmer protest India",
+      "labour strike India",
+      "academic freedom India",
+      "RTI rejected India",
+      "Waqf India",
+      "NCERT revision India",
+      "NRC India detention",
+      "fake encounter India",
+      "custodial death India",
+      "dalit atrocity India",
+      "riot conspiracy case India",
+      "demolition notice India",
+      "AFSPA India",
+      "forest rights violation India",
+      "gram sabha fake India",
+      "minority property India",
+      "church attack India",
+      "madrassa India closed",
+      "Muslim arrested India",
+      "Hindu nationalist violence",
+      "judicial independence India",
+      "election commission India bias",
+      "opposition arrested India",
+      "protest crackdown India",
+      "encounter killing India",
+      "caste violence India",
+      "Dalit India rape",
+      "tribal India arrested",
+      "journalist FIR India",
+      "FCRA cancelled India",
+      "NGO banned India",
+      "contempt court India activist",
+      "bail denied India UAPA",
+      "undertrial India prison",
+      "media ban India government",
+      "documentary blocked India",
+      "IT rules India journalist",
+      "X blocked India",
+      "VPN India ban",
+      "Places of Worship Act India",
+      "temple mosque dispute India",
+      "conversion arrest India",
+      "beef vigilante India",
+      "cow protection India violence",
+      "Hindutva violence India",
+      "RSS school India",
+      "Hindu rashtra India",
+      "minority scholarship India cut",
+      "waqf property demolition",
+      "Supreme Court India bail",
+      "high court India contempt",
+      "judge India arrested",
+      "CBI ED arrest politician",
+      "opposition MLA arrested",
+      "defection BJP India",
+      "horse trading India election",
+      "PM CARES India",
+      "electoral bond India",
+      "मुस्लिम गिरफ्तार",
+      "दलित उत्पीड़न",
+      "आदिवासी विस्थापन",
+      "बुलडोजर India",
+      "यूएपीए India",
+      "पत्रकार गिरफ्तार"
+    ],
+    "accounts_to_monitor": [
+      "@the_wire_in",
+      "@article14live",
+      "@scroll_in",
+      "@newslaundry",
+      "@theleaflet_in",
+      "@RSF_en",
+      "@HRW",
+      "@amnesty",
+      "@PUCL_India",
+      "@LiveLawIndia",
+      "@barandbench"
+    ],
+    "min_engagement_threshold": 50,
+    "languages": ["en", "hi"]
+  },
+
+  "relevance_keywords": {
+    "note": "Used by the Claude drafting pipeline to pre-filter RSS items before sending to the AI. Items matching none of these are dropped before any API call.",
+    "must_match_one": [
+      "arrested", "detained", "UAPA", "sedition", "NSA",
+      "lynched", "lynching", "mob violence", "communal",
+      "demolished", "demolition", "bulldozer",
+      "press freedom", "journalist", "editor", "newspaper banned",
+      "Supreme Court", "High Court", "habeas corpus", "bail denied",
+      "election commission", "EVM", "voter rolls", "electoral",
+      "tribal", "adivasi", "displacement", "dam", "forest rights",
+      "protest", "crackdown", "lathi charge", "tear gas", "Section 144",
+      "ED raid", "CBI arrest", "income tax survey", "enforcement directorate",
+      "internet shutdown", "website blocked", "app banned",
+      "hate speech", "genocide", "minority",
+      "RTI", "transparency", "accountability",
+      "rape", "sexual assault", "women protest",
+      "Parliament disrupted", "opposition", "no-confidence",
+      "Constitution", "amendment", "ordinance",
+      "farmers", "labour strike", "workers arrested",
+      "Manipur", "Kashmir", "Northeast",
+      "caste violence", "Dalit",
+      "CAA", "NRC", "citizenship"
+    ]
+  },
+
+  "ingestion_schedule": {
+    "rss_cron": "0 */4 * * *",
+    "rss_cron_human": "Every 4 hours",
+    "draft_cron": "30 */4 * * *",
+    "draft_cron_human": "30 minutes after each RSS run — gives time for items to land before Claude drafts them",
+    "x_cron": "0 * * * *",
+    "x_cron_human": "Hourly — X moves faster than RSS"
+  }
+}

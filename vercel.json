@@ -1,0 +1,24 @@
+{
+  "crons": [
+    {
+      "path": "/api/ingest",
+      "schedule": "0 */4 * * *",
+      "description": "RSS feed ingestion — every 4 hours, 18 sources"
+    },
+    {
+      "path": "/api/ingest-intelligence",
+      "schedule": "0 */12 * * *",
+      "description": "Intelligence feed ingestion — every 12 hours, party-affiliated sources flagged for verification"
+    },
+    {
+      "path": "/api/x-monitor",
+      "schedule": "0 * * * *",
+      "description": "X/Twitter keyword monitoring via twitterapi.io — hourly, 19 clusters + 22 accounts"
+    },
+    {
+      "path": "/api/draft",
+      "schedule": "30 */4 * * *",
+      "description": "Claude drafting pipeline — 30 mins after each RSS run, handles both Triage and Intelligence items"
+    }
+  ]
+}

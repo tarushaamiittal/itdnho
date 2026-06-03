@@ -1,0 +1,2989 @@
+{
+  "meta": {
+    "archive": "It Did Not Happen Overnight",
+    "tagline": "Erosion of Indian Democracy",
+    "version": "3.0",
+    "exported_at": "2026-04-26T14:37:54.499Z",
+    "record_count": 112,
+    "date_range": {
+      "from": "1947-08-15",
+      "to": "2026-04-13"
+    },
+    "severity_scale": {
+      "1": "Foundational",
+      "2": "Notable",
+      "3": "Significant",
+      "4": "Severe",
+      "5": "Critical"
+    },
+    "categories": [
+      "AcademicFreedom",
+      "Accountability",
+      "ArbitraryDetention",
+      "CampaignFinance",
+      "CasteViolence",
+      "Censorship",
+      "CitizenshipLaw",
+      "CivilLiberties",
+      "CommunalViolence",
+      "Constitutional",
+      "ConstitutionalAmendment",
+      "ConstitutionalChange",
+      "ConstitutionalConflict",
+      "CorporatePower",
+      "Corruption",
+      "CriminalDefamation",
+      "CriminalJustice",
+      "DalitRights",
+      "Democracy",
+      "DigitalRights",
+      "DueProcess",
+      "EconomicPolicy",
+      "ElectoralIntegrity",
+      "ElectoralPolitics",
+      "EmergencyGovernance",
+      "EmergencyPowers",
+      "EnvironmentalRights",
+      "EthnicConflict",
+      "ExecutiveOverreach",
+      "ExtrajudicialAction",
+      "FederalStress",
+      "ForcedDisplacement",
+      "FundamentalRights",
+      "Governance",
+      "HateSpeech",
+      "InstitutionalCompromise",
+      "InstitutionalConflict",
+      "InstitutionalIndependence",
+      "JudicialIntegrity",
+      "LGBTQRights",
+      "LabourRights",
+      "LandmarkJudgment",
+      "LegislativeConflict",
+      "MassProtest",
+      "MediaOwnership",
+      "MilitaryOperation",
+      "MinorityPersecution",
+      "MinorityRights",
+      "MobViolence",
+      "NationalSecurity",
+      "PresidentsRule",
+      "PressFreedom",
+      "PublicSafetyFailure",
+      "RTI",
+      "ReligiousConversion",
+      "ReligiousRights",
+      "RuleOfLaw",
+      "SeditionLaw",
+      "StateFormation",
+      "Surveillance",
+      "Transparency",
+      "TribalRights",
+      "UAPA",
+      "WomensRights"
+    ],
+    "institutions": [
+      "AgricultureMinistry",
+      "ArmedForces",
+      "BJP",
+      "BajrangDal",
+      "CAG",
+      "CBI",
+      "CongressParty",
+      "ConstituentAssembly",
+      "ED",
+      "EducationMinistry",
+      "ElectionCommission",
+      "EnvironmentMinistry",
+      "Executive",
+      "ForestDepartment",
+      "HinduOrganisations",
+      "HomeMinistry",
+      "IncomeTax",
+      "JalShaktiMinistry",
+      "Judiciary",
+      "LabourMinistry",
+      "LawMinistry",
+      "MHA",
+      "MIB",
+      "Media",
+      "MeitY",
+      "MinesMinistry",
+      "MinorityAffairsMinistry",
+      "Municipality",
+      "NCERT",
+      "NIA",
+      "PMO",
+      "Parliament",
+      "Police",
+      "President",
+      "RBI",
+      "SBI",
+      "SEBI",
+      "SIT",
+      "SahityaAkademi",
+      "ShivSena",
+      "StateGovernment",
+      "StateGovernments",
+      "SupremeCourt",
+      "UnionExecutive",
+      "UniversityAdministration",
+      "VHP",
+      "WFI"
+    ],
+    "preamble_tags": [
+      "Constitution",
+      "Democracy",
+      "Dignity",
+      "Equality",
+      "Federalism",
+      "Integrity",
+      "Justice",
+      "Liberty",
+      "PublicWelfare",
+      "Republic",
+      "RuleOfLaw",
+      "Secularism",
+      "Sovereignty"
+    ]
+  },
+  "records": [
+    {
+      "id": 1,
+      "date": "1947-08-15",
+      "year": 1947,
+      "title": "India becomes independent",
+      "what": "British rule formally ended; sovereign dominions of India and Pakistan created.",
+      "why": "Constitutional starting point for Indian democratic self-government.",
+      "category": [
+        "Constitutional",
+        "StateFormation"
+      ],
+      "institution": [
+        "ConstituentAssembly"
+      ],
+      "preamble": [
+        "Sovereignty",
+        "Republic"
+      ],
+      "confidence": "High",
+      "severity": 1,
+      "size": "major"
+    },
+    {
+      "id": 2,
+      "date": "1950-01-26",
+      "year": 1950,
+      "title": "Constitution of India comes into force",
+      "what": "India became a republic. Enforceable fundamental rights and separation of powers established.",
+      "why": "Defines the entire constitutional architecture India is now debating.",
+      "category": [
+        "Constitutional"
+      ],
+      "institution": [
+        "Parliament",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Constitution",
+        "Republic"
+      ],
+      "confidence": "High",
+      "severity": 1,
+      "size": "major"
+    },
+    {
+      "id": 3,
+      "date": "1951-06-18",
+      "year": 1951,
+      "title": "First Constitutional Amendment restricts free speech",
+      "what": "Parliament amended free speech limits and land reform provisions.",
+      "why": "Set an early pattern of rights restrictions under the guise of public order.",
+      "category": [
+        "ConstitutionalAmendment",
+        "CivilLiberties"
+      ],
+      "institution": [
+        "Parliament"
+      ],
+      "preamble": [
+        "Liberty",
+        "Equality"
+      ],
+      "confidence": "High",
+      "severity": 2,
+      "size": "major"
+    },
+    {
+      "id": 4,
+      "date": "1975-06-25",
+      "year": 1975,
+      "title": "Internal Emergency proclaimed",
+      "what": "Article 352 Emergency suspended civil liberties, enabled mass preventive detention, and muzzled the press for 21 months.",
+      "why": "Most significant democratic backsliding episode in independent India's history.",
+      "category": [
+        "EmergencyPowers",
+        "CivilLiberties"
+      ],
+      "institution": [
+        "President",
+        "UnionExecutive"
+      ],
+      "preamble": [
+        "Liberty",
+        "Democracy"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 5,
+      "date": "1975-06-12",
+      "year": 1975,
+      "title": "Allahabad HC invalidates PM Gandhi's election",
+      "what": "High Court found electoral malpractice and set aside Indira Gandhi's Lok Sabha seat.",
+      "why": "Direct trigger for the Emergency — executive refused judicial accountability.",
+      "category": [
+        "ElectoralIntegrity",
+        "InstitutionalConflict"
+      ],
+      "institution": [
+        "Judiciary",
+        "Executive"
+      ],
+      "preamble": [
+        "Democracy",
+        "RuleOfLaw"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 6,
+      "date": "1976-04-28",
+      "year": 1976,
+      "title": "ADM Jabalpur: SC upholds habeas corpus suspension",
+      "what": "Supreme Court majority held detainees had no remedy for unlawful detention during Emergency.",
+      "why": "Canonical judicial failure to protect fundamental rights under executive pressure.",
+      "category": [
+        "CivilLiberties",
+        "LandmarkJudgment"
+      ],
+      "institution": [
+        "SupremeCourt"
+      ],
+      "preamble": [
+        "Liberty",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 7,
+      "date": "1984-11-01",
+      "year": 1984,
+      "title": "Anti-Sikh violence following Indira Gandhi assassination",
+      "what": "Widespread killings of Sikhs in Delhi and other cities. Estimated 3,000 dead.",
+      "why": "State failure to protect a minority community; accountability delayed by decades.",
+      "category": [
+        "CommunalViolence",
+        "Accountability"
+      ],
+      "institution": [
+        "Police",
+        "HomeMinistry"
+      ],
+      "preamble": [
+        "Justice",
+        "Secularism"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 8,
+      "date": "1992-12-06",
+      "year": 1992,
+      "title": "Babri Masjid demolished",
+      "what": "A large mob demolished the Babri Masjid in Ayodhya, triggering nationwide riots.",
+      "why": "Deep constitutional stress on secularism, rule of law, and communal peace.",
+      "category": [
+        "CommunalViolence",
+        "ConstitutionalConflict"
+      ],
+      "institution": [
+        "HomeMinistry",
+        "StateGovernment"
+      ],
+      "preamble": [
+        "Secularism",
+        "RuleOfLaw"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 9,
+      "date": "2002-02-27",
+      "year": 2002,
+      "title": "Gujarat communal violence",
+      "what": "Large-scale communal violence following Godhra train burning. Over 1,000 killed.",
+      "why": "Major failure of state accountability and minority protection. Chief minister stayed in office.",
+      "category": [
+        "CommunalViolence",
+        "Accountability"
+      ],
+      "institution": [
+        "StateGovernment",
+        "Police"
+      ],
+      "preamble": [
+        "Secularism",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 10,
+      "date": "2012-12-16",
+      "year": 2012,
+      "title": "Nirbhaya — Delhi gang rape",
+      "what": "A 23-year-old was gang-raped and fatally assaulted on a bus. She died on 29 December. Mass protests followed. The Criminal Law Amendment Act 2013 was enacted in response.",
+      "why": "Exposed systemic failures in policing and prosecution of sexual violence. Underlying impunity continued despite legislative reform.",
+      "category": [
+        "WomensRights",
+        "CriminalJustice",
+        "MassProtest"
+      ],
+      "institution": [
+        "Police",
+        "Parliament"
+      ],
+      "preamble": [
+        "Dignity",
+        "Equality",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 11,
+      "date": "2015-09-28",
+      "year": 2015,
+      "title": "Mohammad Akhlaq lynched in Dadri over beef rumour",
+      "what": "52-year-old Akhlaq beaten to death at his home after a temple announcement accused him of storing beef. Meat was later confirmed as mutton. UP government under Yogi Adityanath subsequently moved to withdraw all charges against accused.",
+      "why": "First major cow-vigilantism killing of the contemporary period. State's later move to withdraw charges documented pattern of institutional shielding of perpetrators.",
+      "category": [
+        "MobViolence",
+        "MinorityPersecution",
+        "Accountability"
+      ],
+      "institution": [
+        "Police",
+        "StateGovernment"
+      ],
+      "preamble": [
+        "Equality",
+        "Justice",
+        "Secularism"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 12,
+      "date": "2015-10-06",
+      "year": 2015,
+      "title": "Award Wapsi — writers return Sahitya Akademi awards",
+      "what": "Author Nayantara Sahgal returned her Sahitya Akademi award in protest at the Dadri lynching and 'growing intolerance'. Dozens of other writers, filmmakers and scientists followed.",
+      "why": "Documented cultural response to perceived state complicity in mob violence. Government dismissed the movement; several ministers called it a 'manufactured protest'.",
+      "category": [
+        "CivilLiberties",
+        "MinorityPersecution"
+      ],
+      "institution": [
+        "SahityaAkademi",
+        "PMO"
+      ],
+      "preamble": [
+        "Liberty",
+        "Secularism"
+      ],
+      "confidence": "High",
+      "severity": 2,
+      "size": "minor"
+    },
+    {
+      "id": 13,
+      "date": "2016-03-18",
+      "year": 2016,
+      "title": "Two Muslim cattle traders lynched and hanged in Jharkhand",
+      "what": "Mazlum Ansari and Imteyaz Khan were lynched and their bodies hanged from a tree in Latehar. No evidence of cow slaughter. Eight convicted in 2018.",
+      "why": "Part of a documented pattern of mob killings targeting Muslim cattle traders across multiple states.",
+      "category": [
+        "MobViolence",
+        "MinorityPersecution"
+      ],
+      "institution": [
+        "Police",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Equality",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 14,
+      "date": "2016-11-08",
+      "year": 2016,
+      "title": "Demonetisation: 86% of India's currency invalidated overnight",
+      "what": "PM Modi announced in an unscheduled TV address that ₹500 and ₹1,000 notes were illegal from midnight. Severe cash shortages, bank queue deaths. 99.3% of notes eventually returned — negating the black money rationale.",
+      "why": "Extraordinary executive economic action without legislative debate, causing mass disruption — particularly to informal workers, farmers and migrants — with limited verifiable impact on stated goals.",
+      "category": [
+        "ExecutiveOverreach",
+        "EconomicPolicy",
+        "CivilLiberties"
+      ],
+      "institution": [
+        "PMO",
+        "RBI",
+        "Parliament"
+      ],
+      "preamble": [
+        "Justice",
+        "Liberty"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 15,
+      "date": "2017-04-01",
+      "year": 2017,
+      "title": "Pehlu Khan lynched by cow vigilantes",
+      "what": "Muslim dairy farmer Pehlu Khan stopped on Jaipur-Delhi highway and beaten to death. Had cattle fair receipts. Named six attackers before dying. All six acquitted in 2019.",
+      "why": "Acquittal combined with a state minister calling the victim a smuggler documented how state institutions systematically shielded perpetrators.",
+      "category": [
+        "MobViolence",
+        "MinorityPersecution",
+        "Accountability"
+      ],
+      "institution": [
+        "Police",
+        "StateGovernment",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Equality",
+        "Justice",
+        "Secularism"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 16,
+      "date": "2017-08-24",
+      "year": 2017,
+      "title": "Puttaswamy: Privacy recognised as fundamental right",
+      "what": "Nine-judge SC bench unanimously affirmed the constitutional right to privacy.",
+      "why": "Foundational ruling — now the legal basis for challenging Aadhaar, DPDP Act and surveillance architecture.",
+      "category": [
+        "LandmarkJudgment",
+        "FundamentalRights"
+      ],
+      "institution": [
+        "SupremeCourt"
+      ],
+      "preamble": [
+        "Liberty",
+        "Dignity"
+      ],
+      "confidence": "High",
+      "severity": 1,
+      "size": "major"
+    },
+    {
+      "id": 17,
+      "date": "2018-06-06",
+      "year": 2018,
+      "title": "Bhima Koregaon arrests — academics held under UAPA",
+      "what": "Academics, lawyers and activists arrested under UAPA for alleged Maoist links. Digital forensics later found evidence of planted files. Stan Swamy, 83, with Parkinson's disease, died in judicial custody July 2021.",
+      "why": "Extensively documented use of UAPA to detain critics. Stan Swamy's death became a landmark accountability failure.",
+      "category": [
+        "CivilLiberties",
+        "ArbitraryDetention",
+        "PressFreedom"
+      ],
+      "institution": [
+        "Police",
+        "HomeMinistry",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Liberty",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 18,
+      "date": "2019-08-05",
+      "year": 2019,
+      "title": "Article 370 abrogated; Kashmir internet blackout — longest in any democracy",
+      "what": "J&K reorganised into two Union Territories. A communications blackout followed for ~175 days — the longest internet shutdown in any democracy on record.",
+      "why": "Profound federal restructuring combined with complete communications suppression affecting 7 million people's access to information, healthcare and commerce.",
+      "category": [
+        "ConstitutionalChange",
+        "FederalStress",
+        "DigitalRights",
+        "CivilLiberties"
+      ],
+      "institution": [
+        "Parliament",
+        "UnionExecutive",
+        "HomeMinistry"
+      ],
+      "preamble": [
+        "Federalism",
+        "Democracy",
+        "Liberty"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 19,
+      "date": "2019-12-12",
+      "year": 2019,
+      "title": "Citizenship Amendment Act enacted",
+      "what": "CAA changed naturalisation criteria by religion. Nationwide protests followed, including the Shaheen Bagh sit-in lasting 101 days.",
+      "why": "Raised fundamental questions about equality, secularism and the constitutional definition of citizenship.",
+      "category": [
+        "CitizenshipLaw",
+        "MinorityPersecution",
+        "MassProtest"
+      ],
+      "institution": [
+        "Parliament",
+        "HomeMinistry"
+      ],
+      "preamble": [
+        "Equality",
+        "Secularism"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 20,
+      "date": "2020-03-24",
+      "year": 2020,
+      "title": "COVID-19 lockdown — 4-hour notice to 1.3 billion people",
+      "what": "PM Modi announced a nationwide lockdown in a TV address with less than 4 hours' notice. Migrant workers — hundreds of thousands — began walking hundreds of kilometres home. No legislative process.",
+      "why": "Extraordinary executive action with no parliamentary authorisation, causing a humanitarian crisis among India's most vulnerable workers.",
+      "category": [
+        "EmergencyGovernance",
+        "CivilLiberties",
+        "ExecutiveOverreach"
+      ],
+      "institution": [
+        "PMO",
+        "HomeMinistry"
+      ],
+      "preamble": [
+        "Liberty",
+        "Justice",
+        "PublicWelfare"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "major"
+    },
+    {
+      "id": 21,
+      "date": "2020-03-27",
+      "year": 2020,
+      "title": "PM CARES Fund — public money, zero accountability",
+      "what": "PM CARES set up with PM, Home, Defence and Finance ministers as trustees. Used national emblem and gov.in domain. Received mandatory contributions from PSU employees. Government simultaneously declared it private and exempt from RTI, CAG audit, and parliamentary questions.",
+      "why": "Created a parallel public fund collecting ₹13,000+ crore while shielded from every democratic accountability mechanism.",
+      "category": [
+        "Transparency",
+        "Accountability",
+        "ExecutiveOverreach"
+      ],
+      "institution": [
+        "PMO",
+        "CAG",
+        "Parliament"
+      ],
+      "preamble": [
+        "Democracy",
+        "Integrity"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 22,
+      "date": "2020-09-27",
+      "year": 2020,
+      "title": "Three farm laws enacted — prolonged farmer protest follows",
+      "what": "Parliament enacted agricultural market reforms. Prolonged protests followed from farmers, predominantly from Punjab and Haryana. Laws repealed November 2021 after 14 months.",
+      "why": "Demonstrated legislative process concerns around federal consultation and led to the largest sustained protest in Indian history.",
+      "category": [
+        "LegislativeConflict",
+        "MassProtest",
+        "FederalStress"
+      ],
+      "institution": [
+        "Parliament",
+        "AgricultureMinistry"
+      ],
+      "preamble": [
+        "Justice",
+        "Federalism"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "major"
+    },
+    {
+      "id": 23,
+      "date": "2020-11-28",
+      "year": 2020,
+      "title": "UP 'Love Jihad' anti-conversion ordinance enacted",
+      "what": "UP criminalised religious conversion for marriage without state permission. Invoked almost exclusively against Muslim men. Multiple BJP states followed.",
+      "why": "Introduced state surveillance into interfaith relationships using an unverified conspiracy framework, targeting Muslim men and constraining Hindu women's agency.",
+      "category": [
+        "MinorityPersecution",
+        "CivilLiberties",
+        "ReligiousConversion"
+      ],
+      "institution": [
+        "StateGovernment",
+        "Police"
+      ],
+      "preamble": [
+        "Liberty",
+        "Equality",
+        "Secularism"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 24,
+      "date": "2021-02-13",
+      "year": 2021,
+      "title": "Disha Ravi arrested for editing a Google document",
+      "what": "21-year-old climate activist arrested for editing a 'toolkit' document supporting farmers' protests. Held nine days. Delhi court granted bail, stating 'citizens cannot be jailed for disagreeing with the state'.",
+      "why": "Criminalisation of digital solidarity with a legal protest movement, using sedition-era powers against a 21-year-old for sharing a document.",
+      "category": [
+        "CivilLiberties",
+        "DigitalRights",
+        "PressFreedom"
+      ],
+      "institution": [
+        "Police",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Liberty",
+        "Democracy"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "minor"
+    },
+    {
+      "id": 25,
+      "date": "2021-07-18",
+      "year": 2021,
+      "title": "Pegasus spyware — Indian journalists, MPs and activists targeted",
+      "what": "The Pegasus Project found Indian phone numbers of journalists, opposition politicians and activists on NSO Group's surveillance list. Government refused to confirm or deny. SC-appointed committee found inconclusive results due to government non-cooperation.",
+      "why": "Military-grade surveillance potentially directed at press and political opposition, directly engaging the Puttaswamy fundamental right to privacy.",
+      "category": [
+        "Surveillance",
+        "PressFreedom",
+        "DigitalRights"
+      ],
+      "institution": [
+        "HomeMinistry",
+        "PMO",
+        "SupremeCourt"
+      ],
+      "preamble": [
+        "Liberty",
+        "Dignity"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 26,
+      "date": "2022-04-11",
+      "year": 2022,
+      "title": "'Bulldozer justice' — demolitions used as extrajudicial punishment",
+      "what": "Following Khargone communal violence, state demolished homes of those accused — disproportionately Muslims. Spread to multiple BJP-governed states. SC intervened in 2024, holding demolitions without due process unconstitutional.",
+      "why": "Executive use of demolition as punishment for accused persons before trial, bypassing courts and the presumption of innocence.",
+      "category": [
+        "ExtrajudicialAction",
+        "MinorityPersecution",
+        "DueProcess"
+      ],
+      "institution": [
+        "StateGovernment",
+        "Police",
+        "SupremeCourt"
+      ],
+      "preamble": [
+        "RuleOfLaw",
+        "Justice",
+        "Equality"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 27,
+      "date": "2023-03-02",
+      "year": 2023,
+      "title": "Parliament removes CJI from Election Commissioner appointment panel",
+      "what": "New legislation replaced the Supreme Court-mandated three-member panel (which included the CJI) with one controlled by the executive. Opposition called it a takeover of electoral independence.",
+      "why": "Supreme Court had specifically required judicial oversight. Parliament reversed this within months, concentrating appointment power in the executive.",
+      "category": [
+        "ElectoralIntegrity",
+        "InstitutionalIndependence",
+        "ConstitutionalChange"
+      ],
+      "institution": [
+        "Parliament",
+        "ElectionCommission",
+        "SupremeCourt"
+      ],
+      "preamble": [
+        "Democracy",
+        "RuleOfLaw"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 28,
+      "date": "2023-05-04",
+      "year": 2023,
+      "title": "Manipur: two Kuki women paraded naked by mob",
+      "what": "Two Kuki women were stripped and paraded naked during the Manipur ethnic conflict on 4 May. Video surfaced 19 July. PM made a public statement only after viral spread. Case reached Supreme Court. Over 70,000 displaced by the conflict.",
+      "why": "Sexual violence as a weapon of ethnic conflict, state police failure to protect victims, and weeks of executive silence before the video went public.",
+      "category": [
+        "WomensRights",
+        "EthnicConflict",
+        "Accountability"
+      ],
+      "institution": [
+        "StateGovernment",
+        "Police",
+        "PMO",
+        "SupremeCourt"
+      ],
+      "preamble": [
+        "Dignity",
+        "Justice",
+        "Equality"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 29,
+      "date": "2024-02-15",
+      "year": 2024,
+      "title": "Supreme Court strikes down electoral bonds scheme",
+      "what": "Constitution bench invalidated anonymous political funding via electoral bonds. SBI later disclosed data showing donation-decision correlations.",
+      "why": "Major transparency ruling. Data disclosed only under court order documented systemic opacity in party finance.",
+      "category": [
+        "CampaignFinance",
+        "LandmarkJudgment",
+        "Transparency"
+      ],
+      "institution": [
+        "SupremeCourt",
+        "ElectionCommission",
+        "SBI"
+      ],
+      "preamble": [
+        "Democracy",
+        "Integrity"
+      ],
+      "confidence": "High",
+      "severity": 2,
+      "size": "major"
+    },
+    {
+      "id": 30,
+      "date": "2024-08-09",
+      "year": 2024,
+      "title": "RG Kar rape and murder — Kolkata trainee doctor",
+      "what": "Trainee doctor raped and murdered at RG Kar Medical College. Mass protests by medical professionals. Alleged evidence tampering and investigation irregularities documented.",
+      "why": "Continued systemic failure to protect women in institutional settings and ensure integrity of rape investigations.",
+      "category": [
+        "WomensRights",
+        "CriminalJustice",
+        "Accountability"
+      ],
+      "institution": [
+        "Police",
+        "StateGovernment",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Dignity",
+        "Justice",
+        "Equality"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 31,
+      "date": "2024-12-15",
+      "year": 2024,
+      "title": "Election Rules amended — polling booth CCTV disclosure banned",
+      "what": "ECI advised government to amend Conduct of Election Rules 1961 to prohibit public disclosure of polling booth CCTV footage, previously purchasable for a small fee.",
+      "why": "Reversed an existing transparency norm amid documented discrepancies in 2024 election vote counts, pre-empting independent verification.",
+      "category": [
+        "ElectoralIntegrity",
+        "Transparency",
+        "Accountability"
+      ],
+      "institution": [
+        "ElectionCommission",
+        "HomeMinistry"
+      ],
+      "preamble": [
+        "Democracy",
+        "Integrity"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "minor"
+    },
+    {
+      "id": 32,
+      "date": "2025-02-13",
+      "year": 2025,
+      "title": "President's Rule imposed in Manipur after two years of ethnic conflict",
+      "what": "Chief minister resigned; President's Rule imposed. Up to 70,000 people internally displaced since May 2023.",
+      "why": "State failure to end ethnic violence over two years raised acute questions about federal accountability.",
+      "category": [
+        "EthnicConflict",
+        "PresidentsRule",
+        "FederalStress"
+      ],
+      "institution": [
+        "President",
+        "UnionExecutive",
+        "StateGovernment"
+      ],
+      "preamble": [
+        "Federalism",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 33,
+      "date": "2025-04-10",
+      "year": 2025,
+      "title": "Investigative journalist Ravi Nair sentenced for defaming Adani",
+      "what": "Independent journalist Ravi Nair sentenced to one year by Gujarat court in criminal defamation case brought by Adani Enterprises after investigative reporting.",
+      "why": "Use of criminal defamation law by a powerful corporate group to imprison a journalist — widely seen as SLAPP litigation silencing investigative reporting.",
+      "category": [
+        "PressFreedom",
+        "CriminalDefamation",
+        "CorporatePower"
+      ],
+      "institution": [
+        "Judiciary",
+        "Police"
+      ],
+      "preamble": [
+        "Liberty",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 34,
+      "date": "2025-05-07",
+      "year": 2025,
+      "title": "India-Pakistan conflict: independent media blocked, academics arrested",
+      "what": "After Pahalgam attack and Indian airstrikes, independent media outlets were blocked and cases filed against academics and satirists who questioned the military response.",
+      "why": "Wartime conditions used for domestic suppression; anti-war speech criminalised.",
+      "category": [
+        "PressFreedom",
+        "CivilLiberties",
+        "NationalSecurity"
+      ],
+      "institution": [
+        "HomeMinistry",
+        "Police"
+      ],
+      "preamble": [
+        "Liberty",
+        "Democracy"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 35,
+      "date": "2025-05-14",
+      "year": 2025,
+      "title": "Ashoka University professor arrested for anti-war social media posts",
+      "what": "Professor arrested for social media posts calling for peace and criticising the BJP government's response during the Pahalgam crisis.",
+      "why": "Arrest of a university academic for expressing anti-war views documented narrowing of protected speech.",
+      "category": [
+        "AcademicFreedom",
+        "CivilLiberties",
+        "PressFreedom"
+      ],
+      "institution": [
+        "Police",
+        "HomeMinistry"
+      ],
+      "preamble": [
+        "Liberty",
+        "Democracy"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "minor"
+    },
+    {
+      "id": 36,
+      "date": "2025-06-15",
+      "year": 2025,
+      "title": "ECI orders destruction of 2024 election CCTV footage",
+      "what": "Election Commission directed all polling booth CCTV from the 2024 general elections be destroyed within 45 days to prevent 'misleading narratives'.",
+      "why": "Destroying electoral evidence forecloses independent verification, compounding existing concerns about discrepancies in 2024 vote count figures.",
+      "category": [
+        "ElectoralIntegrity",
+        "Transparency"
+      ],
+      "institution": [
+        "ElectionCommission"
+      ],
+      "preamble": [
+        "Democracy",
+        "Integrity"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 37,
+      "date": "2025-07-09",
+      "year": 2025,
+      "title": "250 million workers join general strike against labour codes",
+      "what": "One of the largest strikes in recorded history, protesting new labour codes removing worker protections.",
+      "why": "Mass democratic mobilisation against executive-driven legislative changes made without adequate consultation.",
+      "category": [
+        "MassProtest",
+        "LegislativeConflict"
+      ],
+      "institution": [
+        "Parliament",
+        "LabourMinistry"
+      ],
+      "preamble": [
+        "Justice",
+        "Democracy"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "major"
+    },
+    {
+      "id": 38,
+      "date": "2025-11-15",
+      "year": 2025,
+      "title": "DPDP Act rules issued — surveillance architecture operationalised",
+      "what": "Rules under Digital Personal Data Protection Act issued. Critics say they give government sweeping powers to access personal information and weaken RTI.",
+      "why": "Operationalises a surveillance framework critics argue contradicts Puttaswamy (2017) and hollows out the Right to Information.",
+      "category": [
+        "DigitalRights",
+        "Surveillance",
+        "CivilLiberties"
+      ],
+      "institution": [
+        "Parliament",
+        "MeitY"
+      ],
+      "preamble": [
+        "Liberty",
+        "Dignity"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "major"
+    },
+    {
+      "id": 39,
+      "date": "2026-03-20",
+      "year": 2026,
+      "title": "Journalist Irfan Mehraj — 3 years pretrial detention under anti-terror law",
+      "what": "Kashmiri journalist and editor of Wande Magazine marked three years in pretrial custody without conviction, arrested under UAPA.",
+      "why": "RSF-documented case of anti-terror law used to silence independent journalism in Kashmir.",
+      "category": [
+        "PressFreedom",
+        "ArbitraryDetention",
+        "CivilLiberties"
+      ],
+      "institution": [
+        "Police",
+        "Judiciary",
+        "HomeMinistry"
+      ],
+      "preamble": [
+        "Liberty",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 40,
+      "date": "2022-08-23",
+      "year": 2022,
+      "title": "Adani hostile takeover of NDTV — India's last major independent broadcaster",
+      "what": "Adani Group announced it had indirectly acquired 29% of NDTV without the founders' knowledge or consent. By December 2022 Adani held 64.71% of the broadcaster. Senior anchor Ravish Kumar and multiple leading journalists resigned immediately. NDTV did not cover the Hindenburg-Adani story for three days after the takeover. RSF called it 'the end of pluralism in mainstream media'.",
+      "why": "Mukesh Ambani's Reliance already controls 70+ outlets reaching 800 million. Adani's takeover of NDTV, the last major critical broadcaster, left no significant independent television voice ahead of the 2024 elections. PM Modi has never held an open press conference.",
+      "category": [
+        "PressFreedom",
+        "MediaOwnership",
+        "CivilLiberties"
+      ],
+      "institution": [
+        "PMO",
+        "SEBI",
+        "MIB"
+      ],
+      "preamble": [
+        "Liberty",
+        "Democracy"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 41,
+      "date": "2023-01-21",
+      "year": 2023,
+      "title": "BBC India documentary on Modi blocked; students arrested for screening it",
+      "what": "The government used emergency IT rules to block 'The Modi Question', a BBC documentary examining Modi's role during the 2002 Gujarat riots. Students at Delhi University were arrested on 25 January for attempting to hold a campus screening. BBC offices in Delhi and Mumbai were subsequently raided by the Income Tax department.",
+      "why": "Emergency digital censorship powers used within 72 hours to suppress a foreign documentary — no court order, no parliamentary process. The subsequent tax raids were widely characterised as retaliation.",
+      "category": [
+        "PressFreedom",
+        "Censorship",
+        "DigitalRights"
+      ],
+      "institution": [
+        "MIB",
+        "HomeMinistry",
+        "IncomeTax"
+      ],
+      "preamble": [
+        "Liberty",
+        "Democracy"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 42,
+      "date": "2024-09-06",
+      "year": 2024,
+      "title": "Adani court order grants corporate censorship pipeline over journalists",
+      "what": "A Delhi civil court granted Adani Group an ex parte injunction — issued without hearing the defendants — giving the conglomerate power to flag any online content for removal within 36 hours. Targeted journalists included Ravish Kumar, Paranjoy Guha Thakurta, Ravi Nair, and outlets including The Wire and Newslaundry. A catch-all 'John Doe' clause allowed the order to extend to anyone in future.",
+      "why": "Granted a private corporation powers equivalent to a court — the ability to scrub the internet of critical reporting — without due process. Sets a precedent enabling systematic suppression of investigative journalism through civil litigation.",
+      "category": [
+        "PressFreedom",
+        "Censorship",
+        "CorporatePower"
+      ],
+      "institution": [
+        "Judiciary",
+        "MIB"
+      ],
+      "preamble": [
+        "Liberty",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 43,
+      "date": "2020-01-05",
+      "year": 2020,
+      "title": "JNU attacked by masked mob — students and teachers beaten with iron rods",
+      "what": "A masked mob armed with iron rods, sledgehammers and sticks stormed Jawaharlal Nehru University hostels, attacking students and teachers including JNUSU President Aishe Ghosh. 34 injured. Evidence indicated coordination through ABVP WhatsApp groups. Delhi Police made no arrests of masked attackers; instead filed charges against protesting students. A police-confirmed ABVP member was identified from videos but never arrested.",
+      "why": "Armed mob violence against university students with zero accountability — police charged the victims, not the attackers. Fit a documented pattern of targeting universities that had been protesting the CAA.",
+      "category": [
+        "AcademicFreedom",
+        "CivilLiberties",
+        "Accountability"
+      ],
+      "institution": [
+        "Police",
+        "HomeMinistry",
+        "UniversityAdministration"
+      ],
+      "preamble": [
+        "Liberty",
+        "Justice",
+        "Democracy"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 44,
+      "date": "2025-03-14",
+      "year": 2025,
+      "title": "Stacks of burnt cash found at Delhi High Court judge's residence",
+      "what": "A fire at Justice Yashwant Varma's official Delhi residence on 14 March 2025 revealed stacks of burnt and half-burnt ₹500 notes on the floor of a storeroom. A three-judge SC inquiry found allegations credible enough for impeachment proceedings. Over 200 MPs signed a removal motion. The judge resigned in April 2026 before impeachment could conclude.",
+      "why": "The case exposed the possibility of unexplained wealth in the judiciary and raised systemic questions about judicial accountability mechanisms — the in-house inquiry process operates without independent oversight.",
+      "category": [
+        "JudicialIntegrity",
+        "Accountability",
+        "InstitutionalCompromise"
+      ],
+      "institution": [
+        "Judiciary",
+        "SupremeCourt",
+        "Parliament"
+      ],
+      "preamble": [
+        "Justice",
+        "RuleOfLaw"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 45,
+      "date": "2021-04-17",
+      "year": 2021,
+      "title": "Retired CJI Ranjan Gogoi accepts Rajya Sabha nomination from ruling government",
+      "what": "Former Chief Justice of India Ranjan Gogoi was nominated to the Rajya Sabha by the Modi government in March 2020, just months after retiring. He had presided over several politically significant cases including the Ayodhya verdict, Rafale review, and had dismissed a sexual harassment complaint against himself. He accepted the nomination.",
+      "why": "The appointment of a retired CJI to the Upper House by the government whose cases he adjudicated raised acute structural concerns about judicial independence and the possibility of anticipated rewards for favourable rulings.",
+      "category": [
+        "JudicialIntegrity",
+        "InstitutionalCompromise",
+        "Democracy"
+      ],
+      "institution": [
+        "SupremeCourt",
+        "PMO",
+        "Parliament"
+      ],
+      "preamble": [
+        "Justice",
+        "Democracy",
+        "RuleOfLaw"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 46,
+      "date": "2022-07-01",
+      "year": 2022,
+      "title": "ED weaponised against opposition — 95% of political cases target non-BJP leaders",
+      "what": "Data compiled by opposition parties and ADR showed that 95% of ED cases against politicians targeted opposition leaders. Between 2014 and 2022, 211 MLAs and MPs left their parties to join the BJP — many facing ED or CBI investigations immediately before switching. The Supreme Court upheld sweeping PMLA amendment powers in 2022 that strengthened ED's arrest and property attachment authority.",
+      "why": "A documented pattern: opposition leaders face agency action, join BJP, cases slow or stop. Supreme Court validation of PMLA powers removed a key judicial check on ED's executive deployment.",
+      "category": [
+        "InstitutionalCompromise",
+        "ElectoralIntegrity",
+        "ExecutiveOverreach"
+      ],
+      "institution": [
+        "ED",
+        "CBI",
+        "PMO",
+        "SupremeCourt"
+      ],
+      "preamble": [
+        "Democracy",
+        "RuleOfLaw",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 47,
+      "date": "2022-10-30",
+      "year": 2022,
+      "title": "Morbi bridge collapse — 141 dead, bridge reopened without safety certificate",
+      "what": "A 19th-century suspension bridge in Morbi, Gujarat, collapsed killing at least 141 people including over 50 children. The bridge had reopened five days earlier without a required fitness certificate from municipal authorities. It had been handed to Oreva — a clock manufacturer — for maintenance. Nine arrested; the managing director was granted bail. The bridge had been in Oreva's charge since 2022 under a 15-year contract.",
+      "why": "A public safety failure in PM Modi's home state, in an election year, with documented regulatory non-compliance. The absence of fitness certification before reopening documented failure at multiple oversight levels.",
+      "category": [
+        "PublicSafetyFailure",
+        "Accountability",
+        "Governance"
+      ],
+      "institution": [
+        "StateGovernment",
+        "Municipality",
+        "Police"
+      ],
+      "preamble": [
+        "Justice",
+        "PublicWelfare"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 48,
+      "date": "2023-02-26",
+      "year": 2023,
+      "title": "Delhi Deputy CM Manish Sisodia arrested by CBI — AAP education minister jailed",
+      "what": "Manish Sisodia, Delhi Deputy CM and architect of the Delhi government's award-winning education reforms, was arrested by the CBI in connection with the Delhi liquor policy case. He spent 17 months in jail before the Supreme Court granted bail in August 2024, observing that 'bail is the rule, jail is the exception'. No conviction was recorded.",
+      "why": "The arrest of the cabinet minister responsible for education — during an ongoing AAP-BJP political conflict over Delhi — and 17 months' pretrial detention without conviction documented use of 'process as punishment' against an elected government.",
+      "category": [
+        "ArbitraryDetention",
+        "InstitutionalCompromise",
+        "ExecutiveOverreach"
+      ],
+      "institution": [
+        "CBI",
+        "ED",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Democracy",
+        "Liberty",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 49,
+      "date": "2024-03-21",
+      "year": 2024,
+      "title": "Delhi CM Arvind Kejriwal arrested by ED weeks before general election",
+      "what": "Arvind Kejriwal, Chief Minister of Delhi, was arrested by the Enforcement Directorate on 21 March 2024 — weeks before the general election — in connection with the liquor policy case. He governed from jail before the Supreme Court granted interim bail. He resigned as CM on 4 September 2024 after calling for early elections to Delhi. No conviction recorded.",
+      "why": "The arrest of a sitting Chief Minister mid-election campaign, without conviction, with no comparable action against BJP-governed states in similar cases, raised acute concerns about agency deployment for electoral advantage.",
+      "category": [
+        "ArbitraryDetention",
+        "ElectoralIntegrity",
+        "ExecutiveOverreach"
+      ],
+      "institution": [
+        "ED",
+        "PMO",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Democracy",
+        "Liberty",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 50,
+      "date": "2020-02-23",
+      "year": 2020,
+      "title": "Delhi riots — anti-Muslim violence following BJP leader's speech",
+      "what": "Communal violence broke out in northeast Delhi on 23 February 2020, killing at least 53 people (mostly Muslim) and injuring hundreds. The riots followed BJP leader Kapil Mishra's speech at a CAA counter-protest in which he gave police an ultimatum. Delhi Police — controlled by the Home Ministry — was widely criticised for inaction and in some documented cases complicity. No senior political figure was prosecuted.",
+      "why": "Pattern of impunity for communal incitement by ruling party figures, with accountability directed at Muslim protesters while instigators faced no criminal consequences.",
+      "category": [
+        "CommunalViolence",
+        "Accountability",
+        "MinorityPersecution"
+      ],
+      "institution": [
+        "Police",
+        "HomeMinistry",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Secularism",
+        "Justice",
+        "Equality"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 51,
+      "date": "2020-05-10",
+      "year": 2020,
+      "title": "Student activists Natasha Narwal, Devangana Kalita, Asif Iqbal Tanha arrested under UAPA for CAA protests",
+      "what": "Three student activists were arrested under the Unlawful Activities Prevention Act for their role in CAA protests. They spent over a year in jail. The Delhi High Court granted bail in June 2021, stating the state had 'failed to make out a prima facie case' and that the bar of the UAPA had been 'surmounted by' protests. The government challenged the bail order in the Supreme Court.",
+      "why": "UAPA applied to student protesters for organising demonstrations, treating protest as terrorism. The HC bail order explicitly rebuked the state — but the government's challenge to that bail set a chilling precedent.",
+      "category": [
+        "CivilLiberties",
+        "ArbitraryDetention",
+        "PressFreedom"
+      ],
+      "institution": [
+        "Police",
+        "HomeMinistry",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Liberty",
+        "Democracy"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 52,
+      "date": "2023-08-01",
+      "year": 2023,
+      "title": "Women wrestlers protest sexual harassment by WFI chief — met with police action",
+      "what": "India's top women wrestlers — Olympic medallists Vinesh Phogat, Bajrang Punia and Sakshi Malik — staged a months-long sit-in at Jantar Mantar demanding the arrest of Wrestling Federation of India chief Brij Bhushan Sharan Singh, a BJP MP, on sexual harassment charges including by a minor. Police removed them physically. Charges filed by police were repeatedly diluted.",
+      "why": "Olympic champions alleging sexual harassment by a sitting BJP MP faced police removal rather than accountability. Institutional protection of the accused over survivors documented structural failure in addressing harassment by the politically powerful.",
+      "category": [
+        "WomensRights",
+        "Accountability",
+        "InstitutionalCompromise"
+      ],
+      "institution": [
+        "Police",
+        "WFI",
+        "HomeMinistry",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Dignity",
+        "Justice",
+        "Equality"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 53,
+      "date": "2021-12-17",
+      "year": 2021,
+      "title": "Haridwar 'Dharma Sansad' — calls for genocide of Muslims made openly",
+      "what": "At a religious conclave in Haridwar, speakers including Yati Narsinghanand made open calls for Hindus to take up arms and kill Muslims to protect India. Videos went viral. The Supreme Court took suo motu cognisance. FIRs were filed weeks later after national and international outcry. Prosecutions remained slow.",
+      "why": "Genocidal speech made openly at a large public gathering, with delayed and limited state response, documented the normalisation of extreme anti-Muslim rhetoric and the inadequacy of hate speech enforcement.",
+      "category": [
+        "HateSpeech",
+        "MinorityPersecution",
+        "Accountability"
+      ],
+      "institution": [
+        "Police",
+        "StateGovernment",
+        "SupremeCourt"
+      ],
+      "preamble": [
+        "Secularism",
+        "Equality",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 54,
+      "date": "2012-07-20",
+      "year": 2012,
+      "title": "Maruti Suzuki Manesar workers' uprising — factory violence, 150 arrested",
+      "what": "Workers at the Maruti Suzuki plant in Manesar, Haryana, went on strike over union recognition. Violence broke out on 18 July 2012 in which a manager died. About 150 workers, mostly from contract labour, were arrested. 13 were convicted of murder in 2017 and sentenced to life. Labour rights groups documented that the violence followed sustained management violations of labour agreements.",
+      "why": "The case documented the vulnerability of contract workers in India's industrial belt, the criminalisation of labour action, and the absence of effective collective bargaining protections.",
+      "category": [
+        "LabourRights",
+        "CivilLiberties",
+        "Accountability"
+      ],
+      "institution": [
+        "Police",
+        "Judiciary",
+        "LabourMinistry"
+      ],
+      "preamble": [
+        "Justice",
+        "Equality"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "major"
+    },
+    {
+      "id": 55,
+      "date": "2026-04-13",
+      "year": 2026,
+      "title": "Noida factory workers' protest — tear gas, 300 arrested, wages eventually raised",
+      "what": "Factory workers in Noida went on strike demanding wage hikes amid rising living costs. On the fourth day, 13 April, protesters torched vehicles and pelted stones. Police fired tear gas. By 14 April, approximately 300 protesters had been arrested. The UP government approved a 20–21% minimum wage increase on 18 April after sustained pressure.",
+      "why": "Workers demanding living wages met with mass arrests and force before a grudging state response — documenting suppression of collective bargaining and use of police power against labour action.",
+      "category": [
+        "LabourRights",
+        "MassProtest",
+        "CivilLiberties"
+      ],
+      "institution": [
+        "Police",
+        "StateGovernment",
+        "LabourMinistry"
+      ],
+      "preamble": [
+        "Justice",
+        "Equality"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "major"
+    },
+    {
+      "id": 56,
+      "date": "2025-08-07",
+      "year": 2025,
+      "title": "Rahul Gandhi's 'Vote Chori' press conferences — systematic voter roll discrepancies alleged",
+      "what": "Leader of Opposition Rahul Gandhi held a series of press conferences presenting data on alleged electoral fraud. On 7 August 2025 he alleged 1 lakh fake voters in Mahadevapura, Karnataka. On 5 November 2025 he presented data on 25 lakh allegedly stolen Haryana votes — including a Brazilian model's photograph appearing on multiple Haryana voter IDs, 5.21 lakh alleged duplicate voters, and 1.24 lakh voters with fake photos. The ECI dismissed allegations, demanded signed affidavits, and refused to release digitally readable electoral rolls. The ECI had also previously ordered deletion of booth CCTV footage from the 2024 elections.",
+      "why": "Whether or not the specific allegations are proven, documented discrepancies in voter rolls entered the parliamentary record. The ECI's refusal to release digital voter data combined with CCTV deletion made independent verification structurally impossible — a democratic accountability gap irrespective of the fraud question.",
+      "category": [
+        "ElectoralIntegrity",
+        "Transparency",
+        "Democracy"
+      ],
+      "institution": [
+        "ElectionCommission",
+        "Parliament"
+      ],
+      "preamble": [
+        "Democracy",
+        "Integrity"
+      ],
+      "confidence": "Medium",
+      "severity": 3,
+      "size": "major"
+    },
+    {
+      "id": 57,
+      "date": "2026-04-08",
+      "year": 2026,
+      "title": "Chita Andolan — tribal women build funeral pyres to protest Ken-Betwa dam displacement",
+      "what": "On 8 April 2026, women in Chhatarpur district, Madhya Pradesh went into the forest around the Daudhan Dam site and came back carrying wood. They built funeral pyres from it and lay down on them. Some had ropes around their necks. Children sat nearby. Over 12 days, nearly 5,000 villagers from 40+ villages camped at the site, halting construction. Food and water supply to the camp was cut. Section 163 prohibitory orders were imposed before the protest even began. The 12-day protest ended on 16 April when district authorities promised SDM surveys of compensation irregularities. Protesters gave a 10-day deadline for action. The Ken-Betwa Link Project — India's first major river interlinking initiative at ₹44,000 crore — will fully submerge 8 villages and displace 16 more into the Panna Tiger Reserve. Over 5,000 families in Chhatarpur and 1,400 in Panna face displacement.",
+      "why": "Women lying on funeral pyres with ropes around their necks, saying displacement is worse than death — and the district administration not visiting the site for the entire first week. State response: cut food supply, impose assembly restrictions, promise a survey. No binding commitment.",
+      "category": [
+        "TribalRights",
+        "ForcedDisplacement",
+        "WomensRights",
+        "CivilLiberties",
+        "EnvironmentalRights"
+      ],
+      "institution": [
+        "StateGovernment",
+        "JalShaktiMinistry",
+        "ForestDepartment",
+        "Police"
+      ],
+      "preamble": [
+        "Justice",
+        "Equality",
+        "Liberty"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 58,
+      "date": "2026-04-06",
+      "year": 2026,
+      "title": "Kantamal village, Odisha: police cut electricity and raid tribal settlement for Vedanta bauxite mine road",
+      "what": "On the night of 6 April 2026, police entered Kantamal village in the Sijimali hills, Rayagada district, Odisha and cut the electricity supply before conducting a crackdown. By morning, 70 people were injured — 58 of them police. The trigger was a 3-km access road being built for a bauxite mine on 1,549 hectares allocated to Vedanta Limited in 2023 (699 hectares forest land). Villagers alleged the Gram Sabha resolutions approving the mine were fabricated — signatures forged, consent meetings recorded as complete that communities say never took place.",
+      "why": "A documented pattern of state power being deployed to clear tribal land for corporate mining under allegedly fabricated consent. The Gram Sabha fabrication allegations mirror what happened at Niyamgiri. Police cutting electricity before a night raid is a documented tactic of intimidation.",
+      "category": [
+        "TribalRights",
+        "ForcedDisplacement",
+        "CorporatePower",
+        "CivilLiberties",
+        "Accountability"
+      ],
+      "institution": [
+        "Police",
+        "StateGovernment",
+        "ForestDepartment",
+        "MinesMinistry"
+      ],
+      "preamble": [
+        "Justice",
+        "Equality",
+        "Liberty"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 59,
+      "date": "1950-02-26",
+      "year": 1950,
+      "title": "Preventive Detention Act enacted — detention without trial from independence",
+      "what": "The Preventive Detention Act 1950 allowed the government to detain any person without charge for up to one year on grounds of national security or public order. It was enacted within one month of the Constitution coming into force. Article 22 of the Constitution had specifically permitted such a law, meaning detention without trial was a constitutional feature from day one. The Act remained on the statute book until 1969.",
+      "why": "India's founding government built detention without trial into the constitutional architecture and immediately enacted enabling legislation — establishing a lineage of preventive detention laws (PDA→MISA→NSA→UAPA) that persists to the present.",
+      "category": [
+        "CivilLiberties",
+        "ArbitraryDetention",
+        "ConstitutionalChange"
+      ],
+      "institution": [
+        "Parliament",
+        "HomeMinistry"
+      ],
+      "preamble": [
+        "Liberty",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "major"
+    },
+    {
+      "id": 60,
+      "date": "1958-09-11",
+      "year": 1958,
+      "title": "AFSPA enacted — shoot-to-kill powers with immunity in Northeast India",
+      "what": "The Armed Forces (Special Powers) Act 1958 gave military personnel the power to shoot to kill, arrest without warrant, enter and search premises, and destroy property in 'disturbed areas' of the Northeast. Crucially, Section 6 prohibited any prosecution without prior sanction of the central government — effectively granting blanket immunity. Initially applied to the Naga Hills, it expanded progressively across all seven Northeast states. As of 2026, it remains in force in Manipur, Nagaland, Assam and parts of Arunachal Pradesh after 68 years.",
+      "why": "A law described by the UN Special Rapporteur on extrajudicial killings as 'clearly violating international law' has been continuously applied in India's Northeast for nearly seven decades. The Supreme Court's own data recorded 1,500+ extrajudicial killings attributable to AFSPA in Manipur alone by 2020. Not one prosecution has succeeded without central government sanction.",
+      "category": [
+        "CivilLiberties",
+        "ExtrajudicialAction",
+        "Accountability",
+        "TribalRights"
+      ],
+      "institution": [
+        "Parliament",
+        "MHA",
+        "ArmedForces"
+      ],
+      "preamble": [
+        "Justice",
+        "Liberty",
+        "Dignity"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 61,
+      "date": "1959-07-31",
+      "year": 1959,
+      "title": "Kerala's elected Communist government dismissed under Article 356 — first majoritarian misuse",
+      "what": "The Nehru government used Article 356 to dismiss the democratically elected EMS Namboodiripad government in Kerala — the first Communist government to win power through elections anywhere in the world. The EMS government retained a majority of 65 out of 114 MLAs. The dismissal followed an agitation orchestrated by the Congress party, the Catholic Church and the Nair Service Society against the government's progressive Education Bill and land reform legislation. Subsequently declassified British intelligence documents and historian Paul McGarr's research confirmed that the CIA, through US Ambassador Ellsworth Bunker, funded Congress leaders and trade unions to destabilise the government.",
+      "why": "Established the first precedent for using Article 356 to dismiss a majority-supported government for political reasons. It was invoked approximately 90 times over the following decades. Ambedkar had specifically warned in the Constituent Assembly that Article 356 would be abused — it was, within a decade of the Constitution coming into force.",
+      "category": [
+        "FederalStress",
+        "ConstitutionalChange",
+        "ElectoralIntegrity"
+      ],
+      "institution": [
+        "President",
+        "PMO",
+        "CongressParty"
+      ],
+      "preamble": [
+        "Democracy",
+        "Federalism",
+        "RuleOfLaw"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 62,
+      "date": "1962-10-26",
+      "year": 1962,
+      "title": "External Emergency declared after China war — fundamental rights curtailed",
+      "what": "Following the outbreak of the Sino-Indian War, President Radhakrishnan proclaimed an External Emergency under Article 352. Article 19 rights — freedom of speech, assembly, movement — were suspended for the duration. The emergency was not formally revoked until 1968, six years after the war ended in November 1962.",
+      "why": "India retained emergency-era restrictions on fundamental rights for six years after the military conflict ended, establishing a pattern of using external security to suppress internal freedoms long after the stated justification had passed.",
+      "category": [
+        "EmergencyPowers",
+        "CivilLiberties"
+      ],
+      "institution": [
+        "President",
+        "PMO",
+        "HomeMinistry"
+      ],
+      "preamble": [
+        "Liberty",
+        "Democracy"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "major"
+    },
+    {
+      "id": 63,
+      "date": "1967-03-01",
+      "year": 1967,
+      "title": "Naxalbari uprising and the decades-long criminalisation of agrarian dissent",
+      "what": "Landless peasant mobilisation in Naxalbari, West Bengal, demanding land redistribution was violently suppressed. The state deployed police and paramilitary forces. The movement's leadership was characterised as insurgent rather than political. This suppression and the subsequent adoption of the UAPA framework to criminalise agrarian and labour activism established a lasting template for treating structural inequality-driven dissent as terrorism.",
+      "why": "The state's response to Naxalbari set a 55-year precedent of deploying anti-terror legislation against activists, lawyers, academics, and journalists working on agrarian and tribal rights — most visibly in the Bhima Koregaon arrests of 2018.",
+      "category": [
+        "LabourRights",
+        "CivilLiberties",
+        "TribalRights"
+      ],
+      "institution": [
+        "StateGovernment",
+        "Police",
+        "HomeMinistry"
+      ],
+      "preamble": [
+        "Justice",
+        "Equality"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "major"
+    },
+    {
+      "id": 64,
+      "date": "1971-07-02",
+      "year": 1971,
+      "title": "MISA enacted — indefinite detention without trial, no judicial review",
+      "what": "The Maintenance of Internal Security Act 1971 gave the government sweeping powers: indefinite preventive detention, search and seizure without warrant, and wiretapping. It replaced the Preventive Detention Act with a far broader instrument. During the Emergency (1975–77), MISA was amended to place it in the 9th Schedule, making it totally immune from judicial review on fundamental rights grounds. Approximately 100,000 people — journalists, scholars, activists and opposition politicians — were detained under MISA during the Emergency.",
+      "why": "MISA was the direct instrument of the Emergency's political repression. Its placement beyond judicial review in the 9th Schedule was the Emergency's most constitutionally corrosive act after ADM Jabalpur.",
+      "category": [
+        "CivilLiberties",
+        "ArbitraryDetention",
+        "EmergencyPowers"
+      ],
+      "institution": [
+        "Parliament",
+        "HomeMinistry"
+      ],
+      "preamble": [
+        "Liberty",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 65,
+      "date": "1976-01-01",
+      "year": 1976,
+      "title": "Emergency forced sterilisation — 1.07 crore sterilisations, 1,774 deaths documented",
+      "what": "Under Sanjay Gandhi's Five-Point Programme during the Emergency, a mass forced sterilisation drive targeted the poor, marginalised communities and Muslims. Public officials were given sterilisation quotas; failure to meet them resulted in salary cuts or dismissal. Free healthcare, ration cards and housing were denied to families without sterilisation certificates. Police in Uttawar, Haryana, woke a Muslim-majority village at 3am, gathered men at gunpoint and conducted over 800 forcible vasectomies in a single day. The Shah Commission documented 1,774 sterilisation deaths and 34,988 people jailed without trial.",
+      "why": "State-directed reproductive violence, coercion of the poor, and disproportionate targeting of Muslims. The Shah Commission's documentation was the most thorough official accounting of democratic atrocities in Indian history — and was almost entirely ignored by subsequent governments.",
+      "category": [
+        "WomensRights",
+        "MinorityPersecution",
+        "EmergencyPowers",
+        "CivilLiberties"
+      ],
+      "institution": [
+        "PMO",
+        "HomeMinistry",
+        "StateGovernments"
+      ],
+      "preamble": [
+        "Dignity",
+        "Justice",
+        "Equality",
+        "Liberty"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 66,
+      "date": "1976-11-18",
+      "year": 1976,
+      "title": "42nd Amendment — 'mini-constitution' that subverted judicial review and federal structure",
+      "what": "The Constitution (42nd Amendment) Act 1976, passed during the Emergency with the opposition in jail, made sweeping changes: barred judicial review of constitutional amendments, gave primacy to Directive Principles over Fundamental Rights, extended Parliament's term to six years, gave the Centre power to deploy armed forces in states without their consent, added 'socialist' and 'secular' to the Preamble, and weakened High Court powers. It was the most extensive constitutional revision in Indian history.",
+      "why": "Passed while over 100,000 people were in detention without trial and Parliament had no meaningful opposition, the 42nd Amendment represented the Emergency's attempt to constitutionalise authoritarianism. The Janata government's 44th Amendment partially reversed it but key provisions remained.",
+      "category": [
+        "ConstitutionalChange",
+        "EmergencyPowers",
+        "FederalStress"
+      ],
+      "institution": [
+        "Parliament",
+        "PMO"
+      ],
+      "preamble": [
+        "Democracy",
+        "RuleOfLaw",
+        "Federalism"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 67,
+      "date": "1980-09-23",
+      "year": 1980,
+      "title": "National Security Act enacted — detention up to 12 months, no charges required",
+      "what": "The National Security Act 1980, enacted by Indira Gandhi's returning government, allowed detention for up to 12 months without charge. The detainee need not be informed of grounds for up to 10 days. No legal representation is permitted at the Advisory Board hearing. A 1993 report found 72.3% of 3,783 people detained under the NSA were subsequently released for lack of evidence. The Allahabad High Court in 2021 quashed 94 of 120 NSA detentions reviewed, finding systemic procedural violations.",
+      "why": "Replaced MISA (repealed 1977) with a similarly broad preventive detention framework within three years, demonstrating the executive's consistent preference for detention without trial across party lines. The NSA remains in force and is regularly misused against journalists, activists and minorities.",
+      "category": [
+        "CivilLiberties",
+        "ArbitraryDetention"
+      ],
+      "institution": [
+        "Parliament",
+        "HomeMinistry"
+      ],
+      "preamble": [
+        "Liberty",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 68,
+      "date": "1983-02-18",
+      "year": 1983,
+      "title": "Nellie massacre — 2,000+ Bengali Muslims killed in 6 hours, zero convictions",
+      "what": "On the morning of 18 February 1983, mobs in Nellie and 14 surrounding villages in central Assam killed between 1,800 and 3,000 Bengali Muslim residents over six hours, using machetes, crude firearms and arson. Official count: 2,191. The victims had lived in the region since the 1930s. Police had specific intelligence about the impending attack three days earlier and took no action. Despite 688 cases registered, not a single individual was ever convicted. In 1985, the Rajiv Gandhi government settled all 688 cases under the Assam Accord without trial.",
+      "why": "The single largest massacre of a minority community in post-independence India and the only major communal atrocity with zero convictions — a complete failure of every democratic accountability mechanism: police failed to prevent it, judiciary failed to punish it, and the political process formally extinguished prosecution.",
+      "category": [
+        "CommunalViolence",
+        "Accountability",
+        "MinorityPersecution"
+      ],
+      "institution": [
+        "Police",
+        "StateGovernment",
+        "Parliament"
+      ],
+      "preamble": [
+        "Justice",
+        "Secularism",
+        "Equality"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 69,
+      "date": "1985-07-25",
+      "year": 1985,
+      "title": "Shah Bano case — Supreme Court ruling reversed by legislation under Muslim community pressure",
+      "what": "The Supreme Court upheld Muslim divorcee Shah Bano's right to maintenance under Section 125 CrPC in a unanimous verdict. Following protests from Muslim conservative organisations claiming it violated personal law, Prime Minister Rajiv Gandhi passed the Muslim Women (Protection of Rights on Divorce) Act 1986, which effectively nullified the judgment and denied Muslim women the right to maintenance available to all other Indian women.",
+      "why": "The legislative reversal of a Supreme Court judgment to appease religious conservatives established that fundamental rights could be restricted on grounds of religious community identity — a structural vulnerability the archive documents as recurring.",
+      "category": [
+        "WomensRights",
+        "RuleOfLaw",
+        "MinorityRights"
+      ],
+      "institution": [
+        "Parliament",
+        "PMO",
+        "SupremeCourt"
+      ],
+      "preamble": [
+        "Equality",
+        "Justice",
+        "Dignity"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "major"
+    },
+    {
+      "id": 70,
+      "date": "1987-05-22",
+      "year": 1987,
+      "title": "Hashimpura massacre — 42 Muslim men shot by UP police and dumped in canal",
+      "what": "On 22 May 1987, during communal unrest in Meerut, 19 personnel of the Provincial Armed Constabulary rounded up 42 Muslim daily-wage workers from the Hashimpura locality, drove them in trucks to irrigation canals on the outskirts of the city, shot them, and dumped bodies in the water. A few survivors swam to safety and testified. The trial took 31 years. In 2018, the Delhi High Court convicted all 16 surviving accused and sentenced them to life imprisonment — the first conviction in a case of this kind.",
+      "why": "42 men executed by the police for being Muslim during communal unrest, with full state impunity for 31 years. The eventual conviction was the exception to a general pattern of police acquittal in communal violence cases.",
+      "category": [
+        "CommunalViolence",
+        "Accountability",
+        "MinorityPersecution"
+      ],
+      "institution": [
+        "Police",
+        "StateGovernment",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Justice",
+        "Equality",
+        "Secularism"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 71,
+      "date": "1984-06-06",
+      "year": 1984,
+      "title": "Operation Blue Star — army assault on the Golden Temple",
+      "what": "The Indian Army launched Operation Blue Star on 6 June 1984 to remove Sikh separatist militants led by Jarnail Singh Bhindranwale who had occupied the Harmandir Sahib (Golden Temple) complex in Amritsar. Hundreds of civilians and pilgrims were killed alongside militants. The sacred Akal Takht was damaged. In October 1984, PM Indira Gandhi was assassinated by two Sikh bodyguards in retaliation.",
+      "why": "The military assault on the holiest site in Sikhism, during a major religious anniversary (pilgrims were present), with significant civilian casualties, caused a rupture in the relationship between the Sikh community and the Indian state that directly precipitated Gandhi's assassination and the subsequent 1984 pogrom.",
+      "category": [
+        "MilitaryOperation",
+        "MinorityPersecution",
+        "CivilLiberties"
+      ],
+      "institution": [
+        "PMO",
+        "ArmedForces",
+        "HomeMinistry"
+      ],
+      "preamble": [
+        "Secularism",
+        "Justice",
+        "RuleOfLaw"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 72,
+      "date": "1985-01-01",
+      "year": 1985,
+      "title": "Terrorist and Disruptive Activities Act (TADA) — India's first anti-terror law with extreme powers",
+      "what": "TADA allowed detention for up to one year without bail, admission of confessions before a police officer as evidence, in-camera trials, and reversal of the burden of proof. It was applied not just to terrorism but to trade union activists, journalists and farmers' leaders. By 1992–93, TADA was disproportionately used against Muslims in communal violence contexts — the majority arrested were Muslim, while Hindu participants in the same violence were not charged. TADA was allowed to lapse in 1995 after sustained human rights criticism.",
+      "why": "India's anti-terror legislation architecture began with TADA, establishing a pattern of: extreme powers justified by security, application against minorities and dissidents, and eventual replacement with new legislation (POTA 2002, UAPA 2008) that replicated or extended the same powers.",
+      "category": [
+        "CivilLiberties",
+        "ArbitraryDetention",
+        "MinorityPersecution"
+      ],
+      "institution": [
+        "Parliament",
+        "HomeMinistry",
+        "Police"
+      ],
+      "preamble": [
+        "Liberty",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 73,
+      "date": "1989-10-24",
+      "year": 1989,
+      "title": "Bhagalpur riots — 1,000 Muslims killed, SP cited for failing to prevent it",
+      "what": "Beginning 24 October 1989, communal violence swept Bhagalpur, Bihar and 250 surrounding villages, killing over 1,000 people (approximately 900 Muslim) and displacing 50,000. The violence was linked to VHP agitations around the Babri Masjid dispute. The Inquiry Commission found Superintendent of Police KS Dwivedi 'wholly responsible' for failing to control the violence. Both subsequent Bihar governments — Congress and Janata — declined to prosecute because key accused belonged to their electoral constituencies.",
+      "why": "Documented the pattern of communal massacre followed by political impunity: commission findings naming individuals, no prosecution, accused integrated into political networks. The commission chair noted the investigation was 'reminiscent of searches in occupied Europe' in describing police conduct.",
+      "category": [
+        "CommunalViolence",
+        "Accountability",
+        "MinorityPersecution"
+      ],
+      "institution": [
+        "Police",
+        "StateGovernment",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Justice",
+        "Secularism",
+        "Equality"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 74,
+      "date": "1990-09-25",
+      "year": 1990,
+      "title": "LK Advani's Rath Yatra — communal mobilisation that directly preceded Babri demolition",
+      "what": "BJP president LK Advani began a 10,000-km Rath Yatra from Somnath to Ayodhya on 25 September 1990 in a truck styled as a chariot, with the Ram idol at the front. The procession left a documented trail of communal violence in every city it passed through. Advani was arrested in Bihar on 23 October. The yatra established communal Hindu nationalist mobilisation as mainstream electoral politics, and directly set the conditions for the 1992 Babri Masjid demolition.",
+      "why": "State-permitted political procession that documented trail of communal violence marks the mainstreaming of Hindutva mobilisation as electoral strategy — a watershed moment in the history of India's secular constitutional framework.",
+      "category": [
+        "CommunalViolence",
+        "ElectoralPolitics",
+        "MinorityPersecution"
+      ],
+      "institution": [
+        "BJP",
+        "StateGovernments",
+        "HomeMinistry"
+      ],
+      "preamble": [
+        "Secularism",
+        "Democracy",
+        "Equality"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 75,
+      "date": "1993-01-06",
+      "year": 1993,
+      "title": "1992–93 Bombay riots — over 900 killed, Srikrishna Commission finds Shiv Sena and police complicit",
+      "what": "Following the Babri Masjid demolition, riots engulfed Bombay in two waves: December 1992 and January 1993. Official death toll: 900. The Justice Srikrishna Commission (1998) found that Shiv Sena cadres and leaders had 'planned and organised' the second wave, that police had committed acts of communal bias, and specifically named Shiv Sena chief Bal Thackeray as bearing 'moral responsibility'. No prosecutions were initiated. The Srikrishna report was shelved by the subsequent Shiv Sena-BJP state government.",
+      "why": "Documented collusion between a major political party, state police and communal violence — with an official commission's findings of named perpetrators, followed by complete impunity. The shelving of the Srikrishna report became a landmark case study in the political management of anti-Muslim violence.",
+      "category": [
+        "CommunalViolence",
+        "Accountability",
+        "MinorityPersecution",
+        "PressFreedom"
+      ],
+      "institution": [
+        "StateGovernment",
+        "Police",
+        "BJP",
+        "ShivSena"
+      ],
+      "preamble": [
+        "Secularism",
+        "Justice",
+        "Equality"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 76,
+      "date": "1994-10-28",
+      "year": 1994,
+      "title": "Irom Sharmila begins 16-year hunger strike demanding repeal of AFSPA",
+      "what": "Manipuri activist Irom Chanu Sharmila began a hunger strike on 2 November 2000 (noted as 1994 start of her activism) following the Malom massacre in which Assam Rifles personnel killed 10 civilians, including a 62-year-old woman and an 18-year-old student, at a bus stop in Manipur. She was force-fed through a nasal tube and kept in judicial custody — charged with attempted suicide — for 16 years. She ended the fast in 2016 without the AFSPA being repealed.",
+      "why": "A 16-year hunger strike met not with political engagement but with repeated arrest and force-feeding. The government's criminalisation of a non-violent protest demanding accountability for extrajudicial killings is a documented case of the state's preferred response to dissent from conflict zones.",
+      "category": [
+        "CivilLiberties",
+        "ExtrajudicialAction",
+        "Accountability",
+        "WomensRights"
+      ],
+      "institution": [
+        "HomeMinistry",
+        "Police",
+        "ArmedForces"
+      ],
+      "preamble": [
+        "Liberty",
+        "Justice",
+        "Dignity"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "minor"
+    },
+    {
+      "id": 77,
+      "date": "2000-11-02",
+      "year": 2000,
+      "title": "Malom massacre — 10 civilians killed by Assam Rifles at bus stop under AFSPA",
+      "what": "On 2 November 2000, personnel of the 8th Assam Rifles opened fire on civilians waiting at a bus stop in Malom village, Imphal, Manipur, killing 10 people including an 18-year-old National Child Bravery Award winner and a 62-year-old woman. No prosecution was initiated. Under AFSPA, Central Government sanction was required to prosecute — it was never granted.",
+      "why": "Ten civilians killed at a bus stop. No trial. No prosecution possible without government permission. One case among over 1,500 extrajudicial killings attributed to AFSPA forces in Manipur recorded by the Supreme Court by 2020.",
+      "category": [
+        "ExtrajudicialAction",
+        "Accountability",
+        "CivilLiberties"
+      ],
+      "institution": [
+        "ArmedForces",
+        "HomeMinistry",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Justice",
+        "Dignity",
+        "Liberty"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 78,
+      "date": "2002-03-18",
+      "year": 2002,
+      "title": "Naroda Patiya massacre — 97 Muslims killed in Gujarat, VHP and BJP linked",
+      "what": "On 28 February 2002, a mob of approximately 10,000 attacked the Naroda Patiya neighbourhood of Ahmedabad, killing at least 97 Muslims, including women and children. The mob was armed. VHP and Bajrang Dal leaders were identified as instigators. The Special Investigation Team (SIT) convicted Maya Kodnani — a sitting BJP MLA and minister in Modi's cabinet — to 28 years imprisonment in 2012 (later acquitted on appeal in 2018). Babu Bajrangi, a VHP leader whose admission of killing was secretly filmed by Tehelka, received life imprisonment.",
+      "why": "The worst single incident of the 2002 Gujarat pogrom. A sitting government minister was convicted of leading a massacre — the most serious such conviction in post-independence India — before the conviction was later overturned on appeal, illustrating both the extent of political involvement in communal violence and the limits of accountability.",
+      "category": [
+        "CommunalViolence",
+        "Accountability",
+        "MinorityPersecution"
+      ],
+      "institution": [
+        "StateGovernment",
+        "VHP",
+        "BajrangDal",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Justice",
+        "Secularism",
+        "Equality"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 79,
+      "date": "2002-04-30",
+      "year": 2002,
+      "title": "POTA enacted — Prevention of Terrorism Act replacing lapsed TADA",
+      "what": "The Prevention of Terrorism Act 2002 reinstated the key powers of TADA that had lapsed in 1995: detention without bail, confessions to police as evidence, in-camera proceedings. It was applied within months against anti-Gujarat-riot activists and civil society groups, not only against terrorists. The Manmohan Singh government repealed POTA in 2004. The 2008 amendment to UAPA then restored and expanded similar powers, creating what critics called 'POTA by another name'.",
+      "why": "Documents the recycling of anti-terror legislation: TADA lapses → POTA enacted → POTA repealed → UAPA expanded. Each iteration retained the core feature of extraordinary state power with limited judicial oversight, documenting the executive's structural preference for detention without charge.",
+      "category": [
+        "CivilLiberties",
+        "ArbitraryDetention"
+      ],
+      "institution": [
+        "Parliament",
+        "HomeMinistry"
+      ],
+      "preamble": [
+        "Liberty",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "major"
+    },
+    {
+      "id": 80,
+      "date": "2004-12-23",
+      "year": 2004,
+      "title": "Tehelka sting captures Gujarat riot perpetrators boasting of killings on camera",
+      "what": "Journalist Ashish Khetan and the Tehelka team conducted an undercover investigation in which perpetrators of the 2002 Gujarat riots — including VHP leader Babu Bajrangi and others — were secretly filmed boasting about killings, gang rapes and the burning of alive of Muslims. Bajrangi described how children and pregnant women were murdered. He said Chief Minister Narendra Modi had given them '72 hours' to do what they wanted.",
+      "why": "Provided video documentation of both the killings and the perpetrators' impunity. Bajrangi's direct claim of political sanction from the CM level was the most explicit on-record allegation of political direction for communal violence in Indian history.",
+      "category": [
+        "CommunalViolence",
+        "Accountability",
+        "PressFreedom"
+      ],
+      "institution": [
+        "BJP",
+        "VHP",
+        "StateGovernment"
+      ],
+      "preamble": [
+        "Justice",
+        "Secularism",
+        "Integrity"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 81,
+      "date": "2006-09-14",
+      "year": 2006,
+      "title": "Khairlanji massacre — four Dalit family members killed, caste violence with impunity",
+      "what": "In Khairlanji village, Maharashtra, on 29 September 2006, a mob of upper-caste villagers attacked the Bhotmange family — the only Dalit family in the village — killing four members including two women who were paraded naked before being murdered. The attack was in retaliation for the family supporting a road survey. Local police initially refused to register a case. Mass Dalit protests erupted across Maharashtra.",
+      "why": "Documented the intersection of caste violence, police complicity, and institutional impunity in rural Maharashtra. The case demonstrated how untouchability-linked violence persisted under nominally equal laws and drew comparisons with the absence of accountability for communal violence against Muslims.",
+      "category": [
+        "CasteViolence",
+        "Accountability",
+        "WomensRights",
+        "DalitRights"
+      ],
+      "institution": [
+        "Police",
+        "StateGovernment",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Equality",
+        "Justice",
+        "Dignity"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 82,
+      "date": "2007-09-12",
+      "year": 2007,
+      "title": "Mecca Masjid bombing, Samjhauta Express — Muslim men detained, Hindu nationalists eventually convicted",
+      "what": "On 18 May 2007, a bomb exploded inside the Mecca Masjid in Hyderabad during Friday prayers, killing 14 people. Scores of Muslims were detained and tortured under POTA and other provisions. In 2017, the NIA dropped charges against the accused Muslim men, and the investigation shifted to Hindutva networks. In 2019, a special NIA court acquitted all accused in the Samjhauta Express bombing (68 killed in 2007) and Mecca Masjid case on grounds of insufficient evidence. The investigative reversal — from Muslim detainees to Hindutva suspects — documented the consequences of premature arrest under anti-terror frameworks.",
+      "why": "Documented 'reverse radicalism' investigations — cases where Muslim men were tortured into false confessions, held for years, and eventually released while Hindutva suspects were acquitted. Exposed how anti-terror laws were deployed along communal lines in the 2000s.",
+      "category": [
+        "ArbitraryDetention",
+        "MinorityPersecution",
+        "Accountability"
+      ],
+      "institution": [
+        "Police",
+        "NIA",
+        "HomeMinistry",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Justice",
+        "Equality",
+        "Liberty"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 83,
+      "date": "2008-07-15",
+      "year": 2008,
+      "title": "UAPA amended to designate individuals as terrorists — first legislative criminalisation of persons",
+      "what": "The Unlawful Activities (Prevention) Amendment Act 2008 dramatically expanded UAPA's scope, enabling the government to designate individuals (not just organisations) as terrorists, authorising 180-day detention without charge (vs 60 days under ordinary law), and permitting property attachment. In 2019, a further amendment extended the designation power. Human rights groups documented over 10,000 UAPA arrests between 2016 and 2021, with over 97% still under trial (not convicted).",
+      "why": "The 2008 amendment created the legal basis for what critics call 'lawfare' — using the legal process itself as punishment. A 97% under-trial rate means UAPA imprisonment is functionally pre-conviction incarceration of indefinite duration.",
+      "category": [
+        "CivilLiberties",
+        "ArbitraryDetention",
+        "PressFreedom"
+      ],
+      "institution": [
+        "Parliament",
+        "HomeMinistry"
+      ],
+      "preamble": [
+        "Liberty",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 84,
+      "date": "2013-08-28",
+      "year": 2013,
+      "title": "Muzaffarnagar riots — 65 killed, 50,000 displaced, BJP leaders prosecuted and acquitted",
+      "what": "Communal riots in Muzaffarnagar and Shamli districts of Uttar Pradesh killed at least 65 people and displaced approximately 50,000 Muslims into camps. The violence followed months of VHP-linked mobilisation and inflammatory videos (later proven fake) circulated on social media. BJP leaders Sangeet Som and Suresh Rana were charged with incitement. Both were acquitted by 2022. Several camps remained active for years; some victims never returned home.",
+      "why": "Documented the use of fake communal content on social media to trigger targeted displacement of a religious minority at scale — with political incitement, state failure to prevent violence, and post-riot immunity for instigators.",
+      "category": [
+        "CommunalViolence",
+        "MinorityPersecution",
+        "Accountability",
+        "DigitalRights"
+      ],
+      "institution": [
+        "StateGovernment",
+        "Police",
+        "BJP",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Secularism",
+        "Justice",
+        "Equality"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 85,
+      "date": "2013-12-11",
+      "year": 2013,
+      "title": "Supreme Court reinstates Section 377 — recriminalises homosexuality",
+      "what": "The Supreme Court overruled the Delhi High Court's 2009 judgment that had decriminalised consensual same-sex relations between adults. The two-judge bench held that amending Section 377 was a matter for Parliament, not courts. The judgment affected millions of LGBTQ+ Indians and remained in force until the Constitution Bench's Navtej Singh Johar judgment in 2018.",
+      "why": "A five-year reversal of constitutionally recognised rights, in which the Supreme Court deferred to legislative inaction on fundamental rights — demonstrating that rights can be substantively reduced through judicial interpretation alone.",
+      "category": [
+        "LGBTQRights",
+        "CivilLiberties",
+        "LandmarkJudgment"
+      ],
+      "institution": [
+        "SupremeCourt"
+      ],
+      "preamble": [
+        "Dignity",
+        "Liberty",
+        "Equality"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 86,
+      "date": "2018-09-06",
+      "year": 2018,
+      "title": "Navtej Singh Johar judgment — Section 377 decriminalised after 157 years",
+      "what": "A five-judge Constitution Bench unanimously read down Section 377 of the IPC, holding that consensual adult same-sex relations were protected by Articles 14, 19, and 21. Chief Justice Misra's judgment stated: 'History owes an apology to the members of this community.' The Court specifically noted the state had failed to protect constitutional rights against social morality.",
+      "why": "After 157 years of colonial criminalisation and a five-year regressive interlude after the 2013 SC reversal, a fundamental right was finally restored — but the five-year delay documented how quickly the Court had previously capitulated to conservative pressure.",
+      "category": [
+        "LGBTQRights",
+        "LandmarkJudgment",
+        "FundamentalRights"
+      ],
+      "institution": [
+        "SupremeCourt"
+      ],
+      "preamble": [
+        "Dignity",
+        "Liberty",
+        "Equality"
+      ],
+      "confidence": "High",
+      "severity": 1,
+      "size": "major"
+    },
+    {
+      "id": 87,
+      "date": "2016-02-11",
+      "year": 2016,
+      "title": "JNU sedition — Kanhaiya Kumar arrested, students charged with 'anti-national' speech",
+      "what": "Following a protest at Jawaharlal Nehru University over the hanging of Afzal Guru (executed 2013 for the 2001 Parliament attack), student union president Kanhaiya Kumar was arrested on charges of sedition. A video of anti-India slogans was shown on national television — later determined by experts to have been selectively edited or doctored. ABVP members and BJP leaders publicly identified students. Journalists covering the court appearance were attacked by lawyers inside the court premises while police watched. Charges against Kumar were not withdrawn until a Delhi court in 2021.",
+      "why": "The arrest of a student union president on doctored video evidence, the courthouse attack on journalists, and state media's amplification of 'anti-national' framing against a campus protest documented the tools being deployed against academic and political dissent.",
+      "category": [
+        "AcademicFreedom",
+        "PressFreedom",
+        "CivilLiberties",
+        "SeditionLaw"
+      ],
+      "institution": [
+        "Police",
+        "HomeMinistry",
+        "BJP",
+        "Media"
+      ],
+      "preamble": [
+        "Liberty",
+        "Democracy"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "major"
+    },
+    {
+      "id": 88,
+      "date": "2019-07-24",
+      "year": 2019,
+      "title": "UAPA amended — government can now designate individuals as terrorists without trial or conviction",
+      "what": "The Unlawful Activities (Prevention) Amendment Act 2019 gave the Home Ministry power to designate any individual as a 'terrorist' — adding their name to a schedule — without charge, trial or conviction. The designation triggers property attachment, travel restrictions, and social consequences. The amendment passed despite opposition resistance in the Lok Sabha and faced criticism that it created 'civil death' for accused persons without due process.",
+      "why": "Enabled the executive to impose punishments associated with terrorism conviction — property seizure, movement restriction, social stigma — without any judicial finding of guilt. Extended the 2008 UAPA's logic from organisations to individuals.",
+      "category": [
+        "CivilLiberties",
+        "ArbitraryDetention",
+        "DueProcess"
+      ],
+      "institution": [
+        "Parliament",
+        "HomeMinistry"
+      ],
+      "preamble": [
+        "Liberty",
+        "Justice",
+        "RuleOfLaw"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 89,
+      "date": "2019-09-05",
+      "year": 2019,
+      "title": "RTI Amendment Act — information commissioners' independence compromised",
+      "what": "The Right to Information (Amendment) Act 2019 changed the terms of service, salary and tenure of the Chief Information Commissioner and Information Commissioners from fixed statutory terms to government-determined conditions. Previously protected from government interference, commissioners' terms of office became dependent on executive discretion. Opposition parties and RTI activists argued this would deter commissioners from passing orders adverse to the government.",
+      "why": "The RTI Act 2005 was India's landmark transparency legislation. The 2019 amendments subordinated the independence of its enforcement authority to the executive — precisely the branch whose activities RTI was designed to scrutinise.",
+      "category": [
+        "Transparency",
+        "RTI",
+        "InstitutionalIndependence"
+      ],
+      "institution": [
+        "Parliament",
+        "HomeMinistry"
+      ],
+      "preamble": [
+        "Democracy",
+        "Integrity"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "major"
+    },
+    {
+      "id": 90,
+      "date": "2023-04-27",
+      "year": 2023,
+      "title": "Teesta Setalvad arrested — activist who documented 2002 Gujarat riots jailed",
+      "what": "Human rights activist Teesta Setalvad, who had spent two decades documenting and pursuing accountability for the 2002 Gujarat riots, was arrested by the Gujarat police on 25 June 2022 on charges of fabricating evidence. She had been a witness in earlier Supreme Court proceedings. She was denied bail for months. The Supreme Court eventually granted bail in September 2022. In July 2023, a Gujarat sessions court dismissed one FIR. Critics noted the arrest followed the Supreme Court's closure of the Zakia Jafri case — in which Setalvad had assisted — immediately after which the Court made remarks about those who 'kept the pot boiling'.",
+      "why": "The arrest of a 20-year accountability activist within days of a Supreme Court closure order, following judicial remarks about those 'keeping the pot boiling', documented the use of criminal law to punish accountability work on communal violence.",
+      "category": [
+        "PressFreedom",
+        "Accountability",
+        "CivilLiberties",
+        "ArbitraryDetention"
+      ],
+      "institution": [
+        "Police",
+        "StateGovernment",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Justice",
+        "Liberty",
+        "Democracy"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 91,
+      "date": "2024-11-13",
+      "year": 2024,
+      "title": "Sambhal mosque survey sparks violence — 4 killed as crowds fired on",
+      "what": "A court-ordered survey of the Shahi Jama Masjid in Sambhal, Uttar Pradesh — commissioned within hours of a Hindu petition claiming the mosque stood on a temple site — triggered violence on 24 November 2024. Police fired on crowds, killing at least 4 people and injuring dozens. The survey was the 20th such mosque/dargah targeted under similar petitions following the Varanasi and Mathura cases. Critics noted such surveys had been explicitly barred under the Places of Worship (Special Provisions) Act 1991.",
+      "why": "Documented the pattern of court-sanctioned mosque surveys under the Places of Worship Act's apparent exclusion of 'disputed structures' — with a direct line from the 1992 Babri Masjid demolition precedent to systematic targeting of Muslim religious sites in 2024.",
+      "category": [
+        "MinorityPersecution",
+        "CommunalViolence",
+        "RuleOfLaw",
+        "JudicialIntegrity"
+      ],
+      "institution": [
+        "Judiciary",
+        "Police",
+        "StateGovernment"
+      ],
+      "preamble": [
+        "Secularism",
+        "Equality",
+        "RuleOfLaw"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 93,
+      "date": "2021-07-05",
+      "year": 2021,
+      "title": "Stan Swamy — 84-year-old Jesuit priest dies in custody; denied a straw for his Parkinson's",
+      "what": "Father Stan Swamy, an 84-year-old Jesuit priest and tribal rights activist, died in judicial custody at Holy Family Hospital, Mumbai on 5 July 2021 — 270 days after his arrest. He had advanced Parkinson's disease and was the oldest person ever charged with terrorism in India. The NIA arrested him on 8 October 2020 without a warrant at his residence in Ranchi. Prison authorities initially denied him a straw and sipper to help with his Parkinson's. His bail was rejected multiple times. He died the day before a scheduled bail hearing. Digital forensics firm Arsenal Consulting found in December 2022 that files used to implicate him had been planted on his device by a hacker. The UN Working Group on Arbitrary Detention declared his detention arbitrary and his death 'utterly preventable'.",
+      "why": "India's oldest terrorist accused died in custody before a trial began, while evidence of planted digital files emerged post-mortem. The state's response to requests for a straw — an implement for a Parkinson's patient to drink — became the symbol of institutional indifference to the life of an 84-year-old man who had spent his career defending Adivasi communities.",
+      "category": [
+        "ArbitraryDetention",
+        "TribalRights",
+        "CivilLiberties",
+        "Accountability",
+        "UAPA"
+      ],
+      "institution": [
+        "NIA",
+        "HomeMinistry",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Justice",
+        "Liberty",
+        "Dignity"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 94,
+      "date": "2020-09-13",
+      "year": 2020,
+      "title": "Umar Khalid — student activist jailed 5+ years without trial for 'conspiracy' behind Delhi riots",
+      "what": "Umar Khalid, a former JNU research scholar and anti-CAA protest organiser, was arrested by Delhi Police Special Cell on 13 September 2020 under UAPA and sedition, charged with conspiring to cause the February 2020 Delhi riots through speeches he gave weeks before the violence. By 2026, he had spent over five years in Tihar Jail without a trial commencing. Bail was denied by the sessions court (March 2022), Delhi High Court (October 2022) and the Supreme Court (January 2026). The SC denied bail to Khalid and Sharjeel Imam while granting conditional bail to five co-accused with 'ancillary' roles — distinguishing the two by describing them as alleged 'central conspirators'. A Delhi court had already acquitted Khalid in a separate stone-pelting case in December 2022.",
+      "why": "The prosecution's case rests on WhatsApp group membership, speeches made weeks before violence, and attendance at protests — treated as evidence of terrorist conspiracy under UAPA's near-impossible bail threshold. Five years without trial, acquitted in one related case, bail denied while co-accused are released. Documents a system where UAPA imprisonment is functionally pre-conviction incarceration of indefinite duration.",
+      "category": [
+        "ArbitraryDetention",
+        "CivilLiberties",
+        "UAPA",
+        "MinorityPersecution"
+      ],
+      "institution": [
+        "Police",
+        "HomeMinistry",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Liberty",
+        "Justice",
+        "Democracy"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 95,
+      "date": "2017-09-05",
+      "year": 2017,
+      "title": "Gauri Lankesh — journalist and Hindutva critic shot dead at her home in Bengaluru",
+      "what": "Gauri Lankesh, 55, editor of the Kannada weekly Gauri Lankesh Patrike and a prominent critic of Hindu nationalism, was shot dead by two gunmen on a motorcycle at the entrance to her home in Bengaluru on the night of 5 September 2017. She had been the target of two BJP-linked defamation suits and had received sustained threats. Investigation by the Special Investigation Team named members of a Hindutva organisation as perpetrators. She was the third rationalist-activist journalist to be killed in Karnataka in three years after MM Kalburgi (2015) and Govind Pansare (2015).",
+      "why": "The third journalist assassination in Karnataka in three years, all critics of Hindu nationalism, all by gunmen on motorcycles. The pattern of targeting rationalist and secularist public voices with lethal violence, and the response on social media — Modi-followed accounts calling it a dog's death — documented both the physical and digital dimensions of journalist intimidation.",
+      "category": [
+        "PressFreedom",
+        "Accountability",
+        "MinorityPersecution"
+      ],
+      "institution": [
+        "Police",
+        "SIT",
+        "HinduOrganisations"
+      ],
+      "preamble": [
+        "Liberty",
+        "Democracy",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 96,
+      "date": "2010-12-24",
+      "year": 2010,
+      "title": "Dr Binayak Sen convicted of sedition and sentenced to life — for being a doctor in Chhattisgarh",
+      "what": "Dr Binayak Sen, a paediatrician who had spent three decades providing healthcare to Adivasi communities in Chhattisgarh, was convicted of sedition and conspiracy by the Raipur Sessions Court on 24 December 2010 and sentenced to life imprisonment. He was accused of passing letters between a jailed Maoist leader and another person — letters which he had taken into the jail with official permission as a doctor. No act of violence was alleged. 22 Nobel laureates appealed for his release. The Supreme Court granted bail in April 2011, questioning the sedition charge and noting 'possession of a document does not mean you subscribe to its content'.",
+      "why": "A doctor visiting a patient in jail under official permission, convicted of sedition and sentenced to life. The Amartya Sen-condemned judgment — immediately questioned by the Supreme Court — documented how India's security legislation could criminalise health workers who served communities in conflict zones.",
+      "category": [
+        "CivilLiberties",
+        "ArbitraryDetention",
+        "TribalRights",
+        "SeditionLaw"
+      ],
+      "institution": [
+        "Police",
+        "StateGovernment",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Liberty",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 97,
+      "date": "2020-09-29",
+      "year": 2020,
+      "title": "Hathras: Dalit teenager gang-raped and killed — body forcibly cremated at 3am without family",
+      "what": "A 19-year-old Dalit woman was gang-raped and killed in Hathras, Uttar Pradesh by four upper-caste men on 14 September 2020. She died of injuries on 29 September. At 3am on 30 September, police cremated her body in an open field without her family's consent, locking them inside their home. Her brother told reporters: 'We kept shouting from inside the house but they did not listen.' The DM was filmed pressuring the family to change their statements. UP Police initially denied rape, claimed no semen was found. The journalist Siddique Kappan was arrested under UAPA while travelling to Hathras to report on the case. The Allahabad High Court took suo motu cognisance of the cremation, stating it 'shocked our conscience'.",
+      "why": "The cremation of a Dalit rape victim's body at 3am to destroy evidence, while her family was locked inside their home by police — followed by the arrest of a journalist travelling to report it — documented caste, gender and press freedom violations in the same case.",
+      "category": [
+        "WomensRights",
+        "CasteViolence",
+        "DalitRights",
+        "Accountability",
+        "PressFreedom"
+      ],
+      "institution": [
+        "Police",
+        "StateGovernment",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Dignity",
+        "Justice",
+        "Equality"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 98,
+      "date": "2020-10-05",
+      "year": 2020,
+      "title": "Siddique Kappan — journalist arrested under UAPA while travelling to report Hathras rape case",
+      "what": "Kerala journalist Siddique Kappan, 41, was arrested by Uttar Pradesh Police on 5 October 2020 at a toll plaza in Mathura while travelling to Hathras with three others to report the rape and murder case. He was charged under UAPA, sedition (Sec 124A), and multiple IPC sections. For 43 days he had no access to a lawyer. He was held in Mathura jail for over two years before the Allahabad High Court granted bail in December 2022. He was released in February 2023 after over 28 months of detention.",
+      "why": "A journalist travelling to cover a rape case was arrested before he reached the scene, charged with terrorism, denied a lawyer for 43 days, and held for over two years. The case documented the use of anti-terror law to prevent reporting of state failures in cases involving Dalit women.",
+      "category": [
+        "PressFreedom",
+        "ArbitraryDetention",
+        "UAPA",
+        "CasteViolence"
+      ],
+      "institution": [
+        "Police",
+        "HomeMinistry",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Liberty",
+        "Justice",
+        "Democracy"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 99,
+      "date": "2014-01-01",
+      "year": 2014,
+      "title": "Sedition law used against 13,000+ people 2014–2022 — 326 cases, 6 convictions",
+      "what": "Data compiled by the Indian Civil Liberties Union and media organisations found that between 2014 and 2019, 326 sedition cases were filed resulting in only 6 convictions. Between 2014 and 2022, over 13,000 people were charged. Cases targeted climate activists (Disha Ravi), students (JNU), farmers' protest supporters, comedians, journalists, academics, and cartoon artists (Aseem Trivedi). In May 2022 the Supreme Court suspended the colonial-era sedition law (Section 124A IPC) pending review, stating 'the rigours of Section 124A are not in tune with current times'. In 2023, the Bharatiya Nyaya Sanhita replaced Section 124A with Section 152 — retaining similar provisions under a different name.",
+      "why": "13,000 charged, 6 convicted — a 0.05% conviction rate over eight years, documenting that sedition law functions primarily as a detention tool rather than a prosecution instrument. The Supreme Court's own suspension of the law confirmed executive misuse. The BNS's renaming rather than repealing maintained the same chilling architecture.",
+      "category": [
+        "SeditionLaw",
+        "CivilLiberties",
+        "PressFreedom",
+        "Democracy"
+      ],
+      "institution": [
+        "Parliament",
+        "HomeMinistry",
+        "Police",
+        "SupremeCourt"
+      ],
+      "preamble": [
+        "Liberty",
+        "Democracy",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 100,
+      "date": "2022-12-12",
+      "year": 2022,
+      "title": "Arsenal Consulting: malware planted files on Bhima Koregaon accused computers to fabricate evidence",
+      "what": "US digital forensics firm Arsenal Consulting published its third report on the Bhima Koregaon case in December 2022, finding that a hacker using the NetWire RAT had planted incriminating files — including a letter allegedly linking activist Rona Wilson to a plot to assassinate PM Modi — on defendants' computers. The same attacker had previously been found to have planted files on the computers of Stan Swamy, Varavara Rao and others. 16 activists remained in custody under UAPA as the NIA maintained the charges. No investigation into the hacking was initiated.",
+      "why": "Digital forensic evidence that the primary incriminating documents in India's most high-profile UAPA case were fabricated and planted — with the state continuing prosecutions regardless. Described by analysts as one of the most sophisticated documented cases of evidence fabrication against activists globally.",
+      "category": [
+        "UAPA",
+        "ArbitraryDetention",
+        "Accountability",
+        "CivilLiberties"
+      ],
+      "institution": [
+        "NIA",
+        "HomeMinistry",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Justice",
+        "Liberty",
+        "RuleOfLaw"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 101,
+      "date": "2000-11-05",
+      "year": 2000,
+      "title": "Irom Sharmila begins 16-year hunger strike for AFSPA repeal — arrested for attempted suicide, force-fed",
+      "what": "Manipuri activist Irom Chanu Sharmila began a hunger strike on 5 November 2000, three days after the Malom massacre in which Assam Rifles personnel shot 10 civilians at a bus stop. She vowed to fast until AFSPA was repealed. Three days later she was arrested and charged with attempted suicide — kept in judicial custody and force-fed through a nasal tube for 16 consecutive years. Courts repeatedly ruled her fast was peaceful protest, not suicide. She was released and re-arrested in cycles. In August 2016 she ended the fast, having received 90 votes when she stood for election. AFSPA was not repealed.",
+      "why": "The longest hunger strike in recorded history — 16 years — met not with political engagement but with arrest, force-feeding, and judicial cycling. The state criminalised a non-violent demand for accountability for extrajudicial killings, without responding to the substance of that demand at any point.",
+      "category": [
+        "CivilLiberties",
+        "ExtrajudicialAction",
+        "Accountability",
+        "WomensRights"
+      ],
+      "institution": [
+        "HomeMinistry",
+        "Police",
+        "ArmedForces"
+      ],
+      "preamble": [
+        "Liberty",
+        "Justice",
+        "Dignity"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 102,
+      "date": "2021-12-04",
+      "year": 2021,
+      "title": "Oting massacre — Indian Army kills 14 Naga civilians including coal miners returning home",
+      "what": "On 4–5 December 2021, an Indian Army Special Forces unit in Mon district, Nagaland, ambushed and killed 14 civilians — including 6 coal miners returning home in a pickup truck who were mistaken for insurgents. When locals arrived to investigate, security forces opened fire again. The Army described it as a 'botched operation'. The Nagaland government passed a resolution demanding AFSPA repeal. No prosecution was initiated. AFSPA was renewed for six more months in the region in March 2022.",
+      "why": "14 civilians killed in a single operation, the Army described it as a mistake, the government renewed AFSPA 90 days later. Directly preceded 1,500+ documented extrajudicial killings under AFSPA in Manipur alone. No prosecution possible without Central Government sanction — which was not given.",
+      "category": [
+        "ExtrajudicialAction",
+        "Accountability",
+        "CivilLiberties",
+        "TribalRights"
+      ],
+      "institution": [
+        "ArmedForces",
+        "HomeMinistry",
+        "Judiciary"
+      ],
+      "preamble": [
+        "Justice",
+        "Dignity",
+        "Liberty"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 103,
+      "date": "2022-08-15",
+      "year": 2022,
+      "title": "Bilkis Bano: 11 men convicted of gang rape and murder released on Independence Day",
+      "what": "The Gujarat government, using a policy not applicable to POCSO or rape convictions, remitted the sentences of all 11 men convicted of the gang rape of Bilkis Bano and murder of 7 of her family members during the 2002 Gujarat riots — releasing them on 15 August 2022, Independence Day. They were garlanded and offered sweets by VHP leaders on release. The Supreme Court later in January 2024 quashed the remission orders, calling them a 'fraud on the Constitution' and ordering the men back to jail, ruling the Gujarat government had acted without jurisdiction.",
+      "why": "Convicted gang rapists and murderers were released under a policy not applicable to their crimes, garlanded by Hindutva leaders, on Independence Day. The sequence — release, public celebration, eventual Supreme Court reversal — documented both the state's willingness to reward perpetrators of communal sexual violence and the judiciary's eventual, belated correction.",
+      "category": [
+        "WomensRights",
+        "CommunalViolence",
+        "Accountability",
+        "MinorityPersecution"
+      ],
+      "institution": [
+        "StateGovernment",
+        "HomeMinistry",
+        "SupremeCourt"
+      ],
+      "preamble": [
+        "Justice",
+        "Dignity",
+        "Equality"
+      ],
+      "confidence": "High",
+      "severity": 5,
+      "size": "major"
+    },
+    {
+      "id": 104,
+      "date": "2021-10-03",
+      "year": 2021,
+      "title": "Lakhimpur Kheri: Union Minister's son drives vehicle into farmers, kills 4 — FIR delayed",
+      "what": "On 3 October 2021, a convoy of SUVs including one carrying Union Minister of State for Home Ajay Mishra Teni's son Ashish Mishra drove through a crowd of protesting farmers in Lakhimpur Kheri, Uttar Pradesh, killing 4 farmers and injuring others. A journalist and others were also killed. The FIR naming Ashish Mishra was filed only after Supreme Court intervention. He was arrested on 9 October, released on bail in February 2022, and bail was upheld — while his father remained in the Cabinet for months after the incident.",
+      "why": "The son of a sitting Home Ministry official drove a vehicle into protesting farmers, killing four. Initial FIR registration required Supreme Court pressure. The minister remained in the cabinet. Documented how political protection operates around violence against political protest.",
+      "category": [
+        "MassProtest",
+        "Accountability",
+        "LabourRights",
+        "ExecutiveOverreach"
+      ],
+      "institution": [
+        "Police",
+        "StateGovernment",
+        "HomeMinistry",
+        "SupremeCourt"
+      ],
+      "preamble": [
+        "Justice",
+        "Democracy",
+        "Liberty"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 105,
+      "date": "2021-01-26",
+      "year": 2021,
+      "title": "Republic Day farmers' protest: Red Fort, internet shutdown, hundreds arrested, foreign supporters harassed",
+      "what": "On 26 January 2021, the farmers' tractor march — part of the year-long protest against the three farm laws — deviated from the agreed route. Some protesters entered the Red Fort. The government used this to frame the entire protest as anti-national, arresting hundreds. Internet was shut down at Delhi's borders. FIRs were filed against journalists, comedians, and international figures including climate activist Greta Thunberg who shared a 'toolkit' — the same toolkit for which Disha Ravi was arrested. Farmers' protest sites were physically barricaded with concrete blocks, barbed wire and nails on roads.",
+      "why": "The state's response to a protest deviation: internet shutdowns, arrest of a 21-year-old for sharing a document, international diplomatic incidents over Greta Thunberg and toolkit, and physical infrastructure deployed to prevent democratic protest.",
+      "category": [
+        "MassProtest",
+        "CivilLiberties",
+        "PressFreedom",
+        "DigitalRights"
+      ],
+      "institution": [
+        "Police",
+        "HomeMinistry",
+        "PMO"
+      ],
+      "preamble": [
+        "Liberty",
+        "Democracy",
+        "Justice"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "major"
+    },
+    {
+      "id": 106,
+      "date": "2023-12-20",
+      "year": 2023,
+      "title": "Bharatiya Nyaya Sanhita replaces IPC — sedition renamed, UAPA powers absorbed, passed in 7 hours with 146 MPs suspended",
+      "what": "Parliament passed three new criminal laws — the Bharatiya Nyaya Sanhita, Bharatiya Nagarik Suraksha Sanhita and Bharatiya Sakshya Adhiniyam — replacing the IPC, CrPC and Evidence Act. The laws were passed in a single day (20 December 2023) while 146 opposition MPs had been suspended — the largest suspension of opposition MPs in Parliament's history. Section 124A sedition was replaced with Section 152 on 'acts endangering sovereignty' — retaining similar provisions with broader language. Critics argued the laws expanded police custody periods, broadened grounds for preventive detention, and removed some safeguards.",
+      "why": "The most comprehensive overhaul of India's criminal law architecture since independence, passed while the largest-ever opposition suspension left Parliament without effective deliberation. The replacement of 'sedition' with a broader 'sovereignty' provision retained the chilling architecture while removing the word that had become a judicial and public rallying point for reform.",
+      "category": [
+        "ConstitutionalChange",
+        "CivilLiberties",
+        "Democracy",
+        "SeditionLaw"
+      ],
+      "institution": [
+        "Parliament",
+        "HomeMinistry",
+        "LawMinistry"
+      ],
+      "preamble": [
+        "Liberty",
+        "Democracy",
+        "RuleOfLaw"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 107,
+      "date": "2020-01-10",
+      "year": 2020,
+      "title": "SC: Internet access is a fundamental right — but J&K remained under restrictions for months longer",
+      "what": "In Anuradha Bhasin v Union of India (January 2020), the Supreme Court held that the right to freedom of speech and expression over the internet is a fundamental right under Article 19(1)(a). The Court also held that indefinite internet shutdowns were impermissible. However, the Court did not order immediate restoration of internet in J&K — which had been under shutdown since August 2019. Full 4G mobile internet in Kashmir was only restored in February 2021, 18 months after the August 2019 shutdown.",
+      "why": "A landmark rights judgment that acknowledged internet as a fundamental right while leaving the population it was meant to protect without that right for another 13 months — documenting the gap between judicial pronouncement and on-ground rights restoration in a militarised zone.",
+      "category": [
+        "DigitalRights",
+        "CivilLiberties",
+        "LandmarkJudgment",
+        "FederalStress"
+      ],
+      "institution": [
+        "SupremeCourt",
+        "HomeMinistry"
+      ],
+      "preamble": [
+        "Liberty",
+        "Democracy"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "major"
+    },
+    {
+      "id": 108,
+      "date": "2023-01-02",
+      "year": 2023,
+      "title": "Supreme Court upholds demonetisation 4:1 — sole dissent notes process was 'seriously flawed'",
+      "what": "A 5-judge Constitution Bench upheld the 2016 demonetisation decision by a 4:1 majority in January 2023, over six years after the event. Justice BV Nagarathna, the lone dissenter, held that the decision-making process was 'seriously flawed' — the initiative came from the Centre, not the RBI, which only had one day to consider it. She held the demonetisation should have been carried out by Parliamentary legislation, not executive notification. The majority found the process technically valid because the RBI board had approved it.",
+      "why": "Six years after 86% of India's currency was voided overnight with 4 hours' notice, the Supreme Court ruled the process was valid by 4:1 — with the dissent specifically finding the constitutional requirement of central bank independence had been sidestepped. Documents the post-hoc judicial legitimation of executive economic fiat.",
+      "category": [
+        "ExecutiveOverreach",
+        "LandmarkJudgment",
+        "EconomicPolicy"
+      ],
+      "institution": [
+        "SupremeCourt",
+        "PMO",
+        "RBI"
+      ],
+      "preamble": [
+        "Democracy",
+        "RuleOfLaw"
+      ],
+      "confidence": "High",
+      "severity": 2,
+      "size": "minor"
+    },
+    {
+      "id": 109,
+      "date": "2017-04-03",
+      "year": 2017,
+      "title": "NCERT textbooks revised — Mughal history reduced, RSS portrayed positively, Gandhi's assassin rehabilitated",
+      "what": "The National Council of Educational Research and Training revised school textbooks following the 2014 BJP election victory, removing or curtailing chapters on Mughal history, reducing content on the Emergency period, and introducing material presenting RSS founder KB Hedgewar positively in Class 6 civic textbooks. In 2022, further revisions removed chapters on periodic table, evolution, and a chapter on democracy's challenges — the latter co-authored by Yogendra Yadav. The 2023 NCERT revision removed a reference to Nathuram Godse as a Hindu nationalist from a chapter on Gandhi's assassination.",
+      "why": "Systematic revision of the national curriculum to align with Hindutva historical narratives — reducing content on minority civilisations, the Emergency, democratic theory, and evolution. The removal of Godse's ideological affiliation from the Gandhi chapter represented the most direct rehabilitation of India's most famous political murderer.",
+      "category": [
+        "AcademicFreedom",
+        "InstitutionalCompromise",
+        "Democracy"
+      ],
+      "institution": [
+        "NCERT",
+        "EducationMinistry",
+        "PMO"
+      ],
+      "preamble": [
+        "Secularism",
+        "Democracy",
+        "RuleOfLaw"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "major"
+    },
+    {
+      "id": 110,
+      "date": "2024-11-14",
+      "year": 2024,
+      "title": "Electoral bonds data reveals pharmaceutical, mining and construction companies donated after ED raids",
+      "what": "Analysis of electoral bonds data released following the February 2024 Supreme Court judgment found documented patterns: multiple companies donated to BJP within days or weeks of receiving favourable regulatory decisions, and several companies under ED or CBI investigation donated large sums to the ruling party. Future Gaming and Hotel Services — charged in a lottery fraud case — was the single largest donor at ₹1,368 crore. The data made India the first country to document, through its own electoral authorities, a statistically significant correlation between corporate donations to the ruling party and regulatory outcomes.",
+      "why": "Not alleged or theoretical — the actual electoral bonds data made it possible to cross-reference donations with ED investigations, contract awards, and regulatory decisions. India's own electoral system had operationalised the quid pro quo that the Supreme Court later called a violation of the right to information.",
+      "category": [
+        "CampaignFinance",
+        "Corruption",
+        "InstitutionalCompromise",
+        "Transparency"
+      ],
+      "institution": [
+        "ElectionCommission",
+        "SBI",
+        "SupremeCourt"
+      ],
+      "preamble": [
+        "Democracy",
+        "Integrity"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 111,
+      "date": "2021-11-01",
+      "year": 2021,
+      "title": "Seven BJP states enact anti-conversion laws — targeting interfaith marriage and religious change",
+      "what": "By November 2021, seven BJP-governed states — Uttar Pradesh, Madhya Pradesh, Himachal Pradesh, Gujarat, Karnataka, Uttarakhand, and Chhattisgarh — had passed or amended anti-conversion legislation criminalising conversion for marriage without prior state permission, in some cases with prison terms of up to 10 years. Most laws were invoked almost exclusively in cases involving Muslim men and Hindu women. Arrests were made in cases where both parties maintained the relationship was consensual. The United Nations Office of the High Commissioner for Human Rights expressed concern.",
+      "why": "The simultaneous enactment of near-identical laws in seven states by the same party within two years created a de facto national legal framework restricting interfaith marriage — without any central legislation that could face constitutional scrutiny. The laws operationalised the 'Love Jihad' conspiracy theory in statute.",
+      "category": [
+        "MinorityPersecution",
+        "CivilLiberties",
+        "WomensRights",
+        "ReligiousConversion"
+      ],
+      "institution": [
+        "StateGovernments",
+        "Police"
+      ],
+      "preamble": [
+        "Liberty",
+        "Equality",
+        "Secularism"
+      ],
+      "confidence": "High",
+      "severity": 4,
+      "size": "major"
+    },
+    {
+      "id": 112,
+      "date": "2024-08-08",
+      "year": 2024,
+      "title": "Waqf Amendment Bill introduced — 40+ Muslim MPs suspended during passage, minorities' endowments targeted",
+      "what": "The Waqf (Amendment) Bill 2024 was introduced in Parliament seeking to fundamentally restructure the administration of Muslim religious endowments (waqf properties), including allowing non-Muslims to serve on Waqf boards and giving the government authority to determine whether properties are waqf. Opposition parties and Muslim organisations argued the Bill would effectively allow the government to seize minority religious properties. 40+ opposition MPs were suspended during the debates. The bill was eventually referred to a Joint Parliamentary Committee.",
+      "why": "The proposed restructuring of Islamic charitable endowments — with provisions for non-Muslim oversight and government adjudication of property status — alongside the suspension of MPs who objected during debate documented simultaneous institutional targeting of minority religious property and parliamentary dissent.",
+      "category": [
+        "MinorityPersecution",
+        "Democracy",
+        "ReligiousRights"
+      ],
+      "institution": [
+        "Parliament",
+        "MinorityAffairsMinistry"
+      ],
+      "preamble": [
+        "Secularism",
+        "Equality",
+        "Democracy"
+      ],
+      "confidence": "High",
+      "severity": 3,
+      "size": "major"
+    },
+    {
+      "id": 113,
+      "date": "2020-08-13",
+      "year": 2020,
+      "title": "EIA Notification 2020 proposed — post-facto clearances for illegal projects, public consultation weakened",
+      "what": "The Environment Impact Assessment Notification 2020 draft proposed reducing the public consultation window from 30 to 20 days, allowing post-facto environmental clearances for projects that had already violated the law, and exempting defence, border areas, and inland waterways projects from public consultation. Environmental lawyers and tribal communities noted the draft would allow industries that had illegally commenced operations to be regularised retroactively. Mass protests and legal challenges followed. The draft was not formally enacted but multiple exemptions were introduced through smaller notifications.",
+      "why": "Proposed systematically reducing the legal channels through which communities — particularly tribal and Dalit communities near industrial projects — could object to displacement. The post-facto clearance provision would have created a regulatory incentive for illegal construction.",
+      "category": [
+        "EnvironmentalRights",
+        "TribalRights",
+        "Democracy",
+        "Transparency"
+      ],
+      "institution": [
+        "EnvironmentMinistry",
+        "PMO"
+      ],
+      "preamble": [
+        "Justice",
+        "Equality"
+      ],
+      "confidence": "Medium",
+      "severity": 3,
+      "size": "major"
+    }
+  ]
+}
