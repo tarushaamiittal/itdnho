@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "id": "projection-2051",
+    "version": "2026.11.0",
+    "title": {
+      "en": "Population projection by State/UT, 2051",
+      "hi": "राज्य/केंद्र शासित प्रदेशवार जनसंख्या अनुमान, 2051"
+    },
+    "status": "provisional",
+    "placeholder": true,
+    "publishedDate": null,
+    "retrievedDate": null,
+    "sources": [
+      {
+        "name": "To be identified",
+        "citation": "No official 2051 state-wise projection identified yet"
+      }
+    ],
+    "notes": {
+      "en": "Values pending. No official state-wise 2051 projection has been identified. The simulation uses user-chosen growth assumptions instead.",
+      "hi": "आँकड़े लंबित। 2051 के लिए कोई आधिकारिक राज्यवार अनुमान नहीं मिला। सिमुलेशन उपयोगकर्ता द्वारा चुनी गई वृद्धि धारणाओं का उपयोग करता है।"
+    }
+  },
+  "data": [
+    {
+      "code": "AP",
+      "value": null
+    },
+    {
+      "code": "AR",
+      "value": null
+    },
+    {
+      "code": "AS",
+      "value": null
+    },
+    {
+      "code": "BR",
+      "value": null
+    },
+    {
+      "code": "CG",
+      "value": null
+    },
+    {
+      "code": "GA",
+      "value": null
+    },
+    {
+      "code": "GJ",
+      "value": null
+    },
+    {
+      "code": "HR",
+      "value": null
+    },
+    {
+      "code": "HP",
+      "value": null
+    },
+    {
+      "code": "JH",
+      "value": null
+    },
+    {
+      "code": "KA",
+      "value": null
+    },
+    {
+      "code": "KL",
+      "value": null
+    },
+    {
+      "code": "MP",
+      "value": null
+    },
+    {
+      "code": "MH",
+      "value": null
+    },
+    {
+      "code": "MN",
+      "value": null
+    },
+    {
+      "code": "ML",
+      "value": null
+    },
+    {
+      "code": "MZ",
+      "value": null
+    },
+    {
+      "code": "NL",
+      "value": null
+    },
+    {
+      "code": "OD",
+      "value": null
+    },
+    {
+      "code": "PB",
+      "value": null
+    },
+    {
+      "code": "RJ",
+      "value": null
+    },
+    {
+      "code": "SK",
+      "value": null
+    },
+    {
+      "code": "TN",
+      "value": null
+    },
+    {
+      "code": "TS",
+      "value": null
+    },
+    {
+      "code": "TR",
+      "value": null
+    },
+    {
+      "code": "UP",
+      "value": null
+    },
+    {
+      "code": "UK",
+      "value": null
+    },
+    {
+      "code": "WB",
+      "value": null
+    },
+    {
+      "code": "AN",
+      "value": null
+    },
+    {
+      "code": "CH",
+      "value": null
+    },
+    {
+      "code": "DH",
+      "value": null
+    },
+    {
+      "code": "DL",
+      "value": null
+    },
+    {
+      "code": "JK",
+      "value": null
+    },
+    {
+      "code": "LA",
+      "value": null
+    },
+    {
+      "code": "LD",
+      "value": null
+    },
+    {
+      "code": "PY",
+      "value": null
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "_meta": { "status": "source", "reviewed": "pending" },
+  "site": {
+    "name": "Representation Lab",
+    "tagline": "How India is represented in Parliament, and what the delimitation bills would change.",
+    "skip": "Skip to content"
+  },
+  "nav": {
+    "home": "Home",
+    "explore": "Explore Representation",
+    "parliament": "Parliament Watch",
+    "understand": "Understand Delimitation",
+    "compare": "Compare the Bills",
+    "data": "Data",
+    "methodology": "Methodology",
+    "sources": "Sources",
+    "about": "About",
+    "menu": "Menu",
+    "language": "Language"
+  },
+  "footer": {
+    "disclosure": "Representation Lab is built for the Indian Youth Congress (IYC).",
+    "draft": "Draft wording, pending sign-off.",
+    "aboutLink": "About this site and who made it",
+    "dataNote": "Every figure shows its source, version and status. Hypothetical results are always labelled.",
+    "license": "Data: CC BY 4.0 · Code: MIT"
+  },
+  "status": {
+    "verified": "Verified",
+    "provisional": "Provisional",
+    "hypothetical": "Hypothetical",
+    "placeholder": "Placeholder data",
+    "verifiedHelp": "Checked against an official primary source.",
+    "provisionalHelp": "Not yet verified, or interpretation pending review.",
+    "hypotheticalHelp": "An explicit what-if. Not a claim about the real world.",
+    "placeholderHelp": "These figures were not taken from an official source we have checked. Do not cite them."
+  },
+  "provenance": {
+    "title": "Source and status",
+    "source": "Source",
+    "published": "Published",
+    "retrieved": "Retrieved",
+    "version": "Version",
+    "status": "Status",
+    "notRecorded": "not recorded",
+    "model": "Model",
+    "dataset": "Dataset"
+  },
+  "banner": {
+    "placeholder": "Placeholder data: figures on this page have not been verified against official sources. Do not cite them.",
+    "provisional": "Provisional: based on press reports or pending review. Official texts have not been checked.",
+    "hypothetical": "Hypothetical: this is a simulation of possible rules, not what any bill says."
+  },
+  "share": {
+    "title": "Share",
+    "copyLink": "Copy permalink",
+    "copied": "Link copied",
+    "openCard": "Open share image",
+    "blockedProvisional": "Share images are turned off because this result uses provisional data or a provisional model.",
+    "blockedPlaceholder": "Share images are turned off because this result uses placeholder data.",
+    "permalinkNote": "The permalink records the inputs and the exact data and model versions, so this result can be reproduced later."
+  },
+  "outdated": {
+    "title": "This result uses older data",
+    "body": "The figures below were calculated with the data and model versions recorded in this link. Newer versions are now available: {items}.",
+    "recompute": "Recalculate with current data",
+    "current": "This result uses the current data versions."
+  },
+  "permalink": {
+    "title": "Saved result",
+    "invalid": "This link is not valid. It may be incomplete or refer to a data version that does not exist.",
+    "calculatedWith": "Calculated with",
+    "openTool": "Open the tool with these inputs"
+  },
+  "home": {
+    "intro": "Explore how many people each MP represents, follow the bills in Parliament, and check the numbers needed to amend the Constitution.",
+    "contextTitle": "Where things stand (28 Nov 2026)",
+    "contextBody": "Press reports say the April 2026 package (131st Amendment Bill and Delimitation Bill) failed, and that the Cabinet approved a new pair on 27 November: the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill, with a special sitting from 30 November. The reported details (a uniform 50% seat increase, state shares based on the 1971 Census, a freeze to 2051, and a total of 815 or 816 seats) have not been checked against official text.",
+    "cards": {
+      "explore": "Seats per State, people per MP and electors per MP, plus a clearly labelled simulator for other rules.",
+      "parliament": "Timeline, documents, positions with citations, and the constitutional amendment calculator.",
+      "understand": "Explainers on what delimitation is and why it matters.",
+      "compare": "The April and November bills side by side, provision by provision."
+    },
+    "calculatorCta": "Open the amendment calculator"
+  },
+  "explore": {
+    "intro": "One calculation engine, two modes. Current mode shows today's allocation. Simulation mode tests other rules and is always labelled hypothetical.",
+    "currentTitle": "Current representation",
+    "currentDesc": "Seats per State/UT, population per MP and electors per MP.",
+    "simulateTitle": "Simulation",
+    "simulateDesc": "Change the total seats, the census base and the allocation formula."
+  },
+  "current": {
+    "title": "Current representation",
+    "intro": "Population per MP and electors per MP are different measures. They are never shown on the same axis.",
+    "metric": "Measure",
+    "metrics": {
+      "populationPerMP": "Population per MP",
+      "electorsPerMP": "Electors per MP"
+    },
+    "metricHelp": {
+      "populationPerMP": "Census population of the State/UT divided by its Lok Sabha seats.",
+      "electorsPerMP": "Registered electors in the State/UT divided by its Lok Sabha seats."
+    },
+    "national": "National figure",
+    "chartTitle": "{metric} by State/UT",
+    "sort": "Sort",
+    "sortValue": "By value",
+    "sortName": "By name",
+    "sortSeats": "By seats",
+    "table": {
+      "region": "State/UT",
+      "seats": "Seats",
+      "seatShare": "Share of seats",
+      "value": "Value",
+      "index": "vs national",
+      "rank": "Rank"
+    },
+    "noData": "Data for this measure is not yet available. The dataset is pending.",
+    "missing": "n/a",
+    "compareTitle": "Compare two",
+    "compareA": "First",
+    "compareB": "Second",
+    "compareResult": "In {a}, each MP represents {ratio}× as many {unit} as in {b}.",
+    "compareUnitPopulation": "people",
+    "compareUnitElectors": "electors",
+    "compareNoData": "Comparison unavailable: data pending for one or both.",
+    "exportSvg": "Download SVG",
+    "exportPng": "Download PNG",
+    "showUts": "Include Union Territories"
+  },
+  "simulate": {
+    "title": "Simulation",
+    "intro": "Try different rules for allocating Lok Sabha seats among States/UTs. Every result here is hypothetical.",
+    "method": "Allocation formula",
+    "methods": {
+      "uniform": "Uniform % increase on current seats",
+      "hamilton": "Proportional to population: largest remainder (Hamilton)",
+      "webster": "Proportional to population: Sainte-Laguë / Webster",
+      "huntington-hill": "Proportional to population: Huntington–Hill"
+    },
+    "percent": "Increase for every State/UT (%)",
+    "rounding": "Rounding per State/UT",
+    "roundings": { "round": "Nearest (half up)", "ceil": "Always up", "floor": "Always down" },
+    "totalSeats": "Total seats",
+    "censusBase": "Census base",
+    "bases": { "pop2011": "Census 2011 (placeholder data)" },
+    "base1971Pending": "Census 1971 by current boundaries: data pending",
+    "baseCurrentNote": "The uniform increase keeps current shares, which were themselves fixed on the 1971 Census.",
+    "minSeats": "Minimum seats per State/UT",
+    "resultTotal": "Resulting House: {total} seats",
+    "table": { "region": "State/UT", "current": "Now", "simulated": "Simulated", "change": "Change", "women": "Reserved for women" },
+    "womenTitle": "Women's reservation (one-third)",
+    "womenRounding": "Rounding for one-third",
+    "womenSummary": "On the current 543: {current} seats. On the simulated House of {total}: {simulated} seats.",
+    "freezeTitle": "Freeze to 2051",
+    "freezeIntro": "If shares stay frozen until 2051, how far could they drift from population? This view projects Census 2011 forward at growth rates you choose. It is not a forecast.",
+    "growthHigh": "Annual growth: higher-growth States (%)",
+    "growthLow": "Annual growth: other States (%)",
+    "highGrowthDef": "Higher-growth here means a 2011 population per MP above the national figure. This is a crude illustrative split.",
+    "freezeTable": { "region": "State/UT", "frozen": "Frozen share", "projected": "Projected population share", "gap": "Gap (pp)" },
+    "error": "These settings cannot be computed: {reason}",
+    "disabled": "Simulation mode is currently switched off."
+  },
+  "parliament": {
+    "intro": "Follow the delimitation bills through Parliament. Everything here is cited, or clearly marked as awaiting a citation.",
+    "links": {
+      "calculator": "Amendment calculator",
+      "calculatorDesc": "Does a constitutional amendment have the numbers in each House?",
+      "timeline": "Legislative timeline",
+      "timelineDesc": "Key steps from the 1976 freeze to the November 2026 bills.",
+      "documents": "Official documents",
+      "documentsDesc": "Bill texts and reports, with availability.",
+      "positions": "Positions and votes",
+      "positionsDesc": "Party and MP positions, each with a citation, and division results."
+    }
+  },
+  "calculator": {
+    "title": "Constitutional amendment calculator",
+    "intro": "Under Article 368, an amendment bill must pass each House separately by a special majority. Both tests below must pass in each House.",
+    "testA": "More than half of the total membership",
+    "testB": "At least two-thirds of members present and voting",
+    "testAShort": "Majority of total membership",
+    "testBShort": "Two-thirds of present and voting",
+    "fields": {
+      "sanctioned": "Total strength of the House",
+      "vacancies": "Vacancies",
+      "absent": "Absent",
+      "abstaining": "Present but abstaining",
+      "ayes": "Ayes (votes for)"
+    },
+    "derived": {
+      "sitting": "Sitting members",
+      "presentAndVoting": "Present and voting",
+      "noes": "Noes (votes against)",
+      "totalMembership": "Total membership used for the first test"
+    },
+    "needed": "Needs at least {n}",
+    "pass": "Passes",
+    "fail": "Fails",
+    "verdictPass": "Passes in the {house}",
+    "verdictFail": "Does not pass in the {house}",
+    "verdictInvalid": "Check the inputs",
+    "minAyes": "Minimum ayes to pass both tests: {n}",
+    "margin": "Margin: {n}",
+    "short": "Short by {n}",
+    "unachievable": "Cannot pass with this attendance: even if every member present votes aye, the first test fails.",
+    "basis": "How to count \"total membership\"",
+    "bases": {
+      "sanctioned": "Full strength of the House, irrespective of vacancies (default)",
+      "sitting": "Strength minus vacancies (for comparison)"
+    },
+    "basisNote": "The default follows the Lok Sabha practice. The choice is pending review by a constitutional expert.",
+    "errors": {
+      "not_integer": "All values must be whole numbers.",
+      "negative": "Values cannot be negative.",
+      "sanctioned_zero": "The House must have at least one member.",
+      "vacancies_exceed_strength": "Vacancies cannot exceed the strength of the House.",
+      "absent_abstaining_exceed_sitting": "Absent plus abstaining cannot exceed sitting members.",
+      "ayes_exceed_present_voting": "Ayes cannot exceed members present and voting."
+    },
+    "both": "Both Houses",
+    "bothPass": "Passes in both Houses",
+    "bothFail": "Does not pass in both Houses",
+    "ratificationTitle": "Ratification by State legislatures",
+    "ratificationBody": "Some amendments also need ratification by at least half of the State legislatures. Whether this applies to the November bills is pending legal review, so this step is switched off.",
+    "ratificationBadge": "Legal check pending",
+    "presets": "Bloc presets",
+    "presetsIntro": "Fill in the ayes from bloc sizes and positions. Each position is marked confirmed (with a citation) or assumed. You can change any position.",
+    "presetApply": "Use these numbers",
+    "presetNone": "Enter numbers manually",
+    "bloc": "Bloc",
+    "members": "Members",
+    "position": "Position",
+    "positions": { "support": "Support", "oppose": "Oppose", "abstain": "Abstain", "unknown": "Unknown" },
+    "unknownAs": "Treat unknown as",
+    "confirmed": "Confirmed",
+    "assumed": "Assumed",
+    "membersPending": "pending",
+    "presetIncomplete": "Bloc sizes for this House are not yet available. Enter numbers manually.",
+    "presetPlaceholder": "Bloc sizes are approximate figures from the 2024 results, not current strength. All positions are assumptions."
+  },
+  "timeline": {
+    "title": "Legislative timeline",
+    "intro": "Key steps in how Lok Sabha seats are allocated among States. Recent entries come from press reports and are unverified.",
+    "citationPending": "Citation pending"
+  },
+  "documents": {
+    "title": "Official documents",
+    "intro": "Official texts of the bills and related documents. We link only to official sources.",
+    "availability": {
+      "available": "Available",
+      "not_yet_available": "Not yet available",
+      "not_yet_checked": "Not yet checked"
+    },
+    "kinds": { "bill": "Bill", "act": "Act", "report": "Report", "order": "Order", "other": "Document" }
+  },
+  "positions": {
+    "title": "Positions and votes",
+    "intro": "Every position must carry a citation. Positions without one are not published.",
+    "none": "No positions have been recorded yet.",
+    "stances": { "support": "Supports", "oppose": "Opposes", "abstain": "Abstains" },
+    "divisionsTitle": "Division results",
+    "divisionsNone": "No division results have been recorded yet.",
+    "ayes": "Ayes",
+    "noes": "Noes",
+    "abstentions": "Abstentions",
+    "results": { "carried": "Carried", "negatived": "Negatived" }
+  },
+  "understand": {
+    "intro": "Plain-language explainers on delimitation: what it is, how it has worked, and what is at stake.",
+    "pending": "Content pending",
+    "explainers": {
+      "varna": { "title": "Explainer by Varna", "desc": "Content pending." },
+      "asma": { "title": "Explainer by Asma", "desc": "Content pending." }
+    }
+  },
+  "compare": {
+    "intro": "The April and November packages side by side, provision by provision, with each cell cited to the official text.",
+    "blockedTitle": "Waiting for official text",
+    "blockedBody": "This comparison stays empty until the official texts of both packages are available and reviewed. We will not fill it from press reports.",
+    "provision": "Provision",
+    "empty": "Awaiting official text"
+  },
+  "data": {
+    "intro": "Every dataset on this site, with its source, dates, version and status. Published versions never change; corrections get a new version, so old results stay reproducible.",
+    "download": "Download JSON",
+    "current": "current",
+    "versions": "Versions",
+    "models": "Calculation models"
+  },
+  "sources": {
+    "intro": "All sources used by datasets and models on this site.",
+    "usedBy": "Used by"
+  },
+  "common": {
+    "back": "Back",
+    "open": "Open",
+    "yes": "Yes",
+    "no": "No"
+  }
+}

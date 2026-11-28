@@ -1,0 +1,41 @@
+{
+  "name": "representation-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Representation Lab: India's parliamentary representation and the delimitation bills, explained. Built for the Indian Youth Congress (IYC).",
+  "scripts": {
+    "dev": "next dev",
+    "prebuild": "node scripts/copy-data.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "validate-data": "tsx scripts/validate-data.ts",
+    "hash-data": "tsx scripts/hash-data.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@mdx-js/loader": "3.1.0",
+    "@mdx-js/react": "3.1.0",
+    "@next/mdx": "15.5.28",
+    "next": "15.5.28",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "3.3.1",
+    "@types/mdx": "2.0.13",
+    "@types/node": "22.15.30",
+    "@types/react": "19.1.12",
+    "@types/react-dom": "19.1.9",
+    "eslint": "9.29.0",
+    "eslint-config-next": "15.5.28",
+    "tsx": "4.20.3",
+    "typescript": "5.8.3",
+    "vitest": "3.2.4",
+    "zod": "3.25.76"
+  }
+}

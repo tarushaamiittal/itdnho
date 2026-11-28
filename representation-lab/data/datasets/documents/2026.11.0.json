@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "documents",
+    "version": "2026.11.0",
+    "title": {
+      "en": "Official documents",
+      "hi": "आधिकारिक दस्तावेज़"
+    },
+    "status": "provisional",
+    "placeholder": true,
+    "publishedDate": null,
+    "retrievedDate": null,
+    "sources": [
+      {
+        "name": "Press reports",
+        "citation": "Press reports compiled in the project brief (28 Nov 2026); specific articles to be cited by the Parliament Watch editor"
+      }
+    ],
+    "notes": {
+      "en": "No official bill text has been checked yet.",
+      "hi": "अभी तक किसी आधिकारिक विधेयक पाठ की जाँच नहीं हुई है।"
+    }
+  },
+  "data": [
+    {
+      "id": "bill-131",
+      "kind": "bill",
+      "date": "2026-04",
+      "availability": "not_yet_checked",
+      "title": {
+        "en": "Constitution (One Hundred and Thirty-first Amendment) Bill, 2026",
+        "hi": "संविधान (एक सौ इकतीसवाँ संशोधन) विधेयक, 2026"
+      }
+    },
+    {
+      "id": "delimitation-bill-april",
+      "kind": "bill",
+      "date": "2026-04",
+      "availability": "not_yet_checked",
+      "title": {
+        "en": "Delimitation Bill, 2026 (April)",
+        "hi": "परिसीमन विधेयक, 2026 (अप्रैल)"
+      }
+    },
+    {
+      "id": "bill-132",
+      "kind": "bill",
+      "date": null,
+      "availability": "not_yet_available",
+      "title": {
+        "en": "Constitution (One Hundred and Thirty-second Amendment) Bill, 2026",
+        "hi": "संविधान (एक सौ बत्तीसवाँ संशोधन) विधेयक, 2026"
+      }
+    },
+    {
+      "id": "delimitation-second-bill",
+      "kind": "bill",
+      "date": null,
+      "availability": "not_yet_available",
+      "title": {
+        "en": "Delimitation (Second) Bill, 2026",
+        "hi": "परिसीमन (द्वितीय) विधेयक, 2026"
+      }
+    }
+  ]
+}

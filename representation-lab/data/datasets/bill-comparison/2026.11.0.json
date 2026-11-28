@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "id": "bill-comparison",
+    "version": "2026.11.0",
+    "title": {
+      "en": "April vs November bills, by provision",
+      "hi": "अप्रैल बनाम नवंबर विधेयक, प्रावधानवार"
+    },
+    "status": "provisional",
+    "placeholder": true,
+    "publishedDate": null,
+    "retrievedDate": null,
+    "sources": [
+      {
+        "name": "Official bill texts",
+        "citation": "Not yet available"
+      }
+    ],
+    "notes": {
+      "en": "Blocked until official texts of both packages are available and reviewed.",
+      "hi": "दोनों पैकेजों के आधिकारिक पाठ उपलब्ध और समीक्षित होने तक अवरुद्ध।"
+    }
+  },
+  "data": {
+    "bills": {
+      "april": {
+        "en": "131st Amendment Bill + Delimitation Bill (April 2026)",
+        "hi": "131वाँ संशोधन विधेयक + परिसीमन विधेयक (अप्रैल 2026)"
+      },
+      "november": {
+        "en": "132nd Amendment Bill + Delimitation (Second) Bill (November 2026)",
+        "hi": "132वाँ संशोधन विधेयक + परिसीमन (द्वितीय) विधेयक (नवंबर 2026)"
+      }
+    },
+    "rows": [
+      {
+        "key": "total-seats",
+        "label": {
+          "en": "Total Lok Sabha seats",
+          "hi": "लोकसभा की कुल सीटें"
+        },
+        "april": null,
+        "november": null
+      },
+      {
+        "key": "allocation-basis",
+        "label": {
+          "en": "Basis for allocating seats among States",
+          "hi": "राज्यों में सीट आवंटन का आधार"
+        },
+        "april": null,
+        "november": null
+      },
+      {
+        "key": "census-base",
+        "label": {
+          "en": "Census used",
+          "hi": "प्रयुक्त जनगणना"
+        },
+        "april": null,
+        "november": null
+      },
+      {
+        "key": "freeze",
+        "label": {
+          "en": "Freeze period",
+          "hi": "स्थिरता अवधि"
+        },
+        "april": null,
+        "november": null
+      },
+      {
+        "key": "womens-reservation",
+        "label": {
+          "en": "Women's reservation",
+          "hi": "महिला आरक्षण"
+        },
+        "april": null,
+        "november": null
+      },
+      {
+        "key": "rajya-sabha",
+        "label": {
+          "en": "Rajya Sabha",
+          "hi": "राज्यसभा"
+        },
+        "april": null,
+        "november": null
+      },
+      {
+        "key": "commission",
+        "label": {
+          "en": "Delimitation Commission",
+          "hi": "परिसीमन आयोग"
+        },
+        "april": null,
+        "november": null
+      },
+      {
+        "key": "ratification",
+        "label": {
+          "en": "State ratification",
+          "hi": "राज्यों द्वारा अनुसमर्थन"
+        },
+        "april": null,
+        "november": null
+      }
+    ]
+  }
+}

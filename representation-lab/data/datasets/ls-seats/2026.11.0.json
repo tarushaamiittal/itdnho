@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "id": "ls-seats",
+    "version": "2026.11.0",
+    "title": {
+      "en": "Lok Sabha seats by State/UT (current, 543)",
+      "hi": "राज्य/केंद्र शासित प्रदेशवार लोकसभा सीटें (वर्तमान, 543)"
+    },
+    "status": "provisional",
+    "placeholder": true,
+    "publishedDate": null,
+    "retrievedDate": null,
+    "sources": [
+      {
+        "name": "Representation of the People Act, 1950, First Schedule",
+        "citation": "First Schedule: allocation of seats in the House of the People"
+      },
+      {
+        "name": "Delimitation Commission (2002), Delimitation of Parliamentary and Assembly Constituencies Order, 2008",
+        "citation": "Order of 2008"
+      }
+    ],
+    "notes": {
+      "en": "Compiled for the v1 build without access to the official source. Must be checked against the RPA 1950 First Schedule and ECI constituency list by a named reviewer before the status can change. Do not cite.",
+      "hi": "v1 निर्माण के लिए आधिकारिक स्रोत तक पहुँच के बिना संकलित। स्थिति बदलने से पहले किसी नामित समीक्षक द्वारा the RPA 1950 First Schedule and ECI constituency list से मिलान आवश्यक। उद्धृत न करें।"
+    }
+  },
+  "data": [
+    {
+      "code": "AP",
+      "value": 25
+    },
+    {
+      "code": "AR",
+      "value": 2
+    },
+    {
+      "code": "AS",
+      "value": 14
+    },
+    {
+      "code": "BR",
+      "value": 40
+    },
+    {
+      "code": "CG",
+      "value": 11
+    },
+    {
+      "code": "GA",
+      "value": 2
+    },
+    {
+      "code": "GJ",
+      "value": 26
+    },
+    {
+      "code": "HR",
+      "value": 10
+    },
+    {
+      "code": "HP",
+      "value": 4
+    },
+    {
+      "code": "JH",
+      "value": 14
+    },
+    {
+      "code": "KA",
+      "value": 28
+    },
+    {
+      "code": "KL",
+      "value": 20
+    },
+    {
+      "code": "MP",
+      "value": 29
+    },
+    {
+      "code": "MH",
+      "value": 48
+    },
+    {
+      "code": "MN",
+      "value": 2
+    },
+    {
+      "code": "ML",
+      "value": 2
+    },
+    {
+      "code": "MZ",
+      "value": 1
+    },
+    {
+      "code": "NL",
+      "value": 1
+    },
+    {
+      "code": "OD",
+      "value": 21
+    },
+    {
+      "code": "PB",
+      "value": 13
+    },
+    {
+      "code": "RJ",
+      "value": 25
+    },
+    {
+      "code": "SK",
+      "value": 1
+    },
+    {
+      "code": "TN",
+      "value": 39
+    },
+    {
+      "code": "TS",
+      "value": 17
+    },
+    {
+      "code": "TR",
+      "value": 2
+    },
+    {
+      "code": "UP",
+      "value": 80
+    },
+    {
+      "code": "UK",
+      "value": 5
+    },
+    {
+      "code": "WB",
+      "value": 42
+    },
+    {
+      "code": "AN",
+      "value": 1
+    },
+    {
+      "code": "CH",
+      "value": 1
+    },
+    {
+      "code": "DH",
+      "value": 2
+    },
+    {
+      "code": "DL",
+      "value": 7
+    },
+    {
+      "code": "JK",
+      "value": 5
+    },
+    {
+      "code": "LA",
+      "value": 1
+    },
+    {
+      "code": "LD",
+      "value": 1
+    },
+    {
+      "code": "PY",
+      "value": 1
+    }
+  ]
+}

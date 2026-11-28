@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "id": "population-2011",
+    "version": "2026.11.0",
+    "title": {
+      "en": "Population by State/UT, Census 2011",
+      "hi": "राज्य/केंद्र शासित प्रदेशवार जनसंख्या, जनगणना 2011"
+    },
+    "status": "provisional",
+    "placeholder": true,
+    "publishedDate": null,
+    "retrievedDate": null,
+    "sources": [
+      {
+        "name": "Office of the Registrar General & Census Commissioner, India",
+        "citation": "Census of India 2011, Primary Census Abstract (A-1/A-2 tables)"
+      }
+    ],
+    "notes": {
+      "en": "Compiled for the v1 build without access to the official source. Must be checked against Census 2011 Primary Census Abstract tables by a named reviewer before the status can change. Do not cite. Andhra Pradesh/Telangana and Jammu & Kashmir/Ladakh are split to current boundaries; published splits differ slightly between sources.",
+      "hi": "v1 निर्माण के लिए आधिकारिक स्रोत तक पहुँच के बिना संकलित। स्थिति बदलने से पहले किसी नामित समीक्षक द्वारा जनगणना 2011 प्राथमिक जनगणना सार तालिकाओं से मिलान आवश्यक। उद्धृत न करें। आंध्र प्रदेश/तेलंगाना और जम्मू-कश्मीर/लद्दाख वर्तमान सीमाओं के अनुसार विभाजित हैं; स्रोतों में विभाजन थोड़ा भिन्न है।"
+    }
+  },
+  "data": [
+    {
+      "code": "AP",
+      "value": 49577103
+    },
+    {
+      "code": "AR",
+      "value": 1383727
+    },
+    {
+      "code": "AS",
+      "value": 31205576
+    },
+    {
+      "code": "BR",
+      "value": 104099452
+    },
+    {
+      "code": "CG",
+      "value": 25545198
+    },
+    {
+      "code": "GA",
+      "value": 1458545
+    },
+    {
+      "code": "GJ",
+      "value": 60439692
+    },
+    {
+      "code": "HR",
+      "value": 25351462
+    },
+    {
+      "code": "HP",
+      "value": 6864602
+    },
+    {
+      "code": "JH",
+      "value": 32988134
+    },
+    {
+      "code": "KA",
+      "value": 61095297
+    },
+    {
+      "code": "KL",
+      "value": 33406061
+    },
+    {
+      "code": "MP",
+      "value": 72626809
+    },
+    {
+      "code": "MH",
+      "value": 112374333
+    },
+    {
+      "code": "MN",
+      "value": 2855794
+    },
+    {
+      "code": "ML",
+      "value": 2966889
+    },
+    {
+      "code": "MZ",
+      "value": 1097206
+    },
+    {
+      "code": "NL",
+      "value": 1978502
+    },
+    {
+      "code": "OD",
+      "value": 41974218
+    },
+    {
+      "code": "PB",
+      "value": 27743338
+    },
+    {
+      "code": "RJ",
+      "value": 68548437
+    },
+    {
+      "code": "SK",
+      "value": 610577
+    },
+    {
+      "code": "TN",
+      "value": 72147030
+    },
+    {
+      "code": "TS",
+      "value": 35003674
+    },
+    {
+      "code": "TR",
+      "value": 3673917
+    },
+    {
+      "code": "UP",
+      "value": 199812341
+    },
+    {
+      "code": "UK",
+      "value": 10086292
+    },
+    {
+      "code": "WB",
+      "value": 91276115
+    },
+    {
+      "code": "AN",
+      "value": 380581
+    },
+    {
+      "code": "CH",
+      "value": 1055450
+    },
+    {
+      "code": "DH",
+      "value": 586956
+    },
+    {
+      "code": "DL",
+      "value": 16787941
+    },
+    {
+      "code": "JK",
+      "value": 12267013
+    },
+    {
+      "code": "LA",
+      "value": 274289
+    },
+    {
+      "code": "LD",
+      "value": 64473
+    },
+    {
+      "code": "PY",
+      "value": 1247953
+    }
+  ]
+}

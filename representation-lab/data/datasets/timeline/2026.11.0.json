@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "id": "timeline",
+    "version": "2026.11.0",
+    "title": {
+      "en": "Legislative timeline: delimitation and seat increase",
+      "hi": "विधायी समयरेखा: परिसीमन और सीटों में वृद्धि"
+    },
+    "status": "provisional",
+    "placeholder": true,
+    "publishedDate": null,
+    "retrievedDate": null,
+    "sources": [
+      {
+        "name": "Press reports",
+        "citation": "Press reports compiled in the project brief (28 Nov 2026); specific articles to be cited by the Parliament Watch editor"
+      }
+    ],
+    "notes": {
+      "en": "Recent entries are from press reports and are unverified. Official texts have not been checked.",
+      "hi": "हाल की प्रविष्टियाँ समाचार रिपोर्टों पर आधारित और असत्यापित हैं। आधिकारिक पाठ की जाँच नहीं हुई है।"
+    }
+  },
+  "data": [
+    {
+      "id": "freeze-1976",
+      "date": "1976",
+      "status": "provisional",
+      "citations": [
+        {
+          "name": "Constitution (Forty-second Amendment) Act, 1976",
+          "citation": "Amendments to Articles 81, 82 and 170"
+        }
+      ],
+      "title": {
+        "en": "Seat allocation frozen on the 1971 Census",
+        "hi": "1971 की जनगणना पर सीट आवंटन स्थिर"
+      },
+      "description": {
+        "en": "The 42nd Amendment froze the inter-state allocation of Lok Sabha seats on the 1971 Census until after the first census taken after 2000.",
+        "hi": "42वें संशोधन ने लोकसभा सीटों के राज्यवार आवंटन को 2000 के बाद की पहली जनगणना तक 1971 की जनगणना पर स्थिर कर दिया।"
+      }
+    },
+    {
+      "id": "freeze-2001",
+      "date": "2001",
+      "status": "provisional",
+      "citations": [
+        {
+          "name": "Constitution (Eighty-fourth Amendment) Act, 2001",
+          "citation": "Amendments to Articles 81, 82 and 170"
+        }
+      ],
+      "title": {
+        "en": "Freeze extended to the first census after 2026",
+        "hi": "स्थिरता 2026 के बाद की पहली जनगणना तक बढ़ी"
+      },
+      "description": {
+        "en": "The 84th Amendment extended the freeze on inter-state seat allocation until the first census taken after 2026, while allowing constituency boundaries to be redrawn within states.",
+        "hi": "84वें संशोधन ने राज्यवार सीट आवंटन पर रोक को 2026 के बाद की पहली जनगणना तक बढ़ाया, जबकि राज्यों के भीतर निर्वाचन क्षेत्रों की सीमाएँ फिर से खींचने की अनुमति दी।"
+      }
+    },
+    {
+      "id": "womens-reservation-2023",
+      "date": "2023-09",
+      "status": "provisional",
+      "citations": [
+        {
+          "name": "Constitution (One Hundred and Sixth Amendment) Act, 2023",
+          "citation": "Inserting Article 330A and related provisions"
+        }
+      ],
+      "title": {
+        "en": "Women's reservation enacted",
+        "hi": "महिला आरक्षण अधिनियमित"
+      },
+      "description": {
+        "en": "The 106th Amendment provides for reserving, as nearly as may be, one-third of Lok Sabha seats for women, coming into effect after a delimitation exercise.",
+        "hi": "106वाँ संशोधन लोकसभा की यथासंभव एक-तिहाई सीटें महिलाओं के लिए आरक्षित करने का प्रावधान करता है, जो परिसीमन के बाद लागू होगा।"
+      }
+    },
+    {
+      "id": "april-2026-package",
+      "date": "2026-04",
+      "status": "provisional",
+      "citations": [],
+      "title": {
+        "en": "April package reported to have failed",
+        "hi": "अप्रैल पैकेज के विफल होने की रिपोर्ट"
+      },
+      "description": {
+        "en": "Press reports say the Constitution (131st Amendment) Bill and the Delimitation Bill did not pass. Unverified; official record not yet checked.",
+        "hi": "समाचार रिपोर्टों के अनुसार संविधान (131वाँ संशोधन) विधेयक और परिसीमन विधेयक पारित नहीं हुए। असत्यापित; आधिकारिक रिकॉर्ड की जाँच बाकी।"
+      }
+    },
+    {
+      "id": "cabinet-2026-11-27",
+      "date": "2026-11-27",
+      "status": "provisional",
+      "citations": [],
+      "title": {
+        "en": "Cabinet reported to approve new bills",
+        "hi": "मंत्रिमंडल द्वारा नए विधेयकों की मंज़ूरी की रिपोर्ट"
+      },
+      "description": {
+        "en": "Press reports say the Cabinet approved the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill. Reported contents are unverified; official text not yet available.",
+        "hi": "समाचार रिपोर्टों के अनुसार मंत्रिमंडल ने संविधान (132वाँ संशोधन) विधेयक और परिसीमन (द्वितीय) विधेयक को मंज़ूरी दी। रिपोर्ट की गई सामग्री असत्यापित है; आधिकारिक पाठ अभी उपलब्ध नहीं।"
+      }
+    },
+    {
+      "id": "special-sitting-2026-11-30",
+      "date": "2026-11-30",
+      "status": "provisional",
+      "citations": [],
+      "title": {
+        "en": "Special sitting reported to begin",
+        "hi": "विशेष बैठक शुरू होने की रिपोर्ट"
+      },
+      "description": {
+        "en": "A special sitting of Parliament is reported to begin. Unverified.",
+        "hi": "संसद की विशेष बैठक शुरू होने की रिपोर्ट है। असत्यापित।"
+      }
+    }
+  ]
+}

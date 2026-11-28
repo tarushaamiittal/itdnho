@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "id": "positions",
+    "version": "2026.11.0",
+    "title": {
+      "en": "Party and MP positions",
+      "hi": "दलों और सांसदों के रुख"
+    },
+    "status": "provisional",
+    "placeholder": true,
+    "publishedDate": null,
+    "retrievedDate": null,
+    "sources": [
+      {
+        "name": "Parliament Watch editor",
+        "citation": "Each entry carries its own citation"
+      }
+    ],
+    "notes": {
+      "en": "No positions recorded yet. Each entry requires a citation.",
+      "hi": "अभी कोई रुख दर्ज नहीं। हर प्रविष्टि के लिए उद्धरण आवश्यक।"
+    }
+  },
+  "data": []
+}

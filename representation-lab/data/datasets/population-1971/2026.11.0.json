@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "id": "population-1971",
+    "version": "2026.11.0",
+    "title": {
+      "en": "Population by State/UT, Census 1971 (current boundaries)",
+      "hi": "राज्य/केंद्र शासित प्रदेशवार जनसंख्या, जनगणना 1971 (वर्तमान सीमाएँ)"
+    },
+    "status": "provisional",
+    "placeholder": true,
+    "publishedDate": null,
+    "retrievedDate": null,
+    "sources": [
+      {
+        "name": "Office of the Registrar General & Census Commissioner, India",
+        "citation": "Census of India 1971, re-tabulated to current boundaries (source table to be identified)"
+      }
+    ],
+    "notes": {
+      "en": "Values pending. The team must supply 1971 Census figures re-tabulated to current State/UT boundaries.",
+      "hi": "आँकड़े लंबित। टीम को वर्तमान सीमाओं के अनुसार पुनर्गणित 1971 जनगणना आँकड़े देने हैं।"
+    }
+  },
+  "data": [
+    {
+      "code": "AP",
+      "value": null
+    },
+    {
+      "code": "AR",
+      "value": null
+    },
+    {
+      "code": "AS",
+      "value": null
+    },
+    {
+      "code": "BR",
+      "value": null
+    },
+    {
+      "code": "CG",
+      "value": null
+    },
+    {
+      "code": "GA",
+      "value": null
+    },
+    {
+      "code": "GJ",
+      "value": null
+    },
+    {
+      "code": "HR",
+      "value": null
+    },
+    {
+      "code": "HP",
+      "value": null
+    },
+    {
+      "code": "JH",
+      "value": null
+    },
+    {
+      "code": "KA",
+      "value": null
+    },
+    {
+      "code": "KL",
+      "value": null
+    },
+    {
+      "code": "MP",
+      "value": null
+    },
+    {
+      "code": "MH",
+      "value": null
+    },
+    {
+      "code": "MN",
+      "value": null
+    },
+    {
+      "code": "ML",
+      "value": null
+    },
+    {
+      "code": "MZ",
+      "value": null
+    },
+    {
+      "code": "NL",
+      "value": null
+    },
+    {
+      "code": "OD",
+      "value": null
+    },
+    {
+      "code": "PB",
+      "value": null
+    },
+    {
+      "code": "RJ",
+      "value": null
+    },
+    {
+      "code": "SK",
+      "value": null
+    },
+    {
+      "code": "TN",
+      "value": null
+    },
+    {
+      "code": "TS",
+      "value": null
+    },
+    {
+      "code": "TR",
+      "value": null
+    },
+    {
+      "code": "UP",
+      "value": null
+    },
+    {
+      "code": "UK",
+      "value": null
+    },
+    {
+      "code": "WB",
+      "value": null
+    },
+    {
+      "code": "AN",
+      "value": null
+    },
+    {
+      "code": "CH",
+      "value": null
+    },
+    {
+      "code": "DH",
+      "value": null
+    },
+    {
+      "code": "DL",
+      "value": null
+    },
+    {
+      "code": "JK",
+      "value": null
+    },
+    {
+      "code": "LA",
+      "value": null
+    },
+    {
+      "code": "LD",
+      "value": null
+    },
+    {
+      "code": "PY",
+      "value": null
+    }
+  ]
+}

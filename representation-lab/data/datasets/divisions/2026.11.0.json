@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "id": "divisions",
+    "version": "2026.11.0",
+    "title": {
+      "en": "Division results",
+      "hi": "मत-विभाजन परिणाम"
+    },
+    "status": "provisional",
+    "placeholder": true,
+    "publishedDate": null,
+    "retrievedDate": null,
+    "sources": [
+      {
+        "name": "Lok Sabha / Rajya Sabha debates",
+        "citation": "Each entry carries its own citation"
+      }
+    ],
+    "notes": {
+      "en": "No divisions recorded yet.",
+      "hi": "अभी कोई मत-विभाजन दर्ज नहीं।"
+    }
+  },
+  "data": []
+}

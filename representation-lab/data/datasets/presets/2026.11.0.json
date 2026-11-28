@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "id": "presets",
+    "version": "2026.11.0",
+    "title": {
+      "en": "Calculator presets: blocs and assumed positions",
+      "hi": "कैलकुलेटर प्रीसेट: गुट और अनुमानित रुख"
+    },
+    "status": "provisional",
+    "placeholder": true,
+    "publishedDate": null,
+    "retrievedDate": null,
+    "sources": [
+      {
+        "name": "Election Commission of India",
+        "citation": "General Election 2024 results by alliance (seat counts at results; current strength differs after by-elections and changes)"
+      }
+    ],
+    "notes": {
+      "en": "Bloc sizes are at-results approximations, not current strength. Every position is ASSUMED: no party position on the November bills has been confirmed with a citation.",
+      "hi": "गुटों का आकार परिणाम के समय का अनुमान है, वर्तमान संख्या नहीं। हर रुख अनुमानित है: नवंबर विधेयकों पर किसी दल का रुख उद्धरण सहित पुष्ट नहीं है।"
+    }
+  },
+  "data": [
+    {
+      "id": "ls-government-vs-opposition",
+      "house": "lok_sabha",
+      "name": {
+        "en": "Lok Sabha: NDA supports, INDIA opposes, others undecided (assumed)",
+        "hi": "लोकसभा: एनडीए समर्थन, इंडिया विरोध, अन्य अनिर्णीत (अनुमानित)"
+      },
+      "blocs": [
+        {
+          "id": "nda",
+          "name": {
+            "en": "NDA",
+            "hi": "एनडीए"
+          },
+          "members": 293,
+          "position": "support",
+          "basis": "assumed"
+        },
+        {
+          "id": "india",
+          "name": {
+            "en": "INDIA bloc",
+            "hi": "इंडिया गठबंधन"
+          },
+          "members": 234,
+          "position": "oppose",
+          "basis": "assumed"
+        },
+        {
+          "id": "others",
+          "name": {
+            "en": "Others and independents",
+            "hi": "अन्य और निर्दलीय"
+          },
+          "members": 16,
+          "position": "unknown",
+          "basis": "assumed"
+        }
+      ]
+    },
+    {
+      "id": "rs-pending",
+      "house": "rajya_sabha",
+      "name": {
+        "en": "Rajya Sabha: bloc strengths pending",
+        "hi": "राज्यसभा: गुट संख्या लंबित"
+      },
+      "blocs": [
+        {
+          "id": "nda",
+          "name": {
+            "en": "NDA",
+            "hi": "एनडीए"
+          },
+          "members": null,
+          "position": "support",
+          "basis": "assumed"
+        },
+        {
+          "id": "india",
+          "name": {
+            "en": "INDIA bloc",
+            "hi": "इंडिया गठबंधन"
+          },
+          "members": null,
+          "position": "oppose",
+          "basis": "assumed"
+        },
+        {
+          "id": "others",
+          "name": {
+            "en": "Others, independents and nominated",
+            "hi": "अन्य, निर्दलीय और मनोनीत"
+          },
+          "members": null,
+          "position": "unknown",
+          "basis": "assumed"
+        }
+      ]
+    }
+  ]
+}

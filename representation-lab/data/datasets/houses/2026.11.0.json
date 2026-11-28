@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "houses",
+    "version": "2026.11.0",
+    "title": {
+      "en": "Houses of Parliament: strength and vacancies",
+      "hi": "संसद के सदन: सदस्य संख्या और रिक्तियाँ"
+    },
+    "status": "provisional",
+    "placeholder": true,
+    "publishedDate": null,
+    "retrievedDate": null,
+    "sources": [
+      {
+        "name": "Constitution of India, Articles 80 and 81",
+        "citation": "Composition of the Council of States and the House of the People"
+      },
+      {
+        "name": "Lok Sabha / Rajya Sabha Secretariat",
+        "citation": "Current party position and vacancies (to be retrieved before each sitting)"
+      }
+    ],
+    "notes": {
+      "en": "Vacancies are set to 0 until the Parliament Watch editor enters current figures. Edit them in the calculator.",
+      "hi": "जब तक पार्लियामेंट वॉच संपादक वर्तमान आँकड़े दर्ज नहीं करते, रिक्तियाँ 0 हैं। कैलकुलेटर में इन्हें बदलें।"
+    }
+  },
+  "data": [
+    {
+      "id": "lok_sabha",
+      "name": {
+        "en": "Lok Sabha",
+        "hi": "लोकसभा"
+      },
+      "sanctionedStrength": 543,
+      "vacancies": 0,
+      "note": {
+        "en": "543 elected seats; nominated Anglo-Indian seats lapsed in 2020.",
+        "hi": "543 निर्वाचित सीटें; मनोनीत एंग्लो-इंडियन सीटें 2020 में समाप्त।"
+      }
+    },
+    {
+      "id": "rajya_sabha",
+      "name": {
+        "en": "Rajya Sabha",
+        "hi": "राज्यसभा"
+      },
+      "sanctionedStrength": 245,
+      "vacancies": 0,
+      "note": {
+        "en": "233 elected and 12 nominated members.",
+        "hi": "233 निर्वाचित और 12 मनोनीत सदस्य।"
+      }
+    }
+  ]
+}
