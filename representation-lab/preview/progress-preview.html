@@ -5,143 +5,266 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Representation Lab Preview</title>
 <style>
-:root{--bg:#fbfaf7;--surface:#fff;--surface-2:#f2f0ea;--text:#1c1b19;--muted:#5d5a53;--border:#dcd8ce;--accent:#0b5cad;--accent-text:#fff;--bar:#2f6fb5;--pass:#1d6b3a;--pass-bg:#e5f3e9;--fail:#a3261c;--fail-bg:#fbe9e7;--prov:#7a4e00;--prov-bg:#fff2d6;--ph:#a3261c;--ph-bg:#fbe9e7;--done:#1d6b3a;--todo:#8a8579;color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151412;--surface:#1e1d1a;--surface-2:#282622;--text:#edeae3;--muted:#a9a499;--border:#3a3732;--accent:#6aa8ec;--accent-text:#0d1b2a;--bar:#6aa8ec;--pass:#7fd49b;--pass-bg:#17311f;--fail:#f19a8f;--fail-bg:#3a1a16;--prov:#f2c46b;--prov-bg:#382a0d;--ph:#f19a8f;--ph-bg:#3a1a16;--done:#7fd49b;--todo:#8f8a7f;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#151412;--surface:#1e1d1a;--surface-2:#282622;--text:#edeae3;--muted:#a9a499;--border:#3a3732;--accent:#6aa8ec;--accent-text:#0d1b2a;--bar:#6aa8ec;--pass:#7fd49b;--pass-bg:#17311f;--fail:#f19a8f;--fail-bg:#3a1a16;--prov:#f2c46b;--prov-bg:#382a0d;--ph:#f19a8f;--ph-bg:#3a1a16;--done:#7fd49b;--todo:#8f8a7f;color-scheme:dark}
+:root{
+  --bg:#f6f5f1;--surface:#ffffff;--surface-2:#f0eee8;--text:#17181c;--muted:#5f6068;--border:#e2dfd7;
+  --ink:#14213d;--ink-2:#1f3266;--accent:#2a5bd7;--accent-soft:#e7eefc;--gold:#e9a23b;
+  --pass:#17804a;--pass-soft:#e3f4ea;--fail:#c2362b;--fail-soft:#fbe8e6;--warn:#8a5a00;--warn-soft:#fff3d9;
+  --track:#e6e3dc;--shadow:0 1px 2px rgba(20,33,61,.06),0 8px 24px rgba(20,33,61,.06);
+  --hero-text:#ffffff;--hero-muted:#c9d3ee;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1115;--surface:#181b21;--surface-2:#20242c;--text:#eceef2;--muted:#a2a7b3;--border:#2b3039;
+  --ink:#0b1430;--ink-2:#16234d;--accent:#7aa2ff;--accent-soft:#1c2846;--gold:#f0b45a;
+  --pass:#5fd394;--pass-soft:#123222;--fail:#ff8a7e;--fail-soft:#3a1815;--warn:#f5c56a;--warn-soft:#3a2b0c;
+  --track:#2b3039;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);--hero-muted:#a9b6dc;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1115;--surface:#181b21;--surface-2:#20242c;--text:#eceef2;--muted:#a2a7b3;--border:#2b3039;
+  --ink:#0b1430;--ink-2:#16234d;--accent:#7aa2ff;--accent-soft:#1c2846;--gold:#f0b45a;
+  --pass:#5fd394;--pass-soft:#123222;--fail:#ff8a7e;--fail-soft:#3a1815;--warn:#f5c56a;--warn-soft:#3a2b0c;
+  --track:#2b3039;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);--hero-muted:#a9b6dc;color-scheme:dark}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.55}
-.wrap{max-width:64rem;margin:0 auto;padding:0 16px}
-header{background:var(--surface);border-bottom:1px solid var(--border)}
-header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:3.25rem;gap:.75rem}
-.brand{font-weight:700}
-nav.tabs{display:flex;gap:.25rem;flex-wrap:wrap;margin:1rem 0}
-nav.tabs button{font:inherit;font-size:.92rem;padding:.45rem .8rem;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer}
-nav.tabs button[aria-selected="true"]{background:var(--accent);color:var(--accent-text);border-color:var(--accent)}
-h1{font-size:1.6rem;margin:.8rem 0 .3rem;line-height:1.25}
-h2{font-size:1.2rem;margin:0 0 .5rem}
-h3{font-size:1.02rem;margin:1rem 0 .4rem}
-.lead{color:var(--muted);font-size:1.05rem;margin-top:0}
-.panel{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1rem;margin:1rem 0}
-.panel.off{background:var(--surface-2);border-style:dashed;opacity:.85}
-.banner{border-left:4px solid currentColor;border-radius:10px;padding:.65rem .9rem;margin:.75rem 0;font-size:.92rem}
-.banner span{color:var(--text)}
-.banner.prov{color:var(--prov);background:var(--prov-bg)}
-.banner.ph{color:var(--ph);background:var(--ph-bg)}
-.badge{display:inline-block;font-size:.74rem;font-weight:600;padding:.1rem .5rem;border-radius:999px;border:1px solid currentColor;vertical-align:middle;white-space:nowrap}
-.badge.prov{color:var(--prov);background:var(--prov-bg)}
-.badge.ph{color:var(--ph);background:var(--ph-bg)}
-.badge.ok{color:var(--pass);background:var(--pass-bg)}
-.houses{display:grid;gap:1rem}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:62rem;margin:0 auto;padding:0 16px}
+.num{font-variant-numeric:tabular-nums}
+/* Hero */
+.hero{background:radial-gradient(120% 140% at 0% 0%,var(--ink-2) 0%,var(--ink) 55%,#0a1024 100%);color:var(--hero-text);padding:18px 0 64px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-80px;top:-60px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(233,162,59,.35),transparent 65%)}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.01em}
+.logo svg{flex:none}
+.pill{font-size:.72rem;font-weight:600;letter-spacing:.02em;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);white-space:nowrap}
+.hero h1{font-size:clamp(1.7rem,5vw,2.5rem);line-height:1.15;letter-spacing:-.02em;margin:36px 0 10px;max-width:22ch;position:relative;z-index:1}
+.hero p{color:var(--hero-muted);max-width:52ch;margin:0;font-size:1.02rem;position:relative;z-index:1}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px;position:relative;z-index:1}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:12px}
+.stat b{display:block;font-size:1.5rem;line-height:1.1;letter-spacing:-.02em}
+.stat span{font-size:.78rem;color:var(--hero-muted)}
+/* Tabs */
+.tabs-wrap{margin-top:-28px;position:relative;z-index:2}
+nav.tabs{display:flex;gap:4px;background:var(--surface);padding:5px;border-radius:14px;box-shadow:var(--shadow);border:1px solid var(--border);overflow-x:auto}
+nav.tabs button{flex:1 1 0;font:inherit;font-size:.84rem;font-weight:600;line-height:1.25;padding:.55rem .5rem;border-radius:10px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+nav.tabs button[aria-selected="true"]{background:var(--accent);color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) nav.tabs button[aria-selected="true"]{color:#0b1430}}
+.notice{display:flex;gap:10px;align-items:flex-start;background:var(--warn-soft);color:var(--text);border:1px solid color-mix(in srgb,var(--warn) 30%,transparent);border-radius:12px;padding:10px 12px;margin:16px 0;font-size:.88rem}
+.notice svg{flex:none;margin-top:2px;color:var(--warn)}
+/* Cards */
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:18px;margin:14px 0;box-shadow:var(--shadow)}
+.card.muted-card{background:var(--surface-2);box-shadow:none;border-style:dashed}
+.card h2{font-size:1.12rem;margin:0 0 6px;letter-spacing:-.01em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.card h3{font-size:.95rem;margin:16px 0 8px}
+.eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 4px}
+.sub{color:var(--muted);font-size:.9rem;margin:0 0 4px}
+.tag{font-size:.7rem;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap;letter-spacing:.01em}
+.tag.warn{background:var(--warn-soft);color:var(--warn)}
+.tag.ok{background:var(--pass-soft);color:var(--pass)}
+.tag.bad{background:var(--fail-soft);color:var(--fail)}
+.tag.info{background:var(--accent-soft);color:var(--accent)}
+.tests-def{display:grid;gap:8px;grid-template-columns:1fr 1fr;margin:12px 0 4px}
+.def{background:var(--surface-2);border-radius:12px;padding:10px 12px;font-size:.85rem}
+.def b{display:block;font-size:.95rem}
+.seg{display:flex;background:var(--surface-2);border-radius:10px;padding:4px;gap:4px;margin-top:10px}
+.seg label{flex:1;text-align:center;font-size:.82rem;font-weight:600;padding:.5rem;border-radius:8px;cursor:pointer;color:var(--muted)}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label:has(input:checked){background:var(--surface);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.seg label:has(input:focus-visible){outline:2px solid var(--accent)}
+/* House panel */
+.houses{display:grid;gap:14px}
+.houses>*,.fields>*,.kv>*{min-width:0}
 @media(min-width:60rem){.houses{grid-template-columns:1fr 1fr}}
-.fields{display:grid;gap:.6rem;grid-template-columns:1fr 1fr}
-label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:.2rem}
-input[type=number],select{font:inherit;width:100%;padding:.5rem .6rem;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--text);min-height:2.6rem}
-.verdict{font-weight:700;font-size:1.1rem;padding:.55rem .8rem;border-radius:8px;margin:.75rem 0 .5rem}
-.verdict.pass{color:var(--pass);background:var(--pass-bg)}
-.verdict.fail{color:var(--fail);background:var(--fail-bg)}
-.verdict.bad{color:var(--prov);background:var(--prov-bg)}
-ul.tests{list-style:none;padding:0;margin:.5rem 0;display:grid;gap:.4rem}
-ul.tests li{display:flex;justify-content:space-between;gap:.75rem;background:var(--surface-2);border-radius:8px;padding:.5rem .65rem;font-size:.92rem}
-.ok{color:var(--pass);font-weight:700}.no{color:var(--fail);font-weight:700}
-dl.kv{display:grid;grid-template-columns:1fr auto;gap:.15rem 1rem;font-size:.9rem;margin:.5rem 0}
-dl.kv dt{color:var(--muted)}dl.kv dd{margin:0;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
-.errors{color:var(--fail);font-size:.88rem;margin:.4rem 0;padding-left:1.1rem}
-.radio label{display:flex;gap:.5rem;color:var(--text);font-size:.92rem;margin:.3rem 0}
-.small{font-size:.85rem}.muted{color:var(--muted)}
+.house-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}
+.house-head h2{margin:0}
+.fields{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+.field label{display:block;font-size:.78rem;font-weight:600;color:var(--muted);margin-bottom:4px}
+.stepper{display:flex;align-items:stretch;border:1px solid var(--border);border-radius:10px;background:var(--bg);overflow:hidden}
+.stepper:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.stepper input{flex:1;min-width:0;width:100%;font:inherit;font-weight:600;font-variant-numeric:tabular-nums;padding:.55rem .6rem;border:0;background:transparent;color:var(--text);text-align:center;-moz-appearance:textfield}
+.stepper input::-webkit-outer-spin-button,.stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.stepper button{flex:none;width:38px;border:0;background:var(--surface-2);color:var(--text);font-size:1.1rem;cursor:pointer}
+.stepper button:active{background:var(--track)}
+.ayes{grid-column:1/-1}
+.ayes .stepper{border-width:2px}
+.ayes input{font-size:1.25rem}
+input[type=range]{width:100%;accent-color:var(--accent);margin:10px 0 0}
+.verdict{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem;padding:12px 14px;border-radius:12px;margin:16px 0 12px}
+.verdict.pass{color:var(--pass);background:var(--pass-soft)}
+.verdict.fail{color:var(--fail);background:var(--fail-soft)}
+.verdict.bad{color:var(--warn);background:var(--warn-soft)}
+.verdict .ico{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:currentColor;flex:none}
+.verdict .ico svg{color:var(--surface)}
+.meter{margin:12px 0}
+.meter-top{display:flex;justify-content:space-between;gap:8px;font-size:.84rem;margin-bottom:6px}
+.meter-top b{font-weight:600}
+.meter-top .res{font-weight:700}
+.meter-top .res.ok{color:var(--pass)}.meter-top .res.no{color:var(--fail)}
+.track{position:relative;height:12px;background:var(--track);border-radius:999px}
+.fill{position:absolute;inset:0 auto 0 0;border-radius:999px;transition:width .25s ease}
+.fill.ok{background:var(--pass)}.fill.no{background:var(--fail)}
+.mark{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--text);border-radius:2px}
+.meter-foot{display:flex;justify-content:space-between;font-size:.74rem;color:var(--muted);margin-top:5px}
+.kv{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:14px}
+.kv div{background:var(--surface-2);border-radius:10px;padding:8px 10px}
+.kv span{display:block;font-size:.72rem;color:var(--muted);font-weight:600}
+.kv b{font-size:1.1rem;font-variant-numeric:tabular-nums}
+.kv .hl{background:var(--accent-soft)}
+.kv .hl b{color:var(--accent)}
+.errors{color:var(--fail);font-size:.85rem;margin:6px 0;padding-left:1.1rem}
+.preset{display:flex;gap:8px;align-items:flex-start;font-size:.8rem;color:var(--muted);margin-top:12px;padding-top:12px;border-top:1px dashed var(--border)}
+.both{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.both-houses{display:flex;gap:8px}
+.chip{display:flex;align-items:center;gap:6px;font-size:.85rem;font-weight:600;padding:6px 10px;border-radius:999px;background:var(--surface-2)}
+.chip i{width:9px;height:9px;border-radius:50%;display:block}
+.small{font-size:.84rem}.muted{color:var(--muted)}
+/* Chart */
+.controls{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 6px}
+.controls button{font:inherit;font-size:.8rem;font-weight:600;padding:.4rem .75rem;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--muted);cursor:pointer}
+.controls button[aria-pressed="true"]{background:var(--text);color:var(--surface);border-color:var(--text)}
 svg.chart{width:100%;height:auto;display:block}
 svg.chart text{fill:var(--text);font-family:inherit}
-svg.chart .bar{fill:var(--bar)}
-svg.chart .ref{stroke:var(--text);stroke-dasharray:3 3}
-svg.chart .val{fill:var(--muted);font-size:11px}
-ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
-ol.steps li{display:flex;gap:.75rem;align-items:flex-start;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:.7rem .85rem}
-.dot{flex:0 0 1.6rem;height:1.6rem;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:700;border:2px solid var(--todo);color:var(--todo)}
-.dot.done{border-color:var(--done);color:var(--done)}
-.dot.wip{border-color:var(--prov);color:var(--prov)}
-ol.steps strong{display:block}
-footer{background:var(--surface-2);border-top:1px solid var(--border);padding:1.25rem 0 2rem;margin-top:2rem;font-size:.9rem;color:var(--muted)}
-footer .disc{color:var(--text);font-weight:600;font-size:1rem;margin:0 0 .3rem}
+svg.chart .lbl{font-size:11.5px}
+svg.chart .val{fill:var(--muted);font-size:10.5px;font-variant-numeric:tabular-nums}
+svg.chart .bar{fill:var(--accent)}
+svg.chart .bar.hi{fill:var(--gold)}
+svg.chart .ref{stroke:var(--text);stroke-dasharray:3 3;opacity:.7}
+svg.chart .natl{font-size:10.5px;font-weight:600}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.78rem;color:var(--muted);margin-top:8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+/* Progress */
+.overall{display:flex;align-items:center;gap:16px}
+.ring{flex:none}
+.ring .bg{stroke:var(--track)}.ring .fg{stroke:var(--accent);transition:stroke-dashoffset .6s ease}
+.ring text{fill:var(--text);font-weight:700}
+.steps{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:10px}
+.steps li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;padding:12px 0;border-bottom:1px solid var(--border)}
+.steps li:last-child{border-bottom:0}
+.sn{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:700;background:var(--surface-2);color:var(--muted)}
+.sn.done{background:var(--pass);color:var(--surface)}
+.sn.wip{background:var(--gold);color:#1b1300}
+.st-title{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-weight:650}
+.st-desc{font-size:.84rem;color:var(--muted);margin:2px 0 6px}
+.mini{height:6px;border-radius:999px;background:var(--track);overflow:hidden}
+.mini i{display:block;height:100%;background:var(--accent);border-radius:999px}
+.waiting{display:grid;gap:8px;grid-template-columns:1fr;padding:0;margin:8px 0 0;list-style:none}
+@media(min-width:40rem){.waiting{grid-template-columns:1fr 1fr}}
+.waiting li{display:flex;gap:10px;align-items:flex-start;background:var(--surface-2);border-radius:12px;padding:10px 12px;font-size:.86rem}
+.waiting svg{flex:none;color:var(--warn);margin-top:2px}
+footer{margin-top:28px;padding:22px 0 36px;border-top:1px solid var(--border);color:var(--muted);font-size:.85rem}
+footer .disc{color:var(--text);font-weight:650;font-size:.98rem;margin:0 0 4px}
 [hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><span class="brand">Representation Lab</span><span class="badge prov">Preview build · 28 Nov 2026</span></div></header>
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <div class="logo">
+        <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#ffffff" fill-opacity=".12"/><path d="M6 20h16M8 20v-6M12 20V9M16 20v-8M20 20v-4" stroke="#e9a23b" stroke-width="2.4" stroke-linecap="round"/></svg>
+        Representation Lab
+      </div>
+      <span class="pill">Preview · 28 Nov 2026</span>
+    </div>
+    <h1>Who gets how many seats, and what it takes to change that.</h1>
+    <p>A first look at the site: the constitutional amendment calculator for Monday's sitting, a snapshot of representation today, and where the build stands.</p>
+    <div class="stats">
+      <div class="stat"><b class="num">543</b><span>Lok Sabha seats today</span></div>
+      <div class="stat"><b class="num">2</b><span>tests per House (Art. 368)</span></div>
+      <div class="stat"><b class="num" id="pct-hero">–</b><span>of the build done</span></div>
+    </div>
+  </div>
+</header>
 
 <div class="wrap">
-  <h1>Progress preview</h1>
-  <p class="lead">A snapshot of the build so far: the amendment calculator for Monday, a first look at current representation, and where each part of the brief stands.</p>
-  <div class="banner ph"><span><strong>Placeholder data.</strong> No figures on this page have been checked against official Census, ECI or Parliament sources yet. Do not cite them. Share images stay switched off until the data is verified.</span></div>
+  <div class="tabs-wrap">
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <button role="tab" aria-selected="true" data-tab="calc">Amendment calculator</button>
+      <button role="tab" aria-selected="false" data-tab="rep">Representation</button>
+      <button role="tab" aria-selected="false" data-tab="progress">Build progress</button>
+    </nav>
+  </div>
 
-  <nav class="tabs" role="tablist">
-    <button role="tab" aria-selected="true" data-tab="calc">Amendment calculator</button>
-    <button role="tab" aria-selected="false" data-tab="rep">Current representation</button>
-    <button role="tab" aria-selected="false" data-tab="progress">Build progress</button>
-  </nav>
+  <div class="notice" role="note">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+    <span><b>Placeholder data, preview only.</b> No figure here has been checked against official Census, ECI or Parliament sources. Please don't cite or screenshot numbers as fact.</span>
+  </div>
 
   <!-- CALCULATOR -->
   <section id="tab-calc" role="tabpanel">
-    <div class="panel">
-      <h2>Constitutional amendment calculator <span class="badge prov">Provisional model</span></h2>
-      <p class="small">Under Article 368, an amendment bill must pass each House separately by a special majority. In each House, the ayes must be <strong>more than half of the total membership</strong> and <strong>at least two-thirds of members present and voting</strong>. Absentees and abstentions are excluded from "present and voting".</p>
-      <fieldset class="radio" style="border:0;padding:0;margin:0">
-        <label style="color:var(--muted)">How to count "total membership"</label>
-        <label><input type="radio" name="basis" value="sanctioned" checked> Full strength of the House, irrespective of vacancies (default)</label>
-        <label><input type="radio" name="basis" value="sitting"> Strength minus vacancies (for comparison)</label>
-      </fieldset>
-      <p class="small muted">The default follows Lok Sabha practice. This choice is pending review by a constitutional expert.</p>
+    <div class="card">
+      <p class="eyebrow">Article 368</p>
+      <h2>Constitutional amendment calculator <span class="tag warn">Provisional model</span></h2>
+      <p class="sub">An amendment bill must pass <b>each House separately</b>. In each House, both tests must pass.</p>
+      <div class="tests-def">
+        <div class="def"><b>Test 1</b>Ayes are more than half of the House's total membership</div>
+        <div class="def"><b>Test 2</b>Ayes are at least two-thirds of members present and voting</div>
+      </div>
+      <p class="sub small" style="margin-top:12px">How should "total membership" be counted?</p>
+      <div class="seg" role="radiogroup">
+        <label><input type="radio" name="basis" value="sanctioned" checked>Full strength (default)</label>
+        <label><input type="radio" name="basis" value="sitting">Minus vacancies</label>
+      </div>
+      <p class="small muted" style="margin:8px 0 0">The default follows Lok Sabha practice. A constitutional expert still needs to confirm it.</p>
     </div>
+
     <div class="houses" id="houses"></div>
-    <div class="panel" id="both"></div>
-    <div class="panel off">
-      <h2>Ratification by State legislatures <span class="badge prov">Legal check pending</span></h2>
-      <p class="small">Some amendments also need ratification by at least half of the State legislatures. Whether this applies to the November bills is pending legal review, so this step is switched off.</p>
+
+    <div class="card" id="both"></div>
+
+    <div class="card muted-card">
+      <h2>Ratification by State legislatures <span class="tag warn">Legal check pending</span></h2>
+      <p class="sub" style="margin:0">Some amendments also need at least half of the State legislatures to ratify them. Until a legal reviewer confirms whether this applies to the November bills, this step stays switched off.</p>
     </div>
   </section>
 
   <!-- REPRESENTATION -->
   <section id="tab-rep" role="tabpanel" hidden>
-    <div class="panel">
-      <h2>Population per MP by State/UT <span class="badge ph">Placeholder data</span></h2>
-      <p class="small">Census 2011 population divided by current Lok Sabha seats (543). Electors per MP is a separate measure; the ECI dataset is pending and the two are never plotted on the same axis.</p>
-      <label for="sort">Sort</label>
-      <select id="sort" style="max-width:14rem"><option value="v">By value</option><option value="n">By name</option><option value="s">By seats</option></select>
-      <div id="chart" style="margin-top:.75rem"></div>
-      <p class="small muted">The dashed line is the national figure. The 2011 values were entered without access to the Census tables and must be verified.</p>
+    <div class="card">
+      <p class="eyebrow">Current mode</p>
+      <h2>People per MP, by State/UT <span class="tag bad">Placeholder data</span></h2>
+      <p class="sub">Census 2011 population divided by current Lok Sabha seats. "Electors per MP" is a separate measure and will get its own chart once ECI data arrives. The two are never mixed.</p>
+      <div class="controls" role="group" aria-label="Sort">
+        <button aria-pressed="true" data-sort="v">Most people per MP</button>
+        <button aria-pressed="false" data-sort="s">Most seats</button>
+        <button aria-pressed="false" data-sort="n">A–Z</button>
+      </div>
+      <div id="chart"></div>
+      <div class="legend"><span><i style="background:var(--gold)"></i>Above the national figure</span><span><i style="background:var(--accent)"></i>At or below</span><span>┆ National figure</span></div>
     </div>
   </section>
 
   <!-- PROGRESS -->
   <section id="tab-progress" role="tabpanel" hidden>
-    <div class="panel">
-      <h2>Build order from the brief</h2>
+    <div class="card">
+      <div class="overall">
+        <svg class="ring" width="92" height="92" viewBox="0 0 92 92" aria-hidden="true">
+          <circle class="bg" cx="46" cy="46" r="38" fill="none" stroke-width="10"/>
+          <circle class="fg" id="ring" cx="46" cy="46" r="38" fill="none" stroke-width="10" stroke-linecap="round" transform="rotate(-90 46 46)" stroke-dasharray="238.76" stroke-dashoffset="238.76"/>
+          <text x="46" y="52" text-anchor="middle" font-size="19" id="ring-txt">–</text>
+        </svg>
+        <div>
+          <p class="eyebrow">Build progress</p>
+          <h2 style="margin:0 0 4px">Foundations are done. Now the screens.</h2>
+          <p class="sub" style="margin:0">The data layer and the calculation engines are built and tested (58 tests passing). Most of the remaining work is the pages people will see. The percentages are rough estimates.</p>
+        </div>
+      </div>
       <ol class="steps" id="steps"></ol>
     </div>
-    <div class="panel">
+    <div class="card">
       <h2>Waiting on the team</h2>
-      <ul class="small">
-        <li>Verified Census (1971 and 2011), ECI electors and Parliament party-strength datasets</li>
-        <li>A constitutional reviewer: the "total membership" basis and whether State ratification applies</li>
-        <li>Official text of the 132nd Amendment Bill and the Delimitation (Second) Bill</li>
-        <li>Varna's and Asma's explainer material</li>
-        <li>A Parliament Watch editor during the session, for positions with citations</li>
-        <li>Sign-off on the name, the disclosure wording and the Hindi translations</li>
-      </ul>
+      <ul class="waiting" id="waiting"></ul>
     </div>
   </section>
+
+  <footer>
+    <p class="disc">Representation Lab is built for the Indian Youth Congress (IYC).</p>
+    <p style="margin:0">Draft disclosure wording, pending sign-off. This is a preview, not the published site.</p>
+  </footer>
 </div>
 
-<footer><div class="wrap">
-  <p class="disc">Representation Lab is built for the Indian Youth Congress (IYC).</p>
-  <p class="small">Draft wording, pending sign-off. Preview only: not the published site.</p>
-</div></footer>
-
 <script>
+const fmt = n => n.toLocaleString('en-IN');
 // ---- Amendment logic (mirrors lib/calc/amendment/v1.ts) ----
-const minHalf = n => Math.floor(n / 2) + 1;
-const minTwoThirds = n => Math.ceil(2 * n / 3);
+const minHalf = n => Math.floor(n / 2) + 1, minTwoThirds = n => Math.ceil(2 * n / 3);
 function evaluate(i, basis) {
-  const errs = [];
-  const vals = Object.values(i);
+  const errs = [], vals = Object.values(i);
   if (vals.some(v => !Number.isInteger(v))) errs.push('All values must be whole numbers.');
   else if (vals.some(v => v < 0)) errs.push('Values cannot be negative.');
   else {
@@ -150,92 +273,124 @@ function evaluate(i, basis) {
     if (i.ab + i.x > i.s - i.v) errs.push('Absent plus abstaining cannot exceed sitting members.');
     if (i.y > Math.max(i.s - i.v - i.ab - i.x, 0)) errs.push('Ayes cannot exceed members present and voting.');
   }
-  const sitting = Math.max(i.s - i.v, 0);
-  const pv = Math.max(sitting - i.ab - i.x, 0);
+  const sitting = Math.max(i.s - i.v, 0), pv = Math.max(sitting - i.ab - i.x, 0);
   const total = basis === 'sanctioned' ? i.s : sitting;
   const aMin = minHalf(total), bMin = minTwoThirds(pv), min = Math.max(aMin, bMin);
   const a = 2 * i.y > total, b = 3 * i.y >= 2 * pv;
-  return { errs, sitting, pv, noes: Math.max(pv - i.y, 0), total, aMin, bMin, a, b, min,
-           margin: i.y - min, achievable: min <= pv, pass: !errs.length && a && b };
+  return { errs, sitting, pv, noes: Math.max(pv - i.y, 0), total, aMin, bMin, a, b, min, margin: i.y - min, achievable: min <= pv, pass: !errs.length && a && b };
 }
-
 const HOUSES = [
-  { id: 'ls', name: 'Lok Sabha', d: { s: 543, v: 0, ab: 0, x: 0, y: 362 },
-    preset: 'Assumed: NDA (293, approx. 2024 results) supports; INDIA bloc (234) opposes; others (16) undecided.' },
-  { id: 'rs', name: 'Rajya Sabha', d: { s: 245, v: 0, ab: 0, x: 0, y: 164 },
-    preset: 'Bloc strengths for the Rajya Sabha are pending. Enter numbers manually.' },
+  { id: 'ls', name: 'Lok Sabha', d: { s: 543, v: 0, ab: 0, x: 0, y: 362 }, preset: 'Bloc preset (assumed): NDA 293 support, INDIA bloc 234 oppose, others 16 undecided. Sizes are approximate 2024 results, not current strength.' },
+  { id: 'rs', name: 'Rajya Sabha', d: { s: 245, v: 0, ab: 0, x: 0, y: 164 }, preset: 'Rajya Sabha bloc strengths are pending. For now, enter numbers by hand.' },
 ];
-const FIELDS = [['s', 'Total strength of the House'], ['v', 'Vacancies'], ['ab', 'Absent'], ['x', 'Present but abstaining'], ['y', 'Ayes (votes for)']];
-const fmt = n => n.toLocaleString('en-IN');
+const FIELDS = [['s', 'Total strength'], ['v', 'Vacancies'], ['ab', 'Absent'], ['x', 'Present, abstaining'], ['y', 'Ayes (votes for)']];
+const ICON_OK = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17 19 7"/></svg>';
+const ICON_NO = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>';
+const ICON_WARN = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M12 7v6M12 17h.01"/></svg>';
 const housesEl = document.getElementById('houses');
 HOUSES.forEach(h => {
-  const p = document.createElement('div');
-  p.className = 'panel';
-  p.innerHTML = `<h2>${h.name}</h2><div class="fields">${FIELDS.map(([k, l]) =>
-    `<div${k === 'y' ? ' style="grid-column:1/-1"' : ''}><label for="${h.id}-${k}">${l}</label><input type="number" inputmode="numeric" min="0" step="1" id="${h.id}-${k}" value="${h.d[k]}"></div>`).join('')}</div>
-    <p class="small muted" style="margin:.6rem 0 0">Preset idea: ${h.preset} <span class="badge prov">Assumed</span></p>
-    <div id="${h.id}-out"></div>`;
-  housesEl.appendChild(p);
+  const el = document.createElement('div'); el.className = 'card';
+  el.innerHTML = `<div class="house-head"><h2>${h.name}</h2><span class="tag info" id="${h.id}-tag"></span></div>
+    <div class="fields">${FIELDS.map(([k, l]) => `<div class="field${k === 'y' ? ' ayes' : ''}"><label for="${h.id}-${k}">${l}</label>
+      <div class="stepper"><button type="button" aria-label="Decrease ${l}" data-step="-1" data-for="${h.id}-${k}">−</button><input type="number" inputmode="numeric" min="0" step="1" id="${h.id}-${k}" value="${h.d[k]}"><button type="button" aria-label="Increase ${l}" data-step="1" data-for="${h.id}-${k}">+</button></div>
+      ${k === 'y' ? `<input type="range" min="0" max="${h.d.s}" value="${h.d.y}" id="${h.id}-range" aria-label="Ayes slider">` : ''}</div>`).join('')}</div>
+    <div id="${h.id}-out"></div>
+    <div class="preset"><span class="tag warn">Assumed</span><span>${h.preset}</span></div>`;
+  housesEl.appendChild(el);
 });
 function read(h) { const o = {}; FIELDS.forEach(([k]) => { const raw = document.getElementById(`${h.id}-${k}`).value; o[k] = raw === '' ? 0 : Number(raw); }); return o; }
+function meter(label, value, need, max, ok) {
+  const pct = v => Math.min(100, max ? 100 * v / max : 0);
+  return `<div class="meter"><div class="meter-top"><b>${label}</b><span class="res ${ok ? 'ok' : 'no'}">${ok ? 'Passes' : 'Fails'}</span></div>
+    <div class="track"><div class="fill ${ok ? 'ok' : 'no'}" style="width:${pct(value)}%"></div><div class="mark" style="left:calc(${pct(need)}% - 1px)" title="Needed"></div></div>
+    <div class="meter-foot"><span>Ayes ${fmt(value)}</span><span>Needs ${fmt(need)}</span></div></div>`;
+}
 function render() {
   const basis = document.querySelector('input[name=basis]:checked').value;
   const results = HOUSES.map(h => {
     const i = read(h), r = evaluate(i, basis);
+    const range = document.getElementById(`${h.id}-range`); range.max = Math.max(i.s, 1); if (document.activeElement !== range) range.value = i.y;
+    document.getElementById(`${h.id}-tag`).textContent = `${fmt(r.pv)} voting`;
     const cls = r.errs.length ? 'bad' : r.pass ? 'pass' : 'fail';
     const head = r.errs.length ? 'Check the inputs' : r.pass ? `Passes in the ${h.name}` : `Does not pass in the ${h.name}`;
+    const icon = r.errs.length ? ICON_WARN : r.pass ? ICON_OK : ICON_NO;
     document.getElementById(`${h.id}-out`).innerHTML = `
-      <div class="verdict ${cls}" aria-live="polite">${head}</div>
+      <div class="verdict ${cls}" aria-live="polite"><span class="ico">${icon}</span>${head}</div>
       ${r.errs.length ? `<ul class="errors">${r.errs.map(e => `<li>${e}</li>`).join('')}</ul>` : ''}
-      <ul class="tests">
-        <li><span>More than half of total membership (${fmt(r.total)})<br><span class="small muted">Needs at least ${fmt(r.aMin)}</span></span><span class="${r.a ? 'ok' : 'no'}">${r.a ? 'Passes' : 'Fails'}</span></li>
-        <li><span>Two-thirds of present and voting (${fmt(r.pv)})<br><span class="small muted">Needs at least ${fmt(r.bMin)}</span></span><span class="${r.b ? 'ok' : 'no'}">${r.b ? 'Passes' : 'Fails'}</span></li>
-      </ul>
-      <dl class="kv"><dt>Sitting members</dt><dd>${fmt(r.sitting)}</dd><dt>Present and voting</dt><dd>${fmt(r.pv)}</dd><dt>Noes (votes against)</dt><dd>${fmt(r.noes)}</dd><dt>Minimum ayes to pass both tests</dt><dd>${fmt(r.min)}</dd><dt>${r.margin >= 0 ? 'Margin' : 'Short by'}</dt><dd>${fmt(Math.abs(r.margin))}</dd></dl>
-      ${!r.achievable && !r.errs.length ? '<p class="small" style="color:var(--fail)">Cannot pass with this attendance: even if every member present votes aye, the first test fails.</p>' : ''}`;
-    return r;
+      ${meter(`Test 1 · more than half of ${fmt(r.total)}`, i.y, r.aMin, Math.max(r.total, 1), r.a)}
+      ${meter(`Test 2 · two-thirds of ${fmt(r.pv)} voting`, i.y, r.bMin, Math.max(r.pv, 1), r.b)}
+      <div class="kv">
+        <div class="hl"><span>Minimum ayes needed</span><b>${fmt(r.min)}</b></div>
+        <div><span>${r.margin >= 0 ? 'Margin' : 'Short by'}</span><b style="color:${r.margin >= 0 ? 'var(--pass)' : 'var(--fail)'}">${r.margin >= 0 ? '+' : ''}${fmt(Math.abs(r.margin))}</b></div>
+        <div><span>Present and voting</span><b>${fmt(r.pv)}</b></div>
+        <div><span>Noes</span><b>${fmt(r.noes)}</b></div>
+      </div>
+      ${!r.achievable && !r.errs.length ? '<p class="small" style="color:var(--fail);margin:10px 0 0">Cannot pass with this attendance: even if every member present votes aye, Test 1 fails.</p>' : ''}`;
+    return { h, r };
   });
-  const both = results.every(r => r.pass);
-  document.getElementById('both').innerHTML = `<h2>Both Houses</h2><div class="verdict ${both ? 'pass' : 'fail'}">${both ? 'Passes in both Houses' : 'Does not pass in both Houses'}</div>
-    <p class="small muted">Sanctioned strengths (543, 245) come from a placeholder dataset and are editable, so nothing is hardcoded. Vacancies are set to 0 until the Parliament Watch editor enters current figures.</p>`;
+  const both = results.every(x => x.r.pass);
+  document.getElementById('both').innerHTML = `<div class="both"><div><p class="eyebrow">Both Houses</p><h2 style="margin:0;color:${both ? 'var(--pass)' : 'var(--fail)'}">${both ? 'Passes in both Houses' : 'Does not pass in both Houses'}</h2></div>
+    <div class="both-houses">${results.map(({ h, r }) => `<span class="chip"><i style="background:${r.pass ? 'var(--pass)' : 'var(--fail)'}"></i>${h.name}</span>`).join('')}</div></div>
+    <p class="small muted" style="margin:10px 0 0">House strengths (543, 245) are editable defaults; nothing is hardcoded. Vacancies stay at 0 until the Parliament Watch editor enters current figures.</p>`;
 }
-document.addEventListener('input', e => { if (e.target.matches('input')) render(); });
+document.addEventListener('input', e => {
+  if (e.target.type === 'range') { const id = e.target.id.replace('-range', '-y'); document.getElementById(id).value = e.target.value; }
+  if (e.target.matches('input')) render();
+});
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-step]'); if (!b) return;
+  const inp = document.getElementById(b.dataset.for); inp.value = Math.max(0, (Number(inp.value) || 0) + Number(b.dataset.step)); render();
+});
 render();
 
 // ---- Representation chart (placeholder 2011 data) ----
 const R = [['Andhra Pradesh',25,49577103],['Arunachal Pradesh',2,1383727],['Assam',14,31205576],['Bihar',40,104099452],['Chhattisgarh',11,25545198],['Goa',2,1458545],['Gujarat',26,60439692],['Haryana',10,25351462],['Himachal Pradesh',4,6864602],['Jharkhand',14,32988134],['Karnataka',28,61095297],['Kerala',20,33406061],['Madhya Pradesh',29,72626809],['Maharashtra',48,112374333],['Manipur',2,2855794],['Meghalaya',2,2966889],['Mizoram',1,1097206],['Nagaland',1,1978502],['Odisha',21,41974218],['Punjab',13,27743338],['Rajasthan',25,68548437],['Sikkim',1,610577],['Tamil Nadu',39,72147030],['Telangana',17,35003674],['Tripura',2,3673917],['Uttar Pradesh',80,199812341],['Uttarakhand',5,10086292],['West Bengal',42,91276115],['Andaman & Nicobar',1,380581],['Chandigarh',1,1055450],['DNH & Daman and Diu',2,586956],['Delhi',7,16787941],['Jammu & Kashmir',5,12267013],['Ladakh',1,274289],['Lakshadweep',1,64473],['Puducherry',1,1247953]];
 const nat = R.reduce((a, r) => a + r[2], 0) / R.reduce((a, r) => a + r[1], 0);
+let sortBy = 'v';
 function drawChart() {
-  const by = document.getElementById('sort').value;
   const rows = R.map(([n, s, p]) => ({ n, s, v: p / s }));
-  rows.sort(by === 'n' ? (a, b) => a.n.localeCompare(b.n) : by === 's' ? (a, b) => b.s - a.s : (a, b) => b.v - a.v);
-  const W = 640, L = 150, Rpad = 70, rowH = 20, top = 22, H = top + rows.length * rowH + 8;
-  const max = Math.max(...rows.map(r => r.v)), x = v => L + (W - L - Rpad) * v / max;
-  let s = `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Population per MP by State/UT"><text x="${x(nat)}" y="12" font-size="11" text-anchor="middle">National ${fmt(Math.round(nat))}</text>`;
+  rows.sort(sortBy === 'n' ? (a, b) => a.n.localeCompare(b.n) : sortBy === 's' ? (a, b) => b.s - a.s || b.v - a.v : (a, b) => b.v - a.v);
+  const W = 640, L = 158, Rp = 64, rh = 22, top = 24, H = top + rows.length * rh + 6;
+  const max = Math.max(...rows.map(r => r.v)), x = v => L + (W - L - Rp) * v / max;
+  let s = `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Population per MP by State or UT"><text class="natl" x="${x(nat)}" y="13" text-anchor="middle">National · ${(nat / 1e5).toFixed(1)} lakh</text>`;
   rows.forEach((r, i) => {
-    const y = top + i * rowH;
-    s += `<text x="${L - 6}" y="${y + 13}" font-size="11.5" text-anchor="end">${r.n} (${r.s})</text><rect class="bar" x="${L}" y="${y + 3}" width="${x(r.v) - L}" height="${rowH - 6}" rx="2"></rect><text class="val" x="${x(r.v) + 4}" y="${y + 13}">${(r.v / 1e5).toFixed(1)} lakh</text>`;
+    const y = top + i * rh;
+    s += `<text class="lbl" x="${L - 8}" y="${y + 14}" text-anchor="end">${r.n} <tspan class="val">${r.s}</tspan></text>
+      <rect class="bar${r.v > nat ? ' hi' : ''}" x="${L}" y="${y + 4}" width="${Math.max(x(r.v) - L, 1)}" height="${rh - 8}" rx="4"><title>${r.n}: ${fmt(Math.round(r.v))} people per MP (${r.s} seats)</title></rect>
+      <text class="val" x="${x(r.v) + 5}" y="${y + 14}">${(r.v / 1e5).toFixed(1)}L</text>`;
   });
-  s += `<line class="ref" x1="${x(nat)}" x2="${x(nat)}" y1="16" y2="${H}"></line></svg>`;
+  s += `<line class="ref" x1="${x(nat)}" x2="${x(nat)}" y1="18" y2="${H}"/></svg>`;
   document.getElementById('chart').innerHTML = s;
 }
-document.getElementById('sort').addEventListener('change', drawChart);
+document.querySelectorAll('[data-sort]').forEach(b => b.addEventListener('click', () => {
+  sortBy = b.dataset.sort; document.querySelectorAll('[data-sort]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawChart();
+}));
 drawChart();
 
-// ---- Progress ----
+// ---- Progress (rough estimates) ----
 const STEPS = [
-  ['done', 'Repo, i18n scaffold, navigation, footer disclosure', 'Standalone Next.js app in representation-lab/. English and Hindi strings complete (Hindi is a draft for review). The IYC disclosure is in every footer.'],
-  ['done', 'Data schemas with status and versioning', '13 versioned datasets. Each records source, dates, version and status. Published versions are hash-locked so old results stay reproducible.'],
-  ['wip', 'Amendment calculator', 'Engine done and unit-tested (both Article 368 tests, Lok Sabha and Rajya Sabha separately, no hardcoded 543). The page UI is in progress: the version above is a preview.'],
-  ['wip', 'Representation engine + current mode', 'Engine done and tested. Population per MP and electors per MP are separate types. Page UI is next.'],
-  ['todo', 'Legislative timeline', 'Seeded with 6 entries (1976 freeze to the 30 Nov sitting). Recent entries are marked "citation pending".'],
-  ['wip', 'Share cards and permalinks', 'Permalink encoding and the share gate are done and tested: provisional or placeholder data cannot produce a share card. The image route is next.'],
-  ['wip', 'Simulation mode (provisional flag)', 'Allocation methods tested: uniform %, Hamilton, Webster, Huntington–Hill, and one-third women\'s reservation with explicit rounding.'],
-  ['todo', 'Explainer and bill-comparison templates', 'Structure in place. Comparison stays blocked until official texts are available.'],
-  ['todo', 'Methodology and sources pages', 'Sources page is generated from the dataset registry.'],
+  [90, 'Repo, languages, navigation, footer disclosure', 'App scaffold, English and Hindi text (the Hindi is a draft for review), and the IYC disclosure in every footer. Left: a full site build check and the CI pipeline.'],
+  [100, 'Data with status and versioning', '13 datasets, each with source, dates, version and status. Published versions are locked so old results can always be reproduced.'],
+  [60, 'Amendment calculator (for Monday)', 'Calculation engine done and tested. The real site page (this preview, in both languages, with presets) comes next.'],
+  [50, 'Representation, current mode', 'Engine done and tested. Next: the page, chart, table, compare-two view and SVG/PNG download.'],
+  [30, 'Legislative timeline', '6 entries drafted (1976 to 30 Nov 2026). Recent entries are marked "citation pending". Pages not yet built.'],
+  [50, 'Share cards and permalinks', 'Links and the safety gate are done: provisional data can never become a share image. The image generator is next.'],
+  [45, 'Simulation mode', "Seat formulas and one-third women's reservation are tested. Next: the page and the 2051 view."],
+  [40, 'Explainers and bill comparison', 'Templates are ready for Varna and Asma. The comparison stays empty until the official text is out.'],
+  [30, 'Methodology and sources pages', 'Drafts are written. Next: the Data and Sources pages, built from the dataset list.'],
 ];
-document.getElementById('steps').innerHTML = STEPS.map(([st, t, d], i) =>
-  `<li><span class="dot ${st}">${st === 'done' ? '✓' : i + 1}</span><div><strong>${t} <span class="badge ${st === 'done' ? 'ok' : 'prov'}">${st === 'done' ? 'Done' : st === 'wip' ? 'In progress' : 'Next'}</span></strong><span class="small muted">${d}</span></div></li>`).join('');
+const avg = Math.round(STEPS.reduce((a, s) => a + s[0], 0) / STEPS.length);
+document.getElementById('pct-hero').textContent = avg + '%';
+document.getElementById('ring-txt').textContent = avg + '%';
+requestAnimationFrame(() => document.getElementById('ring').style.strokeDashoffset = 238.76 * (1 - avg / 100));
+document.getElementById('steps').innerHTML = STEPS.map(([p, t, d], i) => {
+  const st = p === 100 ? 'done' : p >= 40 ? 'wip' : 'todo';
+  const tag = st === 'done' ? '<span class="tag ok">Done</span>' : st === 'wip' ? '<span class="tag warn">In progress</span>' : '<span class="tag info">Up next</span>';
+  return `<li><span class="sn ${st}">${st === 'done' ? '✓' : i + 1}</span><div><div class="st-title">${t} ${tag}</div><p class="st-desc">${d}</p><div class="mini" role="progressbar" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div></div></li>`;
+}).join('');
+const WAIT = ['Verified Census (1971, 2011), ECI elector and Parliament party-strength data', 'A constitutional reviewer: how "total membership" is counted, and whether State ratification applies', 'Official text of the 132nd Amendment Bill and the Delimitation (Second) Bill', "Varna's and Asma's explainer material", 'A Parliament Watch editor during the session (positions with citations)', 'Sign-off on the name, the disclosure wording and the Hindi translations'];
+const CLOCK = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
+document.getElementById('waiting').innerHTML = WAIT.map(w => `<li>${CLOCK}<span>${w}</span></li>`).join('');
 
 // ---- Tabs ----
 document.querySelectorAll('nav.tabs button').forEach(b => b.addEventListener('click', () => {
