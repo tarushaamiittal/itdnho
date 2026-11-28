@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { pageMetadata, resolve, type LocaleParams } from '@/lib/i18n/server'
 import { StatusBadge } from '@/components/StatusBadge'
+import { HeroBanner } from '@/components/HeroBanner'
 
 export async function generateMetadata({ params }: LocaleParams) {
   const { locale, m } = await resolve(params)
@@ -18,10 +19,16 @@ export default async function Home({ params }: LocaleParams) {
   ]
   return (
     <>
-      <h1>{m.site.name}</h1>
+      <HeroBanner
+        eyebrow={m.site.bannerEyebrow}
+        title={m.site.bannerTitle}
+        body={h.intro}
+        cta={h.calculatorCta}
+        ctaHref={`/${locale}/parliament/calculator`}
+        alt={m.site.bannerAlt}
+        legend={m.site.bannerLegend}
+      />
       <p className="lead">{m.site.tagline}</p>
-      <p>{h.intro}</p>
-      <p><Link className="button primary" href={`/${locale}/parliament/calculator`}>{h.calculatorCta}</Link></p>
       <section className="panel" aria-labelledby="context-h">
         <h2 id="context-h">{h.contextTitle} <StatusBadge status="provisional" m={m.status} /></h2>
         <p>{h.contextBody}</p>

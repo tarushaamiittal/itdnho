@@ -4,3 +4,10 @@
  */
 export const SITE_NAME = 'Representation Lab'
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'
+
+/**
+ * Official IYC logo. Null until the team supplies the file.
+ * To enable: copy the official file to public/brand/iyc-logo.svg (or .png)
+ * and set e.g. { src: '/brand/iyc-logo.svg', width: 120, height: 40 }.
+ */
+export const IYC_LOGO: { src: string; width: number; height: number } | null = null

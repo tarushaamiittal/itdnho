@@ -1,5 +1,6 @@
 import { pageMetadata, resolve, type LocaleParams } from '@/lib/i18n/server'
 import { loadPageContent } from '@/lib/content'
+import { IycLogo } from '@/components/Logo'
 
 export async function generateMetadata({ params }: LocaleParams) {
   const { locale, m } = await resolve(params)
@@ -12,7 +13,7 @@ export default async function About({ params }: LocaleParams) {
   return (
     <article className="prose">
       <h1>{m.nav.about}</h1>
-      <p className="panel disclosure-panel" data-testid="about-disclosure"><strong>{m.footer.disclosure}</strong></p>
+      <div className="panel disclosure-panel" data-testid="about-disclosure"><IycLogo className="footer-logo" alt={m.site.logoAlt} /><p><strong>{m.footer.disclosure}</strong></p></div>
       <Content />
     </article>
   )

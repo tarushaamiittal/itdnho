@@ -1,9 +1,17 @@
 {
-  "_meta": { "status": "source", "reviewed": "pending" },
+  "_meta": {
+    "status": "source",
+    "reviewed": "pending"
+  },
   "site": {
     "name": "Representation Lab",
     "tagline": "How India is represented in Parliament, and what the delimitation bills would change.",
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "bannerAlt": "Illustration: 543 dots arranged like seats in a parliament chamber, coloured saffron, white and green.",
+    "bannerLegend": "543 seats in the Lok Sabha today",
+    "bannerEyebrow": "Delimitation, explained",
+    "bannerTitle": "Who gets how many seats, and what it takes to change that.",
+    "logoAlt": "Indian Youth Congress logo"
   },
   "nav": {
     "home": "Home",
@@ -142,15 +150,27 @@
     },
     "percent": "Increase for every State/UT (%)",
     "rounding": "Rounding per State/UT",
-    "roundings": { "round": "Nearest (half up)", "ceil": "Always up", "floor": "Always down" },
+    "roundings": {
+      "round": "Nearest (half up)",
+      "ceil": "Always up",
+      "floor": "Always down"
+    },
     "totalSeats": "Total seats",
     "censusBase": "Census base",
-    "bases": { "pop2011": "Census 2011 (placeholder data)" },
+    "bases": {
+      "pop2011": "Census 2011 (placeholder data)"
+    },
     "base1971Pending": "Census 1971 by current boundaries: data pending",
     "baseCurrentNote": "The uniform increase keeps current shares, which were themselves fixed on the 1971 Census.",
     "minSeats": "Minimum seats per State/UT",
     "resultTotal": "Resulting House: {total} seats",
-    "table": { "region": "State/UT", "current": "Now", "simulated": "Simulated", "change": "Change", "women": "Reserved for women" },
+    "table": {
+      "region": "State/UT",
+      "current": "Now",
+      "simulated": "Simulated",
+      "change": "Change",
+      "women": "Reserved for women"
+    },
     "womenTitle": "Women's reservation (one-third)",
     "womenRounding": "Rounding for one-third",
     "womenSummary": "On the current 543: {current} seats. On the simulated House of {total}: {simulated} seats.",
@@ -159,7 +179,12 @@
     "growthHigh": "Annual growth: higher-growth States (%)",
     "growthLow": "Annual growth: other States (%)",
     "highGrowthDef": "Higher-growth here means a 2011 population per MP above the national figure. This is a crude illustrative split.",
-    "freezeTable": { "region": "State/UT", "frozen": "Frozen share", "projected": "Projected population share", "gap": "Gap (pp)" },
+    "freezeTable": {
+      "region": "State/UT",
+      "frozen": "Frozen share",
+      "projected": "Projected population share",
+      "gap": "Gap (pp)"
+    },
     "error": "These settings cannot be computed: {reason}",
     "disabled": "Simulation mode is currently switched off."
   },
@@ -233,7 +258,12 @@
     "bloc": "Bloc",
     "members": "Members",
     "position": "Position",
-    "positions": { "support": "Support", "oppose": "Oppose", "abstain": "Abstain", "unknown": "Unknown" },
+    "positions": {
+      "support": "Support",
+      "oppose": "Oppose",
+      "abstain": "Abstain",
+      "unknown": "Unknown"
+    },
     "unknownAs": "Treat unknown as",
     "confirmed": "Confirmed",
     "assumed": "Assumed",
@@ -254,26 +284,45 @@
       "not_yet_available": "Not yet available",
       "not_yet_checked": "Not yet checked"
     },
-    "kinds": { "bill": "Bill", "act": "Act", "report": "Report", "order": "Order", "other": "Document" }
+    "kinds": {
+      "bill": "Bill",
+      "act": "Act",
+      "report": "Report",
+      "order": "Order",
+      "other": "Document"
+    }
   },
   "positions": {
     "title": "Positions and votes",
     "intro": "Every position must carry a citation. Positions without one are not published.",
     "none": "No positions have been recorded yet.",
-    "stances": { "support": "Supports", "oppose": "Opposes", "abstain": "Abstains" },
+    "stances": {
+      "support": "Supports",
+      "oppose": "Opposes",
+      "abstain": "Abstains"
+    },
     "divisionsTitle": "Division results",
     "divisionsNone": "No division results have been recorded yet.",
     "ayes": "Ayes",
     "noes": "Noes",
     "abstentions": "Abstentions",
-    "results": { "carried": "Carried", "negatived": "Negatived" }
+    "results": {
+      "carried": "Carried",
+      "negatived": "Negatived"
+    }
   },
   "understand": {
     "intro": "Plain-language explainers on delimitation: what it is, how it has worked, and what is at stake.",
     "pending": "Content pending",
     "explainers": {
-      "varna": { "title": "Explainer by Varna", "desc": "Content pending." },
-      "asma": { "title": "Explainer by Asma", "desc": "Content pending." }
+      "varna": {
+        "title": "Explainer by Varna",
+        "desc": "Content pending."
+      },
+      "asma": {
+        "title": "Explainer by Asma",
+        "desc": "Content pending."
+      }
     }
   },
   "compare": {

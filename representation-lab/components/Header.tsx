@@ -4,6 +4,7 @@ import type { Locale } from '@/lib/i18n/config'
 import type { Messages } from '@/lib/i18n/dictionary'
 import { LanguageSwitcher } from './LanguageSwitcher'
 import { NavLinks } from './NavLinks'
+import { IycLogo, SiteMark } from './Logo'
 
 export function Header({ locale, m }: { locale: Locale; m: Messages }) {
   const n = m.nav
@@ -19,15 +20,20 @@ export function Header({ locale, m }: { locale: Locale; m: Messages }) {
   ]
   return (
     <header className="site-header">
+      <span className="tricolour" aria-hidden="true" />
       <div className="container">
         <div className="bar">
-          <Link href={`/${locale}`} className="brand">{m.site.name}</Link>
+          <Link href={`/${locale}`} className="brand"><SiteMark />{m.site.name}</Link>
           <div className="header-tools">
+            <IycLogo className="iyc-logo" alt={m.site.logoAlt} />
             <Suspense fallback={null}>
               <LanguageSwitcher locale={locale} label={n.language} />
             </Suspense>
           </div>
         </div>
+        <nav className="desk-nav" aria-label={n.menu}>
+          <NavLinks items={items} />
+        </nav>
         <details className="nav-menu">
           <summary>{n.menu}</summary>
           <nav className="nav-panel" aria-label={n.menu}>
