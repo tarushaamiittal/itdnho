@@ -167,7 +167,7 @@ footer .disc{color:var(--text);font-weight:650;font-size:.98rem;margin:0 0 4px}
     <div class="stats">
       <div class="stat"><b class="num">543</b><span>Lok Sabha seats today</span></div>
       <div class="stat"><b class="num">2</b><span>tests per House (Art. 368)</span></div>
-      <div class="stat"><b class="num" id="pct-hero">–</b><span>of the build done</span></div>
+      <div class="stat"><b class="num" id="pct-hero">–</b><span>of the code built</span></div>
     </div>
   </div>
 </header>
@@ -241,8 +241,8 @@ footer .disc{color:var(--text);font-weight:650;font-size:.98rem;margin:0 0 4px}
         </svg>
         <div>
           <p class="eyebrow">Build progress</p>
-          <h2 style="margin:0 0 4px">Foundations are done. Now the screens.</h2>
-          <p class="sub" style="margin:0">The data layer and the calculation engines are built and tested (58 tests passing). Most of the remaining work is the pages people will see. The percentages are rough estimates.</p>
+          <h2 style="margin:0 0 4px">The code is done. Now the team inputs.</h2>
+          <p class="sub" style="margin:0">All 9 steps are built and tested (60 automated tests, plus browser checks in both languages). Before launch, the site needs the verified data and sign-offs below.</p>
         </div>
       </div>
       <ol class="steps" id="steps"></ol>
@@ -369,15 +369,15 @@ drawChart();
 
 // ---- Progress (rough estimates) ----
 const STEPS = [
-  [90, 'Repo, languages, navigation, footer disclosure', 'App scaffold, English and Hindi text (the Hindi is a draft for review), and the IYC disclosure in every footer. Left: a full site build check and the CI pipeline.'],
-  [100, 'Data with status and versioning', '13 datasets, each with source, dates, version and status. Published versions are locked so old results can always be reproduced.'],
-  [60, 'Amendment calculator (for Monday)', 'Calculation engine done and tested. The real site page (this preview, in both languages, with presets) comes next.'],
-  [50, 'Representation, current mode', 'Engine done and tested. Next: the page, chart, table, compare-two view and SVG/PNG download.'],
-  [30, 'Legislative timeline', '6 entries drafted (1976 to 30 Nov 2026). Recent entries are marked "citation pending". Pages not yet built.'],
-  [50, 'Share cards and permalinks', 'Links and the safety gate are done: provisional data can never become a share image. The image generator is next.'],
-  [45, 'Simulation mode', "Seat formulas and one-third women's reservation are tested. Next: the page and the 2051 view."],
-  [40, 'Explainers and bill comparison', 'Templates are ready for Varna and Asma. The comparison stays empty until the official text is out.'],
-  [30, 'Methodology and sources pages', 'Drafts are written. Next: the Data and Sources pages, built from the dataset list.'],
+  [100, 'Repo, languages, navigation, footer disclosure', 'All 17 pages in English and Hindi (Hindi is a draft for review). IYC disclosure in every footer and on the About page.'],
+  [100, 'Data with status and versioning', '13 datasets with source, dates, version and status. Published versions are locked so old results always reproduce.'],
+  [100, 'Amendment calculator', 'Both Houses, both Article 368 tests, bloc presets marked assumed or confirmed, State ratification slot switched off pending legal check.'],
+  [100, 'Representation, current mode', 'Chart, table, compare-two and SVG/PNG download. Electors per MP shows "data pending" until ECI figures arrive.'],
+  [100, 'Legislative timeline', 'Timeline, documents, positions and votes pages. Uncited entries show "citation pending".'],
+  [100, 'Share cards and permalinks', 'Every result has a permalink. Share images are tested, and switch on automatically once data is verified.'],
+  [100, 'Simulation mode', "Four seat formulas, one-third women's reservation, and the 2051 freeze view, always labelled hypothetical."],
+  [100, 'Explainers and bill comparison', "Templates ready for Varna's and Asma's content. Comparison stays blocked until the official text is out."],
+  [100, 'Methodology and sources pages', 'Methodology, Data (downloads) and Sources pages, generated from the dataset list.'],
 ];
 const avg = Math.round(STEPS.reduce((a, s) => a + s[0], 0) / STEPS.length);
 document.getElementById('pct-hero').textContent = avg + '%';
