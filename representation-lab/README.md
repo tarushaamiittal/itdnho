@@ -55,7 +55,7 @@ A change to a model's logic or status ships as a new version file (e.g. `lib/cal
 
 - **Colours:** the tricolour (saffron `#FF9933`, white, India green `#138808`) with a deep navy. Tokens are at the top of `app/globals.css`.
 - **Banner:** original artwork, a 543-seat hemicycle in the tricolour (`components/HeroBanner.tsx`, `lib/hemicycle.ts`). The same design is the default link-preview image (`app/[locale]/opengraph-image.tsx`).
-- **IYC logo:** a slot is in place in the header, the footer and the About page. To turn it on, copy the official file to `public/brand/` (e.g. `public/brand/iyc-logo.svg`) and set `IYC_LOGO` in `lib/site.ts`, e.g. `{ src: '/brand/iyc-logo.svg', width: 120, height: 40 }`. Use only the official file; do not redraw it.
+- **IYC logo:** `public/brand/iyc-logo.png` (225×225, supplied by the team) appears in the header, the footer, the About page and the link-preview banner. To replace it with a higher-resolution or SVG version, swap the file and update `IYC_LOGO` in `lib/site.ts`. Use only official files; do not redraw it.
 
 ## Current state (28 Nov 2026)
 

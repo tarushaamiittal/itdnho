@@ -282,8 +282,11 @@ details.preset td select { width: auto; max-width: 100%; }
 .site-header { border-bottom: 0; box-shadow: 0 1px 0 var(--border); }
 .brand { display: inline-flex; align-items: center; gap: 0.55rem; }
 .brand-mark { width: 26px; height: 26px; flex: none; }
-.iyc-logo { height: 34px; width: auto; display: block; }
-.footer-logo { height: 44px; width: auto; margin-bottom: 0.5rem; }
+.iyc-logo { height: 40px; width: 40px; display: block; border-radius: 6px; background: #fff; }
+.footer-logo { height: 84px; width: 84px; display: block; margin-bottom: 0.75rem; border-radius: 12px; background: #fff; padding: 4px; }
+.disclosure-panel { display: flex; gap: 1rem; align-items: center; }
+.disclosure-panel .footer-logo { margin: 0; flex: none; }
+.disclosure-panel p { margin: 0; }
 .site-footer { background: var(--navy); color: #c9d3ee; border-top: 0; padding-top: 0; }
 .site-footer .disclosure { color: #ffffff; }
 .site-footer a { color: #ffd7a8; }
