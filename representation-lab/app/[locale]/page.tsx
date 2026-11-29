@@ -145,7 +145,7 @@ export default async function Home({ params }: LocaleParams) {
 
       <section className="home-block" aria-labelledby="video-h">
         <h2 id="video-h">{h.videoTitle}</h2>
-        <ExplainerVideo locale={locale} title={h.videoTitle} unsupported={h.videoUnsupported} />
+        <ExplainerVideo locale={locale} kind="lines" title={h.videoTitle} unsupported={h.videoUnsupported} />
         <p className="small muted">{h.videoNote}</p>
       </section>
 

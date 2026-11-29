@@ -1,0 +1,39 @@
+1
+00:00:00,200 --> 00:00:04,700
+Who decides who wins an election?
+
+2
+00:00:05,200 --> 00:00:09,700
+Your vote? Or whoever draws the map?
+
+3
+00:00:10,200 --> 00:00:14,700
+Delimitation: every seat in India gets redrawn.
+
+4
+00:00:15,200 --> 00:00:19,700
+And locked until 2051.
+
+5
+00:00:20,200 --> 00:00:26,700
+An example: one State, 50 areas. 60% voted Opposition, 40% the party in power.
+
+6
+00:00:27,200 --> 00:00:35,700
+Fair lines, 5 seats: Opposition 3, party in power 2. What people chose.
+
+7
+00:00:36,200 --> 00:00:46,700
+Now draw the lines their way: pack Opposition areas into 2 seats, split up the rest. Party in power 3, Opposition 2.
+
+8
+00:00:47,200 --> 00:00:52,700
+Same votes. New lines. New winner.
+
+9
+00:00:53,200 --> 00:01:00,700
+Who draws the lines? Rahul Gandhi: a commission controlled by the PM and Home Minister, with the CEC choosing the third member (as reported).
+
+10
+00:01:01,200 --> 00:01:06,700
+Your vote should matter more than the lines. See for yourself on Representation Lab.
