@@ -400,3 +400,8 @@ details.explain summary { cursor: pointer; font-weight: 600; }
 .idea-quote { margin: 0.6rem 0 0; border-left: 4px solid var(--saffron); padding-left: 0.8rem; }
 .idea-quote p { color: #fff; font-size: 1.1rem; font-weight: 700; margin: 0 0 0.3rem; }
 .idea-quote a { color: #ffd7a8; }
+
+/* Brand: organisation first, project name below */
+.brand-text { display: grid; line-height: 1.15; }
+.brand-text .b1 { font-weight: 700; font-size: 1rem; color: var(--text); }
+.brand-text .b2 { font-weight: 600; font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--saffron-text); }
