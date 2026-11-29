@@ -65,6 +65,12 @@ Every result has a share panel with these options:
 
 The message is a fixed template (`lib/shareText.ts`, text in `messages/*.json` under `shareText`). It quotes figures and their source only when no input dataset is a placeholder; otherwise it falls back to an invitation to try the tool. Links point to the permalink, so the result reproduces exactly. Link previews use the result's message as the description. Set `NEXT_PUBLIC_SITE_URL` on Vercel so preview URLs are absolute. Share *images* stay off until data is `verified`.
 
+## Videos
+- `public/video/explainer-60s-vertical-{en,hi}.mp4`: 60-second captioned explainer, on the home page.
+- `public/video/site-walkthrough-{en,hi}.mp4`: one-minute tour of the site with captions generated from the recorded steps, on the About page.
+- A 16:9 explainer of about 2 minutes (EN/HI) is delivered separately; it is not in the repo because of its size.
+- Scripts and caption files are in `content/video/` (`*.script.md`, `*.srt`) for voiceover or re-captioning. All figures in the videos are as reported and marked so.
+
 ## Data sources (version 2026.11.1, retrieved 29 Nov 2026, status provisional)
 - **Population 2011 and 1971:** Economic Survey 2021-22, Statistical Appendix, Table 8.7 (source: Registrar General of India). Figures are in thousands.
   - **2011 splits:** Andhra Pradesh/Telangana and J&K/Ladakh are split using Telangana's 35,003,674 (Telangana Statistical Year Book) and Ladakh's 274,289 (Census 2011), as noted per row.

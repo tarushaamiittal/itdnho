@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "id": "positions",
+    "version": "2026.11.1",
+    "title": {
+      "en": "Party and MP positions",
+      "hi": "दलों और सांसदों के रुख"
+    },
+    "status": "provisional",
+    "placeholder": false,
+    "publishedDate": "2026-11-28",
+    "retrievedDate": "2026-11-29",
+    "sources": [
+      {
+        "name": "The Statesman, 28 Nov 2026",
+        "url": "https://www.thestatesman.com/india/rahul-gandhi-calls-850-seat-lok-sabha-proposal-bjps-escape-plan-alleges-bid-to-redraw-electoral-map-1503668184.html",
+        "citation": "Rahul Gandhi calls 850-seat Lok Sabha proposal BJP’s “escape plan”"
+      },
+      {
+        "name": "Onmanorama, 28 Nov 2026",
+        "url": "https://www.onmanorama.com/news/india/2026/11/28/rahul-gandhi-accuses-bjp-dictatorship-lok-sabha-expansion-threatens-democracy.html",
+        "citation": "Delimitation plan gives BJP a “blank cheque” to retain power: Rahul Gandhi"
+      },
+      {
+        "name": "The Week, 28 Nov 2026",
+        "url": "https://www.theweek.in/news/india/2026/11/28/rahul-gandhi-delimitation-bill-press-conference.html",
+        "citation": "Coverage of the AICC press conference on the delimitation bill"
+      }
+    ],
+    "notes": {
+      "en": "Positions as reported in the press. Each entry links to its source. Provisional until checked against a transcript or video of the press conference.",
+      "hi": "समाचार रिपोर्टों के अनुसार रुख। हर प्रविष्टि अपने स्रोत से जुड़ी है। प्रेस कॉन्फ़्रेंस के ट्रांसक्रिप्ट या वीडियो से जाँच होने तक अनंतिम।"
+    }
+  },
+  "data": [
+    {
+      "id": "rg-keep-543",
+      "actor": {
+        "kind": "mp",
+        "name": {
+          "en": "Rahul Gandhi",
+          "hi": "राहुल गांधी"
+        },
+        "party": "INC"
+      },
+      "stance": "oppose",
+      "date": "2026-11-28",
+      "summary": {
+        "en": "Keep the Lok Sabha at 543 seats. Expanding it to 850 is not needed.",
+        "hi": "लोकसभा को 543 सीटों पर ही रखें। इसे 850 तक बढ़ाने की ज़रूरत नहीं है।"
+      },
+      "citation": {
+        "name": "The Statesman, 28 Nov 2026",
+        "url": "https://www.thestatesman.com/india/rahul-gandhi-calls-850-seat-lok-sabha-proposal-bjps-escape-plan-alleges-bid-to-redraw-electoral-map-1503668184.html",
+        "citation": "Rahul Gandhi calls 850-seat Lok Sabha proposal BJP’s “escape plan”"
+      }
+    },
+    {
+      "id": "rg-commission",
+      "actor": {
+        "kind": "mp",
+        "name": {
+          "en": "Rahul Gandhi",
+          "hi": "राहुल गांधी"
+        },
+        "party": "INC"
+      },
+      "stance": "oppose",
+      "date": "2026-11-28",
+      "summary": {
+        "en": "The Delimitation Commission would be controlled by the Prime Minister and Home Minister, with the Chief Election Commissioner choosing its third member. He called it a “blank cheque” to redraw the electoral map.",
+        "hi": "परिसीमन आयोग पर प्रधानमंत्री और गृह मंत्री का नियंत्रण होगा, और तीसरा सदस्य मुख्य चुनाव आयुक्त चुनेंगे। उन्होंने इसे चुनावी नक्शा दोबारा खींचने का “ब्लैंक चेक” कहा।"
+      },
+      "citation": {
+        "name": "Onmanorama, 28 Nov 2026",
+        "url": "https://www.onmanorama.com/news/india/2026/11/28/rahul-gandhi-accuses-bjp-dictatorship-lok-sabha-expansion-threatens-democracy.html",
+        "citation": "Delimitation plan gives BJP a “blank cheque” to retain power: Rahul Gandhi"
+      }
+    },
+    {
+      "id": "rg-womens-reservation",
+      "actor": {
+        "kind": "mp",
+        "name": {
+          "en": "Rahul Gandhi",
+          "hi": "राहुल गांधी"
+        },
+        "party": "INC"
+      },
+      "stance": "oppose",
+      "date": "2026-11-28",
+      "summary": {
+        "en": "Women’s reservation (one-third of seats), already passed by Parliament, can be implemented now within the current 543 seats.",
+        "hi": "महिला आरक्षण (एक-तिहाई सीटें), जो संसद पहले ही पारित कर चुकी है, मौजूदा 543 सीटों में अभी लागू किया जा सकता है।"
+      },
+      "citation": {
+        "name": "The Statesman, 28 Nov 2026",
+        "url": "https://www.thestatesman.com/india/rahul-gandhi-calls-850-seat-lok-sabha-proposal-bjps-escape-plan-alleges-bid-to-redraw-electoral-map-1503668184.html",
+        "citation": "Rahul Gandhi calls 850-seat Lok Sabha proposal BJP’s “escape plan”"
+      }
+    }
+  ]
+}

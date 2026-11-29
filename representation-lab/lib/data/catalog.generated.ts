@@ -13,9 +13,11 @@ export const CATALOG: Record<string, () => Promise<unknown>> = {
   'population-2011@2026.11.0': () => import('@/data/datasets/population-2011/2026.11.0.json').then((m) => m.default),
   'population-2011@2026.11.1': () => import('@/data/datasets/population-2011/2026.11.1.json').then((m) => m.default),
   'positions@2026.11.0': () => import('@/data/datasets/positions/2026.11.0.json').then((m) => m.default),
+  'positions@2026.11.1': () => import('@/data/datasets/positions/2026.11.1.json').then((m) => m.default),
   'presets@2026.11.0': () => import('@/data/datasets/presets/2026.11.0.json').then((m) => m.default),
   'projection-2051@2026.11.0': () => import('@/data/datasets/projection-2051/2026.11.0.json').then((m) => m.default),
   'regions@2026.11.0': () => import('@/data/datasets/regions/2026.11.0.json').then((m) => m.default),
   'regions@2026.11.1': () => import('@/data/datasets/regions/2026.11.1.json').then((m) => m.default),
   'timeline@2026.11.0': () => import('@/data/datasets/timeline/2026.11.0.json').then((m) => m.default),
+  'timeline@2026.11.1': () => import('@/data/datasets/timeline/2026.11.1.json').then((m) => m.default),
 }

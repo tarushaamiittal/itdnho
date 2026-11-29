@@ -101,12 +101,17 @@
       }
     },
     "positions": {
-      "current": "2026.11.0",
+      "current": "2026.11.1",
       "versions": {
         "2026.11.0": {
           "sha256": "26cf1f5c6630ad9c60f237b05378bd8e1bad9c46df2a94e19ded6d2789e16674",
           "status": "provisional",
           "placeholder": true
+        },
+        "2026.11.1": {
+          "sha256": "6b46951195beca90220e992fca48b6bb5adc4cf2d3d3eaf3cd0d0dfb076ef887",
+          "status": "provisional",
+          "placeholder": false
         }
       }
     },
@@ -146,12 +151,17 @@
       }
     },
     "timeline": {
-      "current": "2026.11.0",
+      "current": "2026.11.1",
       "versions": {
         "2026.11.0": {
           "sha256": "905a307d4754a306ced56176a4a205427b2885fa7214b2ca0bc2e8a22b9beb70",
           "status": "provisional",
           "placeholder": true
+        },
+        "2026.11.1": {
+          "sha256": "86c40f2137d23f92f238ff5cce9a8d0d699f30f859f75612f7f929ed54c593d0",
+          "status": "provisional",
+          "placeholder": false
         }
       }
     }

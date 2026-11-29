@@ -27,6 +27,11 @@ export default async function CalculatorPage({ params }: LocaleParams) {
         <div><strong>1</strong> {c.testA}</div>
         <div><strong>2</strong> {c.testB}</div>
       </div>
+      <details className="explain">
+        <summary>{c.explainTitle}</summary>
+        <p>{c.explainA}</p>
+        <p>{c.explainB}</p>
+      </details>
       <StatusBanner items={gated} m={m.banner} />
       <Suspense fallback={null}>
         <AmendmentCalculator

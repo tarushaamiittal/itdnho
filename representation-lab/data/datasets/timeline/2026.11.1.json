@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "id": "timeline",
+    "version": "2026.11.1",
+    "title": {
+      "en": "Legislative timeline: delimitation and seat increase",
+      "hi": "विधायी समयरेखा: परिसीमन और सीटों में वृद्धि"
+    },
+    "status": "provisional",
+    "placeholder": false,
+    "publishedDate": "2026-11-28",
+    "retrievedDate": "2026-11-29",
+    "sources": [
+      {
+        "name": "The Statesman, 28 Nov 2026",
+        "url": "https://www.thestatesman.com/india/rahul-gandhi-calls-850-seat-lok-sabha-proposal-bjps-escape-plan-alleges-bid-to-redraw-electoral-map-1503668184.html",
+        "citation": "Rahul Gandhi calls 850-seat Lok Sabha proposal BJP’s “escape plan”"
+      },
+      {
+        "name": "Wikipedia: Constitution (131st Amendment) Bill, 2026",
+        "url": "https://en.wikipedia.org/wiki/Constitution_(131st_Amendment)_Bill,_2026",
+        "citation": "Secondary summary: failed in the Lok Sabha on 17 April 2026, 298 for and 230 against"
+      }
+    ],
+    "notes": {
+      "en": "Recent entries come from press reports and are linked to them. Official texts have not been checked.",
+      "hi": "हाल की प्रविष्टियाँ समाचार रिपोर्टों से हैं और उनसे जुड़ी हैं। आधिकारिक पाठ की जाँच नहीं हुई है।"
+    }
+  },
+  "data": [
+    {
+      "id": "freeze-1976",
+      "date": "1976",
+      "status": "provisional",
+      "citations": [
+        {
+          "name": "Constitution (Forty-second Amendment) Act, 1976",
+          "citation": "Amendments to Articles 81, 82 and 170"
+        }
+      ],
+      "title": {
+        "en": "Seat allocation frozen on the 1971 Census",
+        "hi": "1971 की जनगणना पर सीट आवंटन स्थिर"
+      },
+      "description": {
+        "en": "The 42nd Amendment froze the inter-state allocation of Lok Sabha seats on the 1971 Census until after the first census taken after 2000.",
+        "hi": "42वें संशोधन ने लोकसभा सीटों के राज्यवार आवंटन को 2000 के बाद की पहली जनगणना तक 1971 की जनगणना पर स्थिर कर दिया।"
+      }
+    },
+    {
+      "id": "freeze-2001",
+      "date": "2001",
+      "status": "provisional",
+      "citations": [
+        {
+          "name": "Constitution (Eighty-fourth Amendment) Act, 2001",
+          "citation": "Amendments to Articles 81, 82 and 170"
+        }
+      ],
+      "title": {
+        "en": "Freeze extended to the first census after 2026",
+        "hi": "स्थिरता 2026 के बाद की पहली जनगणना तक बढ़ी"
+      },
+      "description": {
+        "en": "The 84th Amendment extended the freeze on inter-state seat allocation until the first census taken after 2026, while allowing constituency boundaries to be redrawn within states.",
+        "hi": "84वें संशोधन ने राज्यवार सीट आवंटन पर रोक को 2026 के बाद की पहली जनगणना तक बढ़ाया, जबकि राज्यों के भीतर निर्वाचन क्षेत्रों की सीमाएँ फिर से खींचने की अनुमति दी।"
+      }
+    },
+    {
+      "id": "womens-reservation-2023",
+      "date": "2023-09",
+      "status": "provisional",
+      "citations": [
+        {
+          "name": "Constitution (One Hundred and Sixth Amendment) Act, 2023",
+          "citation": "Inserting Article 330A and related provisions"
+        }
+      ],
+      "title": {
+        "en": "Women's reservation enacted",
+        "hi": "महिला आरक्षण अधिनियमित"
+      },
+      "description": {
+        "en": "The 106th Amendment provides for reserving, as nearly as may be, one-third of Lok Sabha seats for women, coming into effect after a delimitation exercise.",
+        "hi": "106वाँ संशोधन लोकसभा की यथासंभव एक-तिहाई सीटें महिलाओं के लिए आरक्षित करने का प्रावधान करता है, जो परिसीमन के बाद लागू होगा।"
+      }
+    },
+    {
+      "id": "april-2026-package",
+      "date": "2026-04-17",
+      "status": "provisional",
+      "citations": [
+        {
+          "name": "Wikipedia: Constitution (131st Amendment) Bill, 2026",
+          "url": "https://en.wikipedia.org/wiki/Constitution_(131st_Amendment)_Bill,_2026",
+          "citation": "Secondary summary: failed in the Lok Sabha on 17 April 2026, 298 for and 230 against"
+        }
+      ],
+      "title": {
+        "en": "April bill fails in the Lok Sabha",
+        "hi": "अप्रैल का विधेयक लोकसभा में गिरा"
+      },
+      "description": {
+        "en": "The Constitution (131st Amendment) Bill got 298 votes for and 230 against. That is short of the two-thirds of MPs voting that a constitutional amendment needs. The Delimitation Bill was then withdrawn.",
+        "hi": "संविधान (131वाँ संशोधन) विधेयक को 298 वोट पक्ष में और 230 विरोध में मिले। संविधान संशोधन के लिए वोट देने वाले सांसदों के दो-तिहाई की ज़रूरत होती है, यह उससे कम था। इसके बाद परिसीमन विधेयक वापस ले लिया गया।"
+      }
+    },
+    {
+      "id": "cabinet-2026-11-27",
+      "date": "2026-11-27",
+      "status": "provisional",
+      "citations": [
+        {
+          "name": "The Statesman, 28 Nov 2026",
+          "url": "https://www.thestatesman.com/india/rahul-gandhi-calls-850-seat-lok-sabha-proposal-bjps-escape-plan-alleges-bid-to-redraw-electoral-map-1503668184.html",
+          "citation": "Rahul Gandhi calls 850-seat Lok Sabha proposal BJP’s “escape plan”"
+        }
+      ],
+      "title": {
+        "en": "Cabinet reported to approve new bills",
+        "hi": "मंत्रिमंडल द्वारा नए विधेयकों की मंज़ूरी की रिपोर्ट"
+      },
+      "description": {
+        "en": "Press reports say the Cabinet approved the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill: a 50% increase in seats for every State and UT, taking the Lok Sabha to at most 850 (up to 815 from States, 35 from UTs). Official text not yet available.",
+        "hi": "समाचार रिपोर्टों के अनुसार मंत्रिमंडल ने संविधान (132वाँ संशोधन) विधेयक और परिसीमन (द्वितीय) विधेयक को मंज़ूरी दी: हर राज्य और केंद्र शासित प्रदेश की सीटों में 50% वृद्धि, लोकसभा अधिकतम 850 (राज्यों से 815 तक, केंद्र शासित प्रदेशों से 35)। आधिकारिक पाठ अभी उपलब्ध नहीं।"
+      }
+    },
+    {
+      "id": "rg-press-conference-2026-11-28",
+      "date": "2026-11-28",
+      "status": "provisional",
+      "citations": [
+        {
+          "name": "The Statesman, 28 Nov 2026",
+          "url": "https://www.thestatesman.com/india/rahul-gandhi-calls-850-seat-lok-sabha-proposal-bjps-escape-plan-alleges-bid-to-redraw-electoral-map-1503668184.html",
+          "citation": "Rahul Gandhi calls 850-seat Lok Sabha proposal BJP’s “escape plan”"
+        },
+        {
+          "name": "Onmanorama, 28 Nov 2026",
+          "url": "https://www.onmanorama.com/news/india/2026/11/28/rahul-gandhi-accuses-bjp-dictatorship-lok-sabha-expansion-threatens-democracy.html",
+          "citation": "Delimitation plan gives BJP a “blank cheque” to retain power: Rahul Gandhi"
+        },
+        {
+          "name": "The Week, 28 Nov 2026",
+          "url": "https://www.theweek.in/news/india/2026/11/28/rahul-gandhi-delimitation-bill-press-conference.html",
+          "citation": "Coverage of the AICC press conference on the delimitation bill"
+        }
+      ],
+      "title": {
+        "en": "Rahul Gandhi opposes the new bills",
+        "hi": "राहुल गांधी ने नए विधेयकों का विरोध किया"
+      },
+      "description": {
+        "en": "At a press conference, Rahul Gandhi said the Lok Sabha should stay at 543, that the Delimitation Commission would be controlled by the government, and that women’s reservation can start now.",
+        "hi": "प्रेस कॉन्फ़्रेंस में राहुल गांधी ने कहा कि लोकसभा 543 पर ही रहे, परिसीमन आयोग पर सरकार का नियंत्रण होगा, और महिला आरक्षण अभी शुरू हो सकता है।"
+      }
+    },
+    {
+      "id": "special-sitting-2026-11-30",
+      "date": "2026-11-30",
+      "status": "provisional",
+      "citations": [
+        {
+          "name": "The Statesman, 28 Nov 2026",
+          "url": "https://www.thestatesman.com/india/rahul-gandhi-calls-850-seat-lok-sabha-proposal-bjps-escape-plan-alleges-bid-to-redraw-electoral-map-1503668184.html",
+          "citation": "Rahul Gandhi calls 850-seat Lok Sabha proposal BJP’s “escape plan”"
+        }
+      ],
+      "title": {
+        "en": "Special sitting reported to begin",
+        "hi": "विशेष बैठक शुरू होने की रिपोर्ट"
+      },
+      "description": {
+        "en": "A special sitting of Parliament is reported to begin. Unverified.",
+        "hi": "संसद की विशेष बैठक शुरू होने की रिपोर्ट है। असत्यापित।"
+      }
+    }
+  ]
+}
