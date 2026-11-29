@@ -5,6 +5,8 @@ import { pick } from '@/lib/i18n/config'
 import { HeroSeats } from '@/components/HeroSeats'
 import { IycLogo } from '@/components/Logo'
 import { ExplainerVideo } from '@/components/ExplainerVideo'
+import { computeImpact, IMPACT_SOURCES } from '@/lib/impact'
+import { format, numberFormatter } from '@/lib/i18n/dictionary'
 
 export async function generateMetadata({ params }: LocaleParams) {
   const { locale, m } = await resolve(params)
@@ -17,7 +19,16 @@ const APRIL_VOTE_QS = 'ls_s=543&ls_v=0&ls_ab=15&ls_x=0&ls_y=298'
 export default async function Home({ params }: LocaleParams) {
   const { locale, m } = await resolve(params)
   const h = m.home
-  const positions = await loadDataset('positions')
+  const [positions, seats] = await Promise.all([loadDataset('positions'), loadDataset('ls-seats')])
+  const imp = computeImpact(seats.data)
+  const nf = numberFormatter(locale)
+  const v = { crore: nf.format(imp.totalCrore), pay: nf.format(imp.payCrore), mplads: nf.format(imp.mpladsCrore), pct: imp.lessTimePct, before: imp.gapBefore, after: imp.gapAfter, up: imp.upNew, tn: imp.tnNow }
+  const impacts = [
+    { big: format(h.impact1Big, v), title: h.impact1Title, body: format(h.impact1Body, v), src: [IMPACT_SOURCES.pay, IMPACT_SOURCES.mplads] },
+    { big: format(h.impact2Big, v), title: h.impact2Title, body: format(h.impact2Body, v), src: [] },
+    { big: format(h.impact3Big, v), title: h.impact3Title, body: format(h.impact3Body, v), src: [seats.meta.sources[0]] },
+    { big: h.impact4Big, title: h.impact4Title, body: h.impact4Body, src: [IMPACT_SOURCES.hall] },
+  ]
   const byId = new Map(positions.data.map((p) => [p.id, p]))
   const asks = [
     { title: h.ask1Title, pos: byId.get('rg-keep-543') },
@@ -51,6 +62,27 @@ export default async function Home({ params }: LocaleParams) {
         </div>
       </section>
 
+      <section className="home-block" aria-labelledby="impact-h">
+        <h2 id="impact-h">{h.impactTitle}</h2>
+        <div className="impact-grid">
+          {impacts.map((x) => (
+            <article key={x.title} className="impact-card">
+              <p className="impact-big">{x.big}</p>
+              <h3>{x.title}</h3>
+              <p>{x.body}</p>
+              {x.src.length > 0 && (
+                <p className="small muted">
+                  {h.sourcesShort}:{' '}
+                  {x.src.map((sr, i) => (
+                    <span key={sr.name}>{i > 0 ? '; ' : ''}{sr.url ? <a href={sr.url} rel="noopener noreferrer">{sr.name}</a> : sr.name}</span>
+                  ))}
+                </p>
+              )}
+            </article>
+          ))}
+        </div>
+      </section>
+
       <section id="steps" className="home-block" aria-labelledby="steps-h">
         <h2 id="steps-h">{h.stepsTitle}</h2>
         <ol className="steps3">
@@ -71,6 +103,15 @@ export default async function Home({ params }: LocaleParams) {
             <li>{h.bill4}</li>
           </ol>
         </details>
+      </section>
+
+      <section className="home-block idea-block" aria-labelledby="idea-h">
+        <h2 id="idea-h">{h.ideaTitle}</h2>
+        <p>{h.ideaBody}</p>
+        <blockquote className="idea-quote">
+          <p>{h.ideaQuote}</p>
+          <footer className="small"><a href={IMPACT_SOURCES.dictatorship.url} rel="noopener noreferrer">{IMPACT_SOURCES.dictatorship.name}</a></footer>
+        </blockquote>
       </section>
 
       <section className="home-block" aria-labelledby="ask-h">

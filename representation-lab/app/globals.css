@@ -388,3 +388,15 @@ details.explain summary { cursor: pointer; font-weight: 600; }
 .steps3 h3 { margin: 0 0 0.2rem; font-size: 1.1rem; }
 .steps3 p { margin: 0; }
 .step-icon { width: 2.6rem; height: 2.6rem; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 1.05rem; background: var(--fail); color: #fff; }
+.impact-grid { display: grid; gap: 0.7rem; grid-template-columns: 1fr; }
+@media (min-width: 44rem) { .impact-grid { grid-template-columns: 1fr 1fr; } }
+.impact-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 0.9rem 1rem; }
+.impact-big { font-size: clamp(1.9rem, 8vw, 2.5rem); font-weight: 800; line-height: 1.05; color: var(--fail); margin: 0 0 0.3rem; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.impact-card h3 { margin: 0 0 0.25rem; font-size: 1.1rem; }
+.impact-card p { margin: 0 0 0.35rem; }
+.idea-block { background: var(--navy); color: #fff; border-radius: 16px; padding: 1.1rem 1.1rem 1rem; }
+.idea-block h2 { color: #fff; }
+.idea-block p { color: #dfe5f5; }
+.idea-quote { margin: 0.6rem 0 0; border-left: 4px solid var(--saffron); padding-left: 0.8rem; }
+.idea-quote p { color: #fff; font-size: 1.1rem; font-weight: 700; margin: 0 0 0.3rem; }
+.idea-quote a { color: #ffd7a8; }
