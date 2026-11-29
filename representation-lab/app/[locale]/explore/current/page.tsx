@@ -41,7 +41,8 @@ export default async function CurrentPage({ params }: LocaleParams) {
         modelVersion={CURRENT_REPRESENTATION_MODEL}
         block={shareBlock(gated)}
         provenanceLine={line}
-        m={{ current: m.current, share: m.share }}
+        figures={!metas.some((d) => d.placeholder)}
+        m={{ current: m.current, share: m.share, shareText: m.shareText, simulate: m.simulate }}
       />
       </Suspense>
       <ProvenanceNote locale={locale} m={m} items={[{ kind: 'model', meta: MODEL }, ...metas.map((meta) => ({ kind: 'dataset' as const, meta }))]} />

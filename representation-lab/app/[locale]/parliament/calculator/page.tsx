@@ -36,7 +36,7 @@ export default async function CalculatorPage({ params }: LocaleParams) {
           pins={currentPins(['houses'])}
           modelVersion={CURRENT_AMENDMENT_MODEL}
           block={shareBlock(gated)}
-          m={{ calculator: m.calculator, share: m.share, status: m.status }}
+          m={{ calculator: m.calculator, share: m.share, status: m.status, shareText: m.shareText, simulate: m.simulate }}
         />
       </Suspense>
       <ProvenanceNote

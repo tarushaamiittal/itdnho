@@ -56,7 +56,7 @@
   },
   "banner": {
     "placeholder": "Placeholder data: figures on this page have not been verified against official sources. Do not cite them.",
-    "provisional": "Provisional: based on press reports or pending review. Official texts have not been checked.",
+    "provisional": "Provisional: figures come from official publications (source shown below) but have not yet been checked by a named reviewer.",
     "hypothetical": "Hypothetical: this is a simulation of possible rules, not what any bill says."
   },
   "share": {
@@ -66,7 +66,14 @@
     "openCard": "Open share image",
     "blockedProvisional": "Share images are turned off because this result uses provisional data or a provisional model.",
     "blockedPlaceholder": "Share images are turned off because this result uses placeholder data.",
-    "permalinkNote": "The permalink records the inputs and the exact data and model versions, so this result can be reproduced later."
+    "permalinkNote": "The permalink records the inputs and the exact data and model versions, so this result can be reproduced later.",
+    "native": "Share…",
+    "whatsapp": "WhatsApp",
+    "x": "X",
+    "telegram": "Telegram",
+    "facebook": "Facebook",
+    "message": "Message that will be shared",
+    "openResult": "Open saved result"
   },
   "outdated": {
     "title": "This result uses older data",
@@ -348,5 +355,17 @@
     "open": "Open",
     "yes": "Yes",
     "no": "No"
+  },
+  "shareText": {
+    "amendment": "Constitutional amendment check (Article 368): with {lsAyes} ayes the bill {lsVerdict} in the Lok Sabha (needs {lsMin}), and with {rsAyes} ayes it {rsVerdict} in the Rajya Sabha (needs {rsMin}). Try your own numbers:",
+    "passes": "passes",
+    "fails": "fails",
+    "representation": "Each Lok Sabha MP from {a} represents {va} people; in {b} it is {vb}. That is {ratio}× as many. Source: {source}. Compare your State:",
+    "representationElectors": "Each Lok Sabha MP from {a} represents {va} voters; in {b} it is {vb}. That is {ratio}× as many. Source: {source}. Compare your State:",
+    "representationGeneric": "How many people does each Lok Sabha MP represent in your State? Compare States here:",
+    "simulation": "Hypothetical: under {method}, the Lok Sabha would have {total} seats, with {women} reserved for women. Explore other rules:",
+    "simulationGeneric": "What would a bigger Lok Sabha look like? Try different seat-allocation rules (hypothetical):",
+    "sourcePopulation": "Census 2011 (Economic Survey 2021-22)",
+    "sourceElectors": "Election Commission of India, 2024"
   }
 }

@@ -12,6 +12,27 @@ import { shareBlock } from '@/lib/share'
 import { StatusBanner } from '@/components/Banner'
 import { ProvenanceNote } from '@/components/Provenance'
 import { ShareBar } from '@/components/ShareBar'
+import { amendmentMessage, representationMessage, simulationMessage } from '@/lib/shareText'
+import type { Provenance } from '@/lib/data/types'
+
+/** The same fixed-template message used by the share buttons. */
+function messageFor(c: Computed, metas: Provenance[], m: Messages, locale: Locale): string {
+  const figures = !metas.some((d) => d.placeholder)
+  if (c.tool === 'amendment') {
+    return amendmentMessage({
+      lsAyes: c.lokSabha.ayes, lsMin: c.lokSabha.minAyes, lsPass: c.lokSabha.pass,
+      rsAyes: c.rajyaSabha.ayes, rsMin: c.rajyaSabha.minAyes, rsPass: c.rajyaSabha.pass,
+    }, m, locale)
+  }
+  if (c.tool === 'representation') {
+    const name = (code: string) => (c.names[code] ? pick(c.names[code], locale) : code)
+    return representationMessage({ metric: c.metric, figures, a: name(c.a.code), b: name(c.b.code), va: c.a.value, vb: c.b.value }, m, locale)
+  }
+  return simulationMessage({
+    method: c.inputs.method, figures,
+    total: c.result.ok ? c.result.total : null, women: c.result.ok ? c.result.womenSimulated : null,
+  }, m, locale)
+}
 
 export const dynamic = 'force-dynamic'
 
@@ -34,10 +55,18 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   if (!decoded.ok) return { ...base, robots: { index: false } }
   const r = await computePermalink(decoded.value)
   const allowed = shareBlock([...r.metas, r.model]) === null
+  const description = messageFor(r.computed, r.metas, m, locale)
   return {
     ...base,
+    description,
     robots: { index: false },
-    openGraph: allowed ? { ...base.openGraph, images: [`/api/og/${tool}?${encodePermalink(decoded.value)}&l=${locale}`] } : base.openGraph,
+    openGraph: {
+      ...base.openGraph,
+      title: m.permalink.title,
+      description,
+      // Result image only when the share gate allows it; otherwise the site banner.
+      images: [allowed ? `/api/og/${tool}?${encodePermalink(decoded.value)}&l=${locale}` : `/${locale}/opengraph-image`],
+    },
   }
 }
 
@@ -75,7 +104,7 @@ export default async function PermalinkPage(props: Props) {
         <Summary c={r.computed} locale={locale} m={m} />
       </div>
       <p><Link className="button" href={`/${locale}${TOOL_PATH[tool]}?${toolQs}`}>{m.permalink.openTool}</Link></p>
-      <ShareBar path={`/${locale}/p/${tool}?${encodePermalink(p)}`} ogPath={`/api/og/${tool}?${encodePermalink(p)}&l=${locale}`} block={shareBlock(gated)} m={m.share} />
+      <ShareBar path={`/${locale}/p/${tool}?${encodePermalink(p)}`} ogPath={`/api/og/${tool}?${encodePermalink(p)}&l=${locale}`} block={shareBlock(gated)} text={messageFor(r.computed, r.metas, m, locale)} m={m.share} />
       <h2>{m.permalink.calculatedWith}</h2>
       <ProvenanceNote locale={locale} m={m} open items={[{ kind: 'model', meta: r.model }, ...r.metas.map((meta) => ({ kind: 'dataset' as const, meta }))]} />
     </>

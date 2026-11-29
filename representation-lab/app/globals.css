@@ -319,3 +319,16 @@ a.card:nth-child(2n) { border-top-color: var(--india-green); }
   .desk-nav { display: block; }
   .nav-menu { display: none; }
 }
+
+/* Share */
+.share-message { background: var(--surface-2); border-radius: 10px; padding: 0.6rem 0.75rem; margin: 0.25rem 0 0.75rem; }
+.share-buttons { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; }
+.share-buttons > * { text-align: center; }
+@media (min-width: 40rem) { .share-buttons { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.share-buttons .primary { grid-column: 1 / -1; }
+.button.share-wa { background: #128c3a; border-color: #128c3a; color: #fff; font-weight: 600; }
+/* Phone tables: fit without sideways swipe */
+.table-wrap table.fit { min-width: 0; }
+@media (max-width: 30rem) { .hide-sm { display: none; } }
+.table-wrap table.fit th { white-space: normal; }
+@media (max-width: 30rem) { .table-wrap table.fit { font-size: 0.84rem; } .table-wrap table.fit th, .table-wrap table.fit td { padding: 0.4rem 0.35rem; } }

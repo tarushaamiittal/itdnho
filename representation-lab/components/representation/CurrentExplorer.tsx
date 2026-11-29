@@ -8,6 +8,7 @@ import { format, numberFormatter, type Messages } from '@/lib/i18n/dictionary'
 import { BarChart } from '@/components/charts/BarChart'
 import { ExportButtons } from '@/components/charts/ExportButtons'
 import { ShareBar } from '@/components/ShareBar'
+import { representationMessage } from '@/lib/shareText'
 import { encodePermalink, permalinkPath } from '@/lib/permalink'
 import type { Pins } from '@/lib/data/registry'
 import type { ShareBlock } from '@/lib/share'
@@ -15,7 +16,7 @@ import type { ShareBlock } from '@/lib/share'
 type Sort = 'value' | 'name' | 'seats'
 
 export function CurrentExplorer({
-  locale, regions, seats, population, electors, pins, modelVersion, block, provenanceLine, m,
+  locale, regions, seats, population, electors, pins, modelVersion, block, provenanceLine, figures, m,
 }: {
   locale: Locale
   regions: Region[]
@@ -26,7 +27,9 @@ export function CurrentExplorer({
   modelVersion: string
   block: ShareBlock
   provenanceLine: string[]
-  m: Pick<Messages, 'current' | 'share'>
+  /** False while any input dataset is a placeholder. */
+  figures: boolean
+  m: Pick<Messages, 'current' | 'share' | 'shareText' | 'simulate'>
 }) {
   const c = m.current
   const nf = numberFormatter(locale, { maximumFractionDigits: 0 })
@@ -116,15 +119,15 @@ export function CurrentExplorer({
         <section className="panel" aria-labelledby="table-h">
           <h2 id="table-h" className="sr-only">{c.metrics[metric]}</h2>
           <div className="table-wrap">
-            <table>
+            <table className="fit">
               <thead>
                 <tr>
                   <th>{c.table.region}</th>
                   <th className="num">{c.table.seats}</th>
-                  <th className="num">{c.table.seatShare}</th>
+                  <th className="num hide-sm">{c.table.seatShare}</th>
                   <th className="num">{c.metrics[metric]}</th>
                   <th className="num">{c.table.index}</th>
-                  <th className="num">{c.table.rank}</th>
+                  <th className="num hide-sm">{c.table.rank}</th>
                 </tr>
               </thead>
               <tbody>
@@ -135,10 +138,10 @@ export function CurrentExplorer({
                     <tr key={r.code}>
                       <td>{name(r.region)}</td>
                       <td className="num">{r.seats ?? c.missing}</td>
-                      <td className="num">{r.seatShare !== null ? pf.format(r.seatShare) : c.missing}</td>
+                      <td className="num hide-sm">{r.seatShare !== null ? pf.format(r.seatShare) : c.missing}</td>
                       <td className="num">{v !== null ? nf.format(v) : c.missing}</td>
                       <td className="num">{idx !== null ? `${idx.toFixed(2)}×` : c.missing}</td>
-                      <td className="num">{ranks.get(r.code) ?? c.missing}</td>
+                      <td className="num hide-sm">{ranks.get(r.code) ?? c.missing}</td>
                     </tr>
                   )
                 })}
@@ -173,7 +176,17 @@ export function CurrentExplorer({
         )}
       </section>
 
-      <ShareBar path={permalinkPath(locale, link)} ogPath={`/api/og/representation?${encodePermalink(link)}&l=${locale}`} block={block} m={m.share} />
+      <ShareBar
+        path={permalinkPath(locale, link)}
+        ogPath={`/api/og/representation?${encodePermalink(link)}&l=${locale}`}
+        block={block}
+        text={representationMessage({
+          metric, figures,
+          a: cmp ? name(cmp.a.region) : a, b: cmp ? name(cmp.b.region) : b,
+          va: cmp ? metricValue(cmp.a, metric) : null, vb: cmp ? metricValue(cmp.b, metric) : null,
+        }, m, locale)}
+        m={m.share}
+      />
     </>
   )
 }

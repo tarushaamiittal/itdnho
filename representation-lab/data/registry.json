@@ -31,12 +31,17 @@
       }
     },
     "electors-2024": {
-      "current": "2026.11.0",
+      "current": "2026.11.1",
       "versions": {
         "2026.11.0": {
           "sha256": "8bde2c1e4981e90059a8c005a7d2a06a5d3f4a041d7a5a154ae1dba9831931fc",
           "status": "provisional",
           "placeholder": true
+        },
+        "2026.11.1": {
+          "sha256": "380561d8492da6a1708f6490e3fb8ce640a0a72275d4fc3bb11f728c0026b9e4",
+          "status": "provisional",
+          "placeholder": false
         }
       }
     },
@@ -51,32 +56,47 @@
       }
     },
     "ls-seats": {
-      "current": "2026.11.0",
+      "current": "2026.11.1",
       "versions": {
         "2026.11.0": {
           "sha256": "2adfb8a9d6f43d9b9cfccd054c0ab18575d106913e60143b1982d61ba0d7b013",
           "status": "provisional",
           "placeholder": true
+        },
+        "2026.11.1": {
+          "sha256": "c277532c690694409765bb9a31d277da524a465fb0c0b9b418fe4dfe4539582c",
+          "status": "provisional",
+          "placeholder": false
         }
       }
     },
     "population-1971": {
-      "current": "2026.11.0",
+      "current": "2026.11.1",
       "versions": {
         "2026.11.0": {
           "sha256": "5c9e3b8710878e5e760e8fb875fd4324069cd8907a604dd97c68c39d17704b10",
           "status": "provisional",
           "placeholder": true
+        },
+        "2026.11.1": {
+          "sha256": "89ace656b80d76c954d71506695223ec886002d81b95bba268b96e74ab072df0",
+          "status": "provisional",
+          "placeholder": false
         }
       }
     },
     "population-2011": {
-      "current": "2026.11.0",
+      "current": "2026.11.1",
       "versions": {
         "2026.11.0": {
           "sha256": "c4de28c3865364e839d8e1094eefad7bddc6f9649061a2b966ee8c5de25e1156",
           "status": "provisional",
           "placeholder": true
+        },
+        "2026.11.1": {
+          "sha256": "a19f07588c4764daa3b9b3cfc2f78df87d5884a37fedbff62a1ca83f00d9b44f",
+          "status": "provisional",
+          "placeholder": false
         }
       }
     },
@@ -111,12 +131,17 @@
       }
     },
     "regions": {
-      "current": "2026.11.0",
+      "current": "2026.11.1",
       "versions": {
         "2026.11.0": {
           "sha256": "c62d63edbcca1734d23f262f98fddbe813b2b3e866142c5b9e29af0bd8402ada",
           "status": "provisional",
           "placeholder": true
+        },
+        "2026.11.1": {
+          "sha256": "0297ced08b199e4e3b47a4284c5af6aa4311ca52c25c54a55c0041aa9f2f8240",
+          "status": "provisional",
+          "placeholder": false
         }
       }
     },

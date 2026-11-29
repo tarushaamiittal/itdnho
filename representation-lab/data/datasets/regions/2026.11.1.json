@@ -1,0 +1,319 @@
+{
+  "meta": {
+    "id": "regions",
+    "version": "2026.11.1",
+    "title": {
+      "en": "States and Union Territories",
+      "hi": "राज्य और केंद्र शासित प्रदेश"
+    },
+    "status": "provisional",
+    "placeholder": false,
+    "publishedDate": "2025-02-14",
+    "retrievedDate": "2026-11-29",
+    "sources": [
+      {
+        "name": "Election Commission of India, An Atlas: Lok Sabha Elections 2024, Annexure III",
+        "url": "https://www.eci.gov.in/EBooks/atlas-2024/files/basic-html/page138.html",
+        "citation": "List of 36 States/UTs used for the 2024 Lok Sabha general election"
+      },
+      {
+        "name": "Constitution of India, First Schedule",
+        "citation": "First Schedule (States and Union territories), as amended"
+      }
+    ],
+    "notes": {
+      "en": "The 36 States and Union Territories as listed by the ECI for the 2024 Lok Sabha election. English names follow common usage; Hindi names are translations pending review.",
+      "hi": "2024 लोकसभा चुनाव के लिए निर्वाचन आयोग द्वारा सूचीबद्ध 36 राज्य और केंद्र शासित प्रदेश। हिंदी नाम अनुवाद हैं, समीक्षा लंबित।"
+    }
+  },
+  "data": [
+    {
+      "code": "AP",
+      "name": {
+        "en": "Andhra Pradesh",
+        "hi": "आंध्र प्रदेश"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "AR",
+      "name": {
+        "en": "Arunachal Pradesh",
+        "hi": "अरुणाचल प्रदेश"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "AS",
+      "name": {
+        "en": "Assam",
+        "hi": "असम"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "BR",
+      "name": {
+        "en": "Bihar",
+        "hi": "बिहार"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "CG",
+      "name": {
+        "en": "Chhattisgarh",
+        "hi": "छत्तीसगढ़"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "GA",
+      "name": {
+        "en": "Goa",
+        "hi": "गोवा"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "GJ",
+      "name": {
+        "en": "Gujarat",
+        "hi": "गुजरात"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "HR",
+      "name": {
+        "en": "Haryana",
+        "hi": "हरियाणा"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "HP",
+      "name": {
+        "en": "Himachal Pradesh",
+        "hi": "हिमाचल प्रदेश"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "JH",
+      "name": {
+        "en": "Jharkhand",
+        "hi": "झारखंड"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "KA",
+      "name": {
+        "en": "Karnataka",
+        "hi": "कर्नाटक"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "KL",
+      "name": {
+        "en": "Kerala",
+        "hi": "केरल"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "MP",
+      "name": {
+        "en": "Madhya Pradesh",
+        "hi": "मध्य प्रदेश"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "MH",
+      "name": {
+        "en": "Maharashtra",
+        "hi": "महाराष्ट्र"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "MN",
+      "name": {
+        "en": "Manipur",
+        "hi": "मणिपुर"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "ML",
+      "name": {
+        "en": "Meghalaya",
+        "hi": "मेघालय"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "MZ",
+      "name": {
+        "en": "Mizoram",
+        "hi": "मिज़ोरम"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "NL",
+      "name": {
+        "en": "Nagaland",
+        "hi": "नागालैंड"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "OD",
+      "name": {
+        "en": "Odisha",
+        "hi": "ओडिशा"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "PB",
+      "name": {
+        "en": "Punjab",
+        "hi": "पंजाब"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "RJ",
+      "name": {
+        "en": "Rajasthan",
+        "hi": "राजस्थान"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "SK",
+      "name": {
+        "en": "Sikkim",
+        "hi": "सिक्किम"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "TN",
+      "name": {
+        "en": "Tamil Nadu",
+        "hi": "तमिलनाडु"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "TS",
+      "name": {
+        "en": "Telangana",
+        "hi": "तेलंगाना"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "TR",
+      "name": {
+        "en": "Tripura",
+        "hi": "त्रिपुरा"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "UP",
+      "name": {
+        "en": "Uttar Pradesh",
+        "hi": "उत्तर प्रदेश"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "UK",
+      "name": {
+        "en": "Uttarakhand",
+        "hi": "उत्तराखंड"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "WB",
+      "name": {
+        "en": "West Bengal",
+        "hi": "पश्चिम बंगाल"
+      },
+      "kind": "state"
+    },
+    {
+      "code": "AN",
+      "name": {
+        "en": "Andaman and Nicobar Islands",
+        "hi": "अंडमान और निकोबार द्वीपसमूह"
+      },
+      "kind": "ut"
+    },
+    {
+      "code": "CH",
+      "name": {
+        "en": "Chandigarh",
+        "hi": "चंडीगढ़"
+      },
+      "kind": "ut"
+    },
+    {
+      "code": "DH",
+      "name": {
+        "en": "Dadra and Nagar Haveli and Daman and Diu",
+        "hi": "दादरा और नगर हवेली और दमन और दीव"
+      },
+      "kind": "ut"
+    },
+    {
+      "code": "DL",
+      "name": {
+        "en": "Delhi",
+        "hi": "दिल्ली"
+      },
+      "kind": "ut"
+    },
+    {
+      "code": "JK",
+      "name": {
+        "en": "Jammu and Kashmir",
+        "hi": "जम्मू और कश्मीर"
+      },
+      "kind": "ut"
+    },
+    {
+      "code": "LA",
+      "name": {
+        "en": "Ladakh",
+        "hi": "लद्दाख"
+      },
+      "kind": "ut"
+    },
+    {
+      "code": "LD",
+      "name": {
+        "en": "Lakshadweep",
+        "hi": "लक्षद्वीप"
+      },
+      "kind": "ut"
+    },
+    {
+      "code": "PY",
+      "name": {
+        "en": "Puducherry",
+        "hi": "पुडुचेरी"
+      },
+      "kind": "ut"
+    }
+  ]
+}

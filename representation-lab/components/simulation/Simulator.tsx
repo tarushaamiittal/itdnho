@@ -11,6 +11,7 @@ import { TOOLS } from '@/lib/tools'
 import type { Pins } from '@/lib/data/registry'
 import type { ShareBlock } from '@/lib/share'
 import { ShareBar } from '@/components/ShareBar'
+import { simulationMessage } from '@/lib/shareText'
 
 function initial(search: URLSearchParams | null): SimulationInputs {
   const spec = TOOLS.simulation.inputs
@@ -26,7 +27,7 @@ function initial(search: URLSearchParams | null): SimulationInputs {
 }
 
 export function Simulator({
-  locale, regions, seats, population, pins, modelVersion, block, m,
+  locale, regions, seats, population, pins, modelVersion, block, figures, m,
 }: {
   locale: Locale
   regions: Region[]
@@ -35,7 +36,8 @@ export function Simulator({
   pins: Pins
   modelVersion: string
   block: ShareBlock
-  m: Pick<Messages, 'simulate' | 'share' | 'current'>
+  figures: boolean
+  m: Pick<Messages, 'simulate' | 'share' | 'current' | 'shareText'>
 }) {
   const s = m.simulate
   const search = useSearchParams()
@@ -178,7 +180,7 @@ export function Simulator({
         <p className="small muted">{s.highGrowthDef}</p>
         {freeze && (
           <div className="table-wrap">
-            <table>
+            <table className="fit">
               <thead><tr><th>{s.freezeTable.region}</th><th className="num">{s.freezeTable.frozen}</th><th className="num">{s.freezeTable.projected}</th><th className="num">{s.freezeTable.gap}</th></tr></thead>
               <tbody>
                 {freeze.slice(0, 12).map((r) => (
@@ -195,7 +197,13 @@ export function Simulator({
         )}
       </section>
 
-      <ShareBar path={permalinkPath(locale, link)} ogPath={`/api/og/simulation?${encodePermalink(link)}&l=${locale}`} block={block} m={m.share} />
+      <ShareBar
+        path={permalinkPath(locale, link)}
+        ogPath={`/api/og/simulation?${encodePermalink(link)}&l=${locale}`}
+        block={block}
+        text={simulationMessage({ method: inp.method, figures, total: result.ok ? result.total : null, women: result.ok ? result.womenSimulated : null }, m, locale)}
+        m={m.share}
+      />
     </>
   )
 }

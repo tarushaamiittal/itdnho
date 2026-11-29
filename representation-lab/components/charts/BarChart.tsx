@@ -11,7 +11,7 @@ export interface Bar {
   highlight?: boolean
 }
 
-const MAX_LABEL = 19
+const MAX_LABEL = 16
 const short = (s: string) => (s.length > MAX_LABEL ? s.slice(0, MAX_LABEL - 1).trimEnd() + '…' : s)
 
 export function BarChart({

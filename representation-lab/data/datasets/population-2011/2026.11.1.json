@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "id": "population-2011",
+    "version": "2026.11.1",
+    "title": {
+      "en": "Population by State/UT, Census 2011",
+      "hi": "राज्य/केंद्र शासित प्रदेशवार जनसंख्या, जनगणना 2011"
+    },
+    "status": "provisional",
+    "placeholder": false,
+    "publishedDate": "2022-01-31",
+    "retrievedDate": "2026-11-29",
+    "sources": [
+      {
+        "name": "Economic Survey 2021-22, Statistical Appendix, Table 8.7: Population of India (1951-2011)",
+        "url": "https://www.indiabudget.gov.in/budget2022-23/economicsurvey/doc/stat/tab87.pdf",
+        "citation": "Ministry of Finance; source: Office of the Registrar General of India. Figures in thousands."
+      },
+      {
+        "name": "Telangana Statistical Year Book; Census 2011 (ORGI)",
+        "citation": "Telangana 2011 population 35,003,674 as published in the Telangana Statistical Year Book (Census 2011, ORGI); Ladakh 2011 population 274,289 (Census 2011, ORGI, as reported for the Union Territory)."
+      }
+    ],
+    "notes": {
+      "en": "Census 2011 population by State/UT, in thousands (rounded), from the Economic Survey statistical appendix (source: Registrar General of India). All-India total in the source: 1,210,855 thousand. Provisional until a named reviewer checks it against the Census tables. Andhra Pradesh/Telangana and Jammu & Kashmir/Ladakh are split as described in the row notes.",
+      "hi": "जनगणना 2011 की राज्य/केंद्र शासित प्रदेशवार जनसंख्या, हज़ार में (पूर्णांकित), आर्थिक सर्वेक्षण सांख्यिकी परिशिष्ट से (स्रोत: भारत के महापंजीयक)। स्रोत में अखिल भारतीय योग: 1,210,855 हज़ार। किसी नामित समीक्षक द्वारा जनगणना तालिकाओं से जाँच होने तक अनंतिम।"
+    }
+  },
+  "data": [
+    {
+      "code": "AP",
+      "value": 49577000,
+      "note": {
+        "en": "The source gives Andhra Pradesh and Telangana combined (84,581 thousand). Split using Telangana = 35,004 thousand (Telangana 2011 population 35,003,674 as published in the Telangana Statistical Year Book (Census 2011, ORGI)); Andhra Pradesh = remainder. Split figure not yet checked against an official table.",
+        "hi": "स्रोत में आंध्र प्रदेश और तेलंगाना संयुक्त हैं। तेलंगाना = 35,004 हज़ार (तेलंगाना सांख्यिकी वर्ष पुस्तिका, जनगणना 2011); आंध्र प्रदेश = शेष। विभाजन आधिकारिक तालिका से अभी जाँचा नहीं गया।"
+      }
+    },
+    {
+      "code": "AR",
+      "value": 1384000
+    },
+    {
+      "code": "AS",
+      "value": 31206000
+    },
+    {
+      "code": "BR",
+      "value": 104099000
+    },
+    {
+      "code": "CG",
+      "value": 25545000
+    },
+    {
+      "code": "GA",
+      "value": 1459000
+    },
+    {
+      "code": "GJ",
+      "value": 60440000
+    },
+    {
+      "code": "HR",
+      "value": 25351000
+    },
+    {
+      "code": "HP",
+      "value": 6865000
+    },
+    {
+      "code": "JH",
+      "value": 32988000
+    },
+    {
+      "code": "KA",
+      "value": 61095000
+    },
+    {
+      "code": "KL",
+      "value": 33406000
+    },
+    {
+      "code": "MP",
+      "value": 72627000
+    },
+    {
+      "code": "MH",
+      "value": 112374000
+    },
+    {
+      "code": "MN",
+      "value": 2856000
+    },
+    {
+      "code": "ML",
+      "value": 2967000
+    },
+    {
+      "code": "MZ",
+      "value": 1097000
+    },
+    {
+      "code": "NL",
+      "value": 1979000
+    },
+    {
+      "code": "OD",
+      "value": 41974000
+    },
+    {
+      "code": "PB",
+      "value": 27743000
+    },
+    {
+      "code": "RJ",
+      "value": 68548000
+    },
+    {
+      "code": "SK",
+      "value": 611000
+    },
+    {
+      "code": "TN",
+      "value": 72147000
+    },
+    {
+      "code": "TS",
+      "value": 35004000,
+      "note": {
+        "en": "The source gives Andhra Pradesh and Telangana combined (84,581 thousand). Split using Telangana = 35,004 thousand (Telangana 2011 population 35,003,674 as published in the Telangana Statistical Year Book (Census 2011, ORGI)); Andhra Pradesh = remainder. Split figure not yet checked against an official table.",
+        "hi": "स्रोत में आंध्र प्रदेश और तेलंगाना संयुक्त हैं। तेलंगाना = 35,004 हज़ार (तेलंगाना सांख्यिकी वर्ष पुस्तिका, जनगणना 2011); आंध्र प्रदेश = शेष। विभाजन आधिकारिक तालिका से अभी जाँचा नहीं गया।"
+      }
+    },
+    {
+      "code": "TR",
+      "value": 3674000
+    },
+    {
+      "code": "UP",
+      "value": 199812000
+    },
+    {
+      "code": "UK",
+      "value": 10086000
+    },
+    {
+      "code": "WB",
+      "value": 91276000
+    },
+    {
+      "code": "AN",
+      "value": 381000
+    },
+    {
+      "code": "CH",
+      "value": 1055000
+    },
+    {
+      "code": "DH",
+      "value": 587000,
+      "note": {
+        "en": "Sum of the separate Dadra & Nagar Haveli and Daman & Diu rows in the source (merged into one UT in 2020).",
+        "hi": "स्रोत में अलग-अलग दादरा और नगर हवेली तथा दमन और दीव की पंक्तियों का योग (2020 में एक केंद्र शासित प्रदेश में विलय)।"
+      }
+    },
+    {
+      "code": "DL",
+      "value": 16788000
+    },
+    {
+      "code": "JK",
+      "value": 12267000,
+      "note": {
+        "en": "The source gives Jammu & Kashmir including Ladakh (12,541 thousand). Split using Ladakh = 274 thousand (Census 2011, ORGI, as reported for the Union Territory); Jammu & Kashmir = remainder. Split figure not yet checked against an official table.",
+        "hi": "स्रोत में जम्मू-कश्मीर में लद्दाख शामिल है। लद्दाख = 274 हज़ार (जनगणना 2011); जम्मू-कश्मीर = शेष। विभाजन आधिकारिक तालिका से अभी जाँचा नहीं गया।"
+      }
+    },
+    {
+      "code": "LA",
+      "value": 274000,
+      "note": {
+        "en": "The source gives Jammu & Kashmir including Ladakh (12,541 thousand). Split using Ladakh = 274 thousand (Census 2011, ORGI, as reported for the Union Territory); Jammu & Kashmir = remainder. Split figure not yet checked against an official table.",
+        "hi": "स्रोत में जम्मू-कश्मीर में लद्दाख शामिल है। लद्दाख = 274 हज़ार (जनगणना 2011); जम्मू-कश्मीर = शेष। विभाजन आधिकारिक तालिका से अभी जाँचा नहीं गया।"
+      }
+    },
+    {
+      "code": "LD",
+      "value": 64000
+    },
+    {
+      "code": "PY",
+      "value": 1248000
+    }
+  ]
+}

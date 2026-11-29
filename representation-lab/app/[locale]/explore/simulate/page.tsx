@@ -36,7 +36,8 @@ export default async function SimulatePage({ params }: LocaleParams) {
           pins={currentPins(TOOLS.simulation.datasets)}
           modelVersion={CURRENT_ALLOCATION_MODEL}
           block={shareBlock(gated)}
-          m={{ simulate: m.simulate, share: m.share, current: m.current }}
+          figures={![regions.meta, seats.meta, population.meta].some((d) => d.placeholder)}
+          m={{ simulate: m.simulate, share: m.share, current: m.current, shareText: m.shareText }}
         />
       </Suspense>
       <ProvenanceNote locale={locale} m={m} items={[{ kind: 'model', meta: MODEL }, ...[regions.meta, seats.meta, population.meta].map((meta) => ({ kind: 'dataset' as const, meta }))]} />

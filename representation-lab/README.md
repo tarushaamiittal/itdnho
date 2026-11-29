@@ -57,6 +57,21 @@ A change to a model's logic or status ships as a new version file (e.g. `lib/cal
 - **Banner:** original artwork, a 543-seat hemicycle in the tricolour (`components/HeroBanner.tsx`, `lib/hemicycle.ts`). The same design is the default link-preview image (`app/[locale]/opengraph-image.tsx`).
 - **IYC logo:** `public/brand/iyc-logo.png` (225×225, supplied by the team) appears in the header, the footer, the About page and the link-preview banner. To replace it with a higher-resolution or SVG version, swap the file and update `IYC_LOGO` in `lib/site.ts`. Use only official files; do not redraw it.
 
+## Sharing
+Every result has a share panel with these options:
+- the phone's own share menu;
+- WhatsApp, X, Telegram and Facebook (plain links, no third-party scripts);
+- copy link.
+
+The message is a fixed template (`lib/shareText.ts`, text in `messages/*.json` under `shareText`). It quotes figures and their source only when no input dataset is a placeholder; otherwise it falls back to an invitation to try the tool. Links point to the permalink, so the result reproduces exactly. Link previews use the result's message as the description. Set `NEXT_PUBLIC_SITE_URL` on Vercel so preview URLs are absolute. Share *images* stay off until data is `verified`.
+
+## Data sources (version 2026.11.1, retrieved 29 Nov 2026, status provisional)
+- **Population 2011 and 1971:** Economic Survey 2021-22, Statistical Appendix, Table 8.7 (source: Registrar General of India). Figures are in thousands.
+  - **2011 splits:** Andhra Pradesh/Telangana and J&K/Ladakh are split using Telangana's 35,003,674 (Telangana Statistical Year Book) and Ladakh's 274,289 (Census 2011), as noted per row.
+  - **1971:** those four are blank, because the source combines them.
+- **Electors 2024 and seats per State/UT:** ECI, *An Atlas: Lok Sabha Elections 2024*, Annexure III. The total is 979,751,847 electors and 543 seats.
+- **Next step:** a named reviewer should check these against the Census and ECI primary tables and then mark them `verified`. Version `2026.11.0` (placeholders) is kept so old links reproduce.
+
 ## Current state (28 Nov 2026)
 
 All datasets are **placeholders**: they were compiled without access to official sources and are marked "do not cite". No official bill text has been checked. The legislative timeline entries after 2023 come from press reports.

@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "id": "population-1971",
+    "version": "2026.11.1",
+    "title": {
+      "en": "Population by State/UT, Census 1971 (current boundaries)",
+      "hi": "राज्य/केंद्र शासित प्रदेशवार जनसंख्या, जनगणना 1971 (वर्तमान सीमाएँ)"
+    },
+    "status": "provisional",
+    "placeholder": false,
+    "publishedDate": "2022-01-31",
+    "retrievedDate": "2026-11-29",
+    "sources": [
+      {
+        "name": "Economic Survey 2021-22, Statistical Appendix, Table 8.7: Population of India (1951-2011)",
+        "url": "https://www.indiabudget.gov.in/budget2022-23/economicsurvey/doc/stat/tab87.pdf",
+        "citation": "Ministry of Finance; source: Office of the Registrar General of India. Figures in thousands."
+      }
+    ],
+    "notes": {
+      "en": "Census 1971 population by State/UT, in thousands (rounded), from the Economic Survey statistical appendix (source: Registrar General of India). All-India total in the source: 548,160 thousand. Provisional until a named reviewer checks it against the Census tables. Andhra Pradesh, Telangana, Jammu & Kashmir and Ladakh are blank: the source combines them.",
+      "hi": "जनगणना 1971 की राज्य/केंद्र शासित प्रदेशवार जनसंख्या, हज़ार में (पूर्णांकित), आर्थिक सर्वेक्षण सांख्यिकी परिशिष्ट से (स्रोत: भारत के महापंजीयक)। स्रोत में अखिल भारतीय योग: 548,160 हज़ार। किसी नामित समीक्षक द्वारा जनगणना तालिकाओं से जाँच होने तक अनंतिम।"
+    }
+  },
+  "data": [
+    {
+      "code": "AP",
+      "value": null,
+      "note": {
+        "en": "The source gives Andhra Pradesh including Telangana (43,503 thousand); no official split by current boundaries found.",
+        "hi": "स्रोत में आंध्र प्रदेश में तेलंगाना शामिल है; वर्तमान सीमाओं के अनुसार आधिकारिक विभाजन नहीं मिला।"
+      }
+    },
+    {
+      "code": "AR",
+      "value": 468000
+    },
+    {
+      "code": "AS",
+      "value": 14625000
+    },
+    {
+      "code": "BR",
+      "value": 42126000
+    },
+    {
+      "code": "CG",
+      "value": 11637000
+    },
+    {
+      "code": "GA",
+      "value": 795000
+    },
+    {
+      "code": "GJ",
+      "value": 26697000
+    },
+    {
+      "code": "HR",
+      "value": 10036000
+    },
+    {
+      "code": "HP",
+      "value": 3460000
+    },
+    {
+      "code": "JH",
+      "value": 14227000
+    },
+    {
+      "code": "KA",
+      "value": 29299000
+    },
+    {
+      "code": "KL",
+      "value": 21347000
+    },
+    {
+      "code": "MP",
+      "value": 30017000
+    },
+    {
+      "code": "MH",
+      "value": 50412000
+    },
+    {
+      "code": "MN",
+      "value": 1073000
+    },
+    {
+      "code": "ML",
+      "value": 1012000
+    },
+    {
+      "code": "MZ",
+      "value": 332000
+    },
+    {
+      "code": "NL",
+      "value": 516000
+    },
+    {
+      "code": "OD",
+      "value": 21945000
+    },
+    {
+      "code": "PB",
+      "value": 13551000
+    },
+    {
+      "code": "RJ",
+      "value": 25766000
+    },
+    {
+      "code": "SK",
+      "value": 210000
+    },
+    {
+      "code": "TN",
+      "value": 41199000
+    },
+    {
+      "code": "TS",
+      "value": null,
+      "note": {
+        "en": "The source gives Andhra Pradesh including Telangana (43,503 thousand); no official split by current boundaries found.",
+        "hi": "स्रोत में आंध्र प्रदेश में तेलंगाना शामिल है; वर्तमान सीमाओं के अनुसार आधिकारिक विभाजन नहीं मिला।"
+      }
+    },
+    {
+      "code": "TR",
+      "value": 1556000
+    },
+    {
+      "code": "UP",
+      "value": 83849000
+    },
+    {
+      "code": "UK",
+      "value": 4493000
+    },
+    {
+      "code": "WB",
+      "value": 44312000
+    },
+    {
+      "code": "AN",
+      "value": 115000
+    },
+    {
+      "code": "CH",
+      "value": 257000
+    },
+    {
+      "code": "DH",
+      "value": 137000,
+      "note": {
+        "en": "Sum of the separate Dadra & Nagar Haveli and Daman & Diu rows in the source (merged into one UT in 2020).",
+        "hi": "स्रोत में अलग-अलग दादरा और नगर हवेली तथा दमन और दीव की पंक्तियों का योग (2020 में एक केंद्र शासित प्रदेश में विलय)।"
+      }
+    },
+    {
+      "code": "DL",
+      "value": 4066000
+    },
+    {
+      "code": "JK",
+      "value": null,
+      "note": {
+        "en": "The source gives Jammu & Kashmir including Ladakh (4,617 thousand); no official split by current boundaries found.",
+        "hi": "स्रोत में जम्मू-कश्मीर में लद्दाख शामिल है; वर्तमान सीमाओं के अनुसार आधिकारिक विभाजन नहीं मिला।"
+      }
+    },
+    {
+      "code": "LA",
+      "value": null,
+      "note": {
+        "en": "The source gives Jammu & Kashmir including Ladakh (4,617 thousand); no official split by current boundaries found.",
+        "hi": "स्रोत में जम्मू-कश्मीर में लद्दाख शामिल है; वर्तमान सीमाओं के अनुसार आधिकारिक विभाजन नहीं मिला।"
+      }
+    },
+    {
+      "code": "LD",
+      "value": 32000
+    },
+    {
+      "code": "PY",
+      "value": 472000
+    }
+  ]
+}

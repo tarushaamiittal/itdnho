@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "id": "electors-2024",
+    "version": "2026.11.1",
+    "title": {
+      "en": "Electors by State/UT, General Election 2024",
+      "hi": "राज्य/केंद्र शासित प्रदेशवार मतदाता, आम चुनाव 2024"
+    },
+    "status": "provisional",
+    "placeholder": false,
+    "publishedDate": "2025-02-14",
+    "retrievedDate": "2026-11-29",
+    "sources": [
+      {
+        "name": "Election Commission of India, An Atlas: Lok Sabha Elections 2024, Annexure III (State-wise Polling Stations, Electors, Voters & Candidates)",
+        "url": "https://www.eci.gov.in/EBooks/atlas-2024/files/basic-html/page138.html",
+        "citation": "Source given in the Atlas: Statistical Reports to GE to Lok Sabha 2024, ECI."
+      }
+    ],
+    "notes": {
+      "en": "Total electors per State/UT in the 2024 Lok Sabha general election, as published by the ECI (all-India total 979,751,847). Provisional until a named reviewer checks it against the ECI statistical reports.",
+      "hi": "2024 लोकसभा आम चुनाव में राज्य/केंद्र शासित प्रदेशवार कुल मतदाता, निर्वाचन आयोग द्वारा प्रकाशित (अखिल भारतीय योग 97,97,51,847)। नामित समीक्षक की जाँच तक अनंतिम।"
+    }
+  },
+  "data": [
+    {
+      "code": "AP",
+      "value": 41401887
+    },
+    {
+      "code": "AR",
+      "value": 898442
+    },
+    {
+      "code": "AS",
+      "value": 24572114
+    },
+    {
+      "code": "BR",
+      "value": 77259579
+    },
+    {
+      "code": "CG",
+      "value": 20678667
+    },
+    {
+      "code": "GA",
+      "value": 1179644
+    },
+    {
+      "code": "GJ",
+      "value": 49796232,
+      "note": {
+        "en": "Election in the Surat constituency was uncontested.",
+        "hi": "सूरत निर्वाचन क्षेत्र में चुनाव निर्विरोध रहा।"
+      }
+    },
+    {
+      "code": "HR",
+      "value": 20187911
+    },
+    {
+      "code": "HP",
+      "value": 5711969
+    },
+    {
+      "code": "JH",
+      "value": 25877892
+    },
+    {
+      "code": "KA",
+      "value": 54772332
+    },
+    {
+      "code": "KL",
+      "value": 27807008
+    },
+    {
+      "code": "MP",
+      "value": 56668852
+    },
+    {
+      "code": "MH",
+      "value": 93061760
+    },
+    {
+      "code": "MN",
+      "value": 2051357
+    },
+    {
+      "code": "ML",
+      "value": 2230451
+    },
+    {
+      "code": "MZ",
+      "value": 861327
+    },
+    {
+      "code": "NL",
+      "value": 1325383
+    },
+    {
+      "code": "OD",
+      "value": 33716965
+    },
+    {
+      "code": "PB",
+      "value": 21567196
+    },
+    {
+      "code": "RJ",
+      "value": 53508010
+    },
+    {
+      "code": "SK",
+      "value": 466643
+    },
+    {
+      "code": "TN",
+      "value": 62404947
+    },
+    {
+      "code": "TS",
+      "value": 33232318
+    },
+    {
+      "code": "TR",
+      "value": 2870896
+    },
+    {
+      "code": "UP",
+      "value": 154403112
+    },
+    {
+      "code": "UK",
+      "value": 8431101
+    },
+    {
+      "code": "WB",
+      "value": 76124780
+    },
+    {
+      "code": "AN",
+      "value": 315745
+    },
+    {
+      "code": "CH",
+      "value": 660552
+    },
+    {
+      "code": "DH",
+      "value": 417236
+    },
+    {
+      "code": "DL",
+      "value": 15214638
+    },
+    {
+      "code": "JK",
+      "value": 8802348
+    },
+    {
+      "code": "LA",
+      "value": 190576
+    },
+    {
+      "code": "LD",
+      "value": 57953
+    },
+    {
+      "code": "PY",
+      "value": 1024024
+    }
+  ]
+}

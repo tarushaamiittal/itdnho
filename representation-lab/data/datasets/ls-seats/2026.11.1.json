@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "id": "ls-seats",
+    "version": "2026.11.1",
+    "title": {
+      "en": "Lok Sabha seats by State/UT (current, 543)",
+      "hi": "राज्य/केंद्र शासित प्रदेशवार लोकसभा सीटें (वर्तमान, 543)"
+    },
+    "status": "provisional",
+    "placeholder": false,
+    "publishedDate": "2025-02-14",
+    "retrievedDate": "2026-11-29",
+    "sources": [
+      {
+        "name": "Election Commission of India, An Atlas: Lok Sabha Elections 2024, Annexure III (State-wise Polling Stations, Electors, Voters & Candidates)",
+        "url": "https://www.eci.gov.in/EBooks/atlas-2024/files/basic-html/page138.html",
+        "citation": "Source given in the Atlas: Statistical Reports to GE to Lok Sabha 2024, ECI."
+      },
+      {
+        "name": "Representation of the People Act, 1950, First Schedule",
+        "citation": "First Schedule: allocation of seats in the House of the People"
+      }
+    ],
+    "notes": {
+      "en": "Seats per State/UT, taken from the number of elected candidates per State/UT in the ECI Atlas (total 543). Matches the First Schedule allocation used earlier.",
+      "hi": "निर्वाचन आयोग एटलस में राज्यवार निर्वाचित उम्मीदवारों की संख्या से (कुल 543)।"
+    }
+  },
+  "data": [
+    {
+      "code": "AP",
+      "value": 25
+    },
+    {
+      "code": "AR",
+      "value": 2
+    },
+    {
+      "code": "AS",
+      "value": 14
+    },
+    {
+      "code": "BR",
+      "value": 40
+    },
+    {
+      "code": "CG",
+      "value": 11
+    },
+    {
+      "code": "GA",
+      "value": 2
+    },
+    {
+      "code": "GJ",
+      "value": 26
+    },
+    {
+      "code": "HR",
+      "value": 10
+    },
+    {
+      "code": "HP",
+      "value": 4
+    },
+    {
+      "code": "JH",
+      "value": 14
+    },
+    {
+      "code": "KA",
+      "value": 28
+    },
+    {
+      "code": "KL",
+      "value": 20
+    },
+    {
+      "code": "MP",
+      "value": 29
+    },
+    {
+      "code": "MH",
+      "value": 48
+    },
+    {
+      "code": "MN",
+      "value": 2
+    },
+    {
+      "code": "ML",
+      "value": 2
+    },
+    {
+      "code": "MZ",
+      "value": 1
+    },
+    {
+      "code": "NL",
+      "value": 1
+    },
+    {
+      "code": "OD",
+      "value": 21
+    },
+    {
+      "code": "PB",
+      "value": 13
+    },
+    {
+      "code": "RJ",
+      "value": 25
+    },
+    {
+      "code": "SK",
+      "value": 1
+    },
+    {
+      "code": "TN",
+      "value": 39
+    },
+    {
+      "code": "TS",
+      "value": 17
+    },
+    {
+      "code": "TR",
+      "value": 2
+    },
+    {
+      "code": "UP",
+      "value": 80
+    },
+    {
+      "code": "UK",
+      "value": 5
+    },
+    {
+      "code": "WB",
+      "value": 42
+    },
+    {
+      "code": "AN",
+      "value": 1
+    },
+    {
+      "code": "CH",
+      "value": 1
+    },
+    {
+      "code": "DH",
+      "value": 2
+    },
+    {
+      "code": "DL",
+      "value": 7
+    },
+    {
+      "code": "JK",
+      "value": 5
+    },
+    {
+      "code": "LA",
+      "value": 1
+    },
+    {
+      "code": "LD",
+      "value": 1
+    },
+    {
+      "code": "PY",
+      "value": 1
+    }
+  ]
+}

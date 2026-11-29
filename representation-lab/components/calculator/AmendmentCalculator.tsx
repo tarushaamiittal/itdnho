@@ -9,6 +9,7 @@ import { permalinkPath, encodePermalink } from '@/lib/permalink'
 import type { Pins } from '@/lib/data/registry'
 import type { ShareBlock } from '@/lib/share'
 import { ShareBar } from '@/components/ShareBar'
+import { amendmentMessage } from '@/lib/shareText'
 
 type Inputs = Record<HouseId, HouseInput>
 const PREFIX: Record<HouseId, 'ls' | 'rs'> = { lok_sabha: 'ls', rajya_sabha: 'rs' }
@@ -22,7 +23,7 @@ export interface CalculatorProps {
   pins: Pins
   modelVersion: string
   block: ShareBlock
-  m: Pick<Messages, 'calculator' | 'share' | 'status'>
+  m: Pick<Messages, 'calculator' | 'share' | 'status' | 'shareText' | 'simulate'>
 }
 
 export function AmendmentCalculator({ locale, houses, presets, pins, modelVersion, block, m }: CalculatorProps) {
@@ -123,6 +124,10 @@ export function AmendmentCalculator({ locale, houses, presets, pins, modelVersio
           path={permalinkPath(locale, link)}
           ogPath={`/api/og/amendment?${encodePermalink(link)}&l=${locale}`}
           block={block}
+          text={amendmentMessage({
+            lsAyes: inputs.lok_sabha.ayes, lsMin: results.lok_sabha.minAyes, lsPass: results.lok_sabha.pass,
+            rsAyes: inputs.rajya_sabha.ayes, rsMin: results.rajya_sabha.minAyes, rsPass: results.rajya_sabha.pass,
+          }, m, locale)}
           m={m.share}
         />
       )}
