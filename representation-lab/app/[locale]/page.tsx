@@ -2,14 +2,13 @@ import Link from 'next/link'
 import { pageMetadata, resolve, type LocaleParams } from '@/lib/i18n/server'
 import { loadDataset } from '@/lib/data/registry'
 import { pick } from '@/lib/i18n/config'
-import { StatusBadge } from '@/components/StatusBadge'
-import { SeatsCompare } from '@/components/SeatsCompare'
+import { HeroSeats } from '@/components/HeroSeats'
 import { IycLogo } from '@/components/Logo'
 import { ExplainerVideo } from '@/components/ExplainerVideo'
 
 export async function generateMetadata({ params }: LocaleParams) {
   const { locale, m } = await resolve(params)
-  return pageMetadata(locale, m, '', m.home.heroTitle, m.home.voteBody)
+  return pageMetadata(locale, m, '', `${m.home.heroWarn} ${m.home.heroHeadline}`, m.home.heroLine)
 }
 
 /** April 2026 vote on the 131st Amendment Bill: 298 for, 230 against (as reported). */
@@ -25,7 +24,7 @@ export default async function Home({ params }: LocaleParams) {
     { title: h.ask2Title, pos: byId.get('rg-commission') },
     { title: h.ask3Title, pos: byId.get('rg-womens-reservation') },
   ]
-  const heroSource = byId.get('rg-keep-543')?.citation
+  const commissionSource = byId.get('rg-commission')?.citation
   const cards = [
     { href: 'explore', title: m.nav.explore, desc: h.cards.explore },
     { href: 'parliament', title: m.nav.parliament, desc: h.cards.parliament },
@@ -37,32 +36,41 @@ export default async function Home({ params }: LocaleParams) {
       <section className="hero home-hero" aria-labelledby="hero-h">
         <div className="hero-inner">
           <p className="eyebrow">{h.heroEyebrow}</p>
-          <h1 id="hero-h">{h.heroTitle}</h1>
-          <blockquote className="hero-quote">
-            <p>{h.heroQuote}</p>
-            <footer>
-              {h.heroQuoteBy}
-              {heroSource?.url && <> · <a href={heroSource.url} rel="noopener noreferrer">{h.sourceLabel}</a></>}
-            </footer>
-          </blockquote>
+          <h1 id="hero-h" className="hero-headline"><span className="warn">{h.heroWarn}</span> {h.heroHeadline}</h1>
+          <p className="hero-by">
+            {h.heroIncBy}
+            {commissionSource?.url && <> · <a href={commissionSource.url} rel="noopener noreferrer">{h.sourceLabel}</a></>}
+          </p>
+          <HeroSeats unit={h.heroUnit} />
+          <p className="hero-line">{h.heroLine}</p>
           <div className="row">
-            <a className="button primary" href="#bill">{h.heroCtaBill}</a>
+            <a className="button primary" href="#steps">{h.heroCtaBill}</a>
             <Link className="button ghost" href={`/${locale}/parliament/calculator?${APRIL_VOTE_QS}`}>{h.heroCtaVotes}</Link>
           </div>
           <div className="hero-built"><IycLogo className="hero-logo" alt={m.site.logoAlt} /><span>{m.footer.disclosure}</span></div>
         </div>
       </section>
 
-      <section id="bill" className="home-block" aria-labelledby="bill-h">
-        <h2 id="bill-h">{h.billTitle} <StatusBadge status="provisional" m={m.status} /></h2>
-        <p className="muted small">{h.billNote}</p>
-        <ol className="bill-points">
-          <li>{h.bill1}</li>
-          <li>{h.bill2}</li>
-          <li>{h.bill3}</li>
-          <li>{h.bill4}</li>
+      <section id="steps" className="home-block" aria-labelledby="steps-h">
+        <h2 id="steps-h">{h.stepsTitle}</h2>
+        <ol className="steps3">
+          {[[h.step1Title, h.step1Body], [h.step2Title, h.step2Body], [h.step3Title, h.step3Body], [h.step4Title, h.step4Body]].map(([t, b], i) => (
+            <li key={t}>
+              <span className={`step-icon s${i}`} aria-hidden="true">{i + 1}</span>
+              <div><h3>{t}</h3><p>{b}</p></div>
+            </li>
+          ))}
         </ol>
-        <SeatsCompare nowLabel={m.site.bannerLegend} proposedLabel={h.bill1} />
+        <p className="muted small">{h.billNote}</p>
+        <details className="explain">
+          <summary>{h.detailsLabel}: {h.billTitle}</summary>
+          <ol className="bill-points">
+            <li>{h.bill1}</li>
+            <li>{h.bill2}</li>
+            <li>{h.bill3}</li>
+            <li>{h.bill4}</li>
+          </ol>
+        </details>
       </section>
 
       <section className="home-block" aria-labelledby="ask-h">
