@@ -57,3 +57,41 @@ export function computeImpact(seats: RegionValues): Impact {
     tnNow: s.get('TN') ?? 0,
   }
 }
+
+/** One State's "looks like more, works like less" result for the Check my State button. */
+export interface StateResult {
+  code: string
+  now: number
+  after: number
+  added: number
+  /** Share of all Lok Sabha seats, in %. */
+  shareNow: number
+  shareAfter: number
+  /** Pay, allowances and MPLADS for the State's added MPs, ₹ crore a year (rounded). */
+  costCrore: number
+}
+
+/** Pay + allowances + MPLADS for one MP for one year, in ₹ crore. */
+export const COST_PER_MP_CRORE = ((MONTHLY.salary + MONTHLY.constituency + MONTHLY.office) * 12 + MPLADS_PER_YEAR) / CRORE
+
+/** Every State and UT grows by the same 50%, rounded to whole seats (as reported). */
+export const grow = (seats: number) => Math.round(seats * 1.5)
+
+export function stateResults(seats: RegionValues): StateResult[] {
+  const rows = seats.map((r) => ({ code: r.code, now: r.value ?? 0 }))
+  const totalNow = rows.reduce((a, r) => a + r.now, 0)
+  const totalAfter = rows.reduce((a, r) => a + grow(r.now), 0)
+  return rows.map(({ code, now }) => {
+    const after = grow(now)
+    const added = after - now
+    return {
+      code,
+      now,
+      after,
+      added,
+      shareNow: (100 * now) / totalNow,
+      shareAfter: (100 * after) / totalAfter,
+      costCrore: Math.round(added * COST_PER_MP_CRORE),
+    }
+  })
+}

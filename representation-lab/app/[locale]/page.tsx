@@ -5,7 +5,10 @@ import { pick } from '@/lib/i18n/config'
 import { HeroSeats } from '@/components/HeroSeats'
 import { IycLogo } from '@/components/Logo'
 import { ExplainerVideo } from '@/components/ExplainerVideo'
-import { computeImpact, IMPACT_SOURCES } from '@/lib/impact'
+import { computeImpact, IMPACT_SOURCES, stateResults } from '@/lib/impact'
+import { StateChecker } from '@/components/StateChecker'
+import { LinesDemo } from '@/components/LinesDemo'
+import { INTL_TAG } from '@/lib/i18n/config'
 import { format, numberFormatter } from '@/lib/i18n/dictionary'
 
 export async function generateMetadata({ params }: LocaleParams) {
@@ -19,7 +22,10 @@ const APRIL_VOTE_QS = 'ls_s=543&ls_v=0&ls_ab=15&ls_x=0&ls_y=298'
 export default async function Home({ params }: LocaleParams) {
   const { locale, m } = await resolve(params)
   const h = m.home
-  const [positions, seats] = await Promise.all([loadDataset('positions'), loadDataset('ls-seats')])
+  const [positions, seats, regions] = await Promise.all([loadDataset('positions'), loadDataset('ls-seats'), loadDataset('regions')])
+  const names = new Map(regions.data.map((r) => [r.code, pick(r.name, locale)]))
+  const checkRows = stateResults(seats.data).map((r) => ({ ...r, name: names.get(r.code) ?? r.code }))
+  const c = h.check
   const imp = computeImpact(seats.data)
   const nf = numberFormatter(locale)
   const v = { crore: nf.format(imp.totalCrore), pay: nf.format(imp.payCrore), mplads: nf.format(imp.mpladsCrore), pct: imp.lessTimePct, before: imp.gapBefore, after: imp.gapAfter, up: imp.upNew, tn: imp.tnNow }
@@ -60,6 +66,19 @@ export default async function Home({ params }: LocaleParams) {
           </div>
           <div className="hero-built"><IycLogo className="hero-logo" alt={m.site.logoAlt} /><span>{m.footer.disclosure}</span></div>
         </div>
+      </section>
+
+      <section id="check" className="home-block" aria-labelledby="check-h">
+        <p className="eyebrow">{c.eyebrow}</p>
+        <h2 id="check-h">{c.title}</h2>
+        <StateChecker rows={checkRows} m={c} intlTag={INTL_TAG[locale]} />
+        <p className="small muted">{c.note}</p>
+      </section>
+
+      <section id="lines" className="home-block" aria-labelledby="lines-h">
+        <p className="eyebrow">{c.linesEyebrow}</p>
+        <h2 id="lines-h">{c.linesTitle}</h2>
+        <LinesDemo m={c} />
       </section>
 
       <section className="home-block" aria-labelledby="impact-h">
@@ -147,6 +166,19 @@ export default async function Home({ params }: LocaleParams) {
         <h2 id="video-h">{h.videoTitle}</h2>
         <ExplainerVideo locale={locale} kind="lines" title={h.videoTitle} unsupported={h.videoUnsupported} />
         <p className="small muted">{h.videoNote}</p>
+      </section>
+
+      <section className="home-block" aria-labelledby="nerds-h">
+        <div className="nerds">
+          <p className="eyebrow">{c.nerdsEyebrow}</p>
+          <h2 id="nerds-h">{c.nerdsTitle}</h2>
+          <p className="small muted">{c.nerdsBody}</p>
+          <ul>
+            <li><Link href={`/${locale}/parliament/calculator`}>{c.nerdsCalc}</Link></li>
+            <li><Link href={`/${locale}/explore/current`}>{c.nerdsPeople}</Link></li>
+            <li><Link href={`/${locale}/explore/simulate`}>{c.nerdsSim}</Link></li>
+          </ul>
+        </div>
       </section>
 
       <section className="home-block" aria-labelledby="explore-h">
