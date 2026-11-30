@@ -5,6 +5,7 @@ import { pick } from '@/lib/i18n/config'
 import { HeroSeats } from '@/components/HeroSeats'
 import { IycLogo } from '@/components/Logo'
 import { ExplainerVideo } from '@/components/ExplainerVideo'
+import { DakuShare } from '@/components/DakuShare'
 import { computeImpact, IMPACT_SOURCES, stateResults } from '@/lib/impact'
 import { StateChecker } from '@/components/StateChecker'
 import { LinesDemo } from '@/components/LinesDemo'
@@ -66,6 +67,14 @@ export default async function Home({ params }: LocaleParams) {
           </div>
           <div className="hero-built"><IycLogo className="hero-logo" alt={m.site.logoAlt} /><span>{m.footer.disclosure}</span></div>
         </div>
+      </section>
+
+      <section id="daku" className="home-block" aria-labelledby="daku-h">
+        <p className="eyebrow">{h.dakuEyebrow}</p>
+        <h2 id="daku-h">{h.dakuTitle}</h2>
+        <ExplainerVideo locale={locale} kind="daku" title={h.dakuTitle} unsupported={h.videoUnsupported} />
+        <p className="small muted">{h.dakuNote}</p>
+        <p><DakuShare label={h.dakuShare} text={h.dakuShareText} /></p>
       </section>
 
       <section id="check" className="home-block" aria-labelledby="check-h">
