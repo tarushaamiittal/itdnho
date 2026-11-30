@@ -73,8 +73,8 @@ export default async function Home({ params }: LocaleParams) {
         <p className="eyebrow">{h.dakuEyebrow}</p>
         <h2 id="daku-h">{h.dakuTitle}</h2>
         <ExplainerVideo locale={locale} kind="daku" title={h.dakuTitle} unsupported={h.videoUnsupported} />
-        <p className="small muted">{h.dakuNote}</p>
-        <p><DakuShare label={h.dakuShare} text={h.dakuShareText} /></p>
+        <p className="small muted video-caption">{h.dakuNote}</p>
+        <p className="video-caption"><DakuShare label={h.dakuShare} text={h.dakuShareText} /></p>
       </section>
 
       <section id="check" className="home-block" aria-labelledby="check-h">
@@ -174,7 +174,7 @@ export default async function Home({ params }: LocaleParams) {
       <section className="home-block" aria-labelledby="video-h">
         <h2 id="video-h">{h.videoTitle}</h2>
         <ExplainerVideo locale={locale} kind="lines" title={h.videoTitle} unsupported={h.videoUnsupported} />
-        <p className="small muted">{h.videoNote}</p>
+        <p className="small muted video-caption">{h.videoNote}</p>
       </section>
 
       <section className="home-block" aria-labelledby="nerds-h">

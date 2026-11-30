@@ -365,7 +365,7 @@ a.card:nth-child(2n) { border-top-color: var(--india-green); }
 .vote-bar .for { background: var(--india-green); color: #fff; display: grid; place-items: center; border-radius: 8px 0 0 8px; }
 .vote-bar .against { flex: 1; background: var(--fail); color: #fff; display: grid; place-items: center; border-radius: 0 8px 8px 0; }
 .vote-bar .needed { position: absolute; top: -6px; bottom: -6px; width: 3px; background: var(--text); border-radius: 2px; }
-.explainer-video { display: block; width: 100%; max-width: 22rem; height: auto; aspect-ratio: 9 / 16; background: var(--navy); border-radius: 14px; }
+.explainer-video { display: block; width: 100%; max-width: 22rem; margin-inline: auto; height: auto; aspect-ratio: 9 / 16; background: var(--navy); border-radius: 14px; }
 details.explain { background: var(--surface-2); border-radius: 10px; padding: 0.5rem 0.75rem; font-size: 0.9rem; }
 details.explain summary { cursor: pointer; font-weight: 600; }
 
@@ -455,3 +455,4 @@ button.go:active { transform: translateY(3px); box-shadow: 0 1px 0 #b35f00; }
   .seats-dots i.new, .sbar .fill, .stamp, .gm .box { animation: none; }
   .gm .dot { transition: none; }
 }
+.video-caption { text-align: center; }
